@@ -213,6 +213,9 @@ def part_p(ctx: Ctx, multi: MultiTarget, deltas: Mapping[str, torch.Tensor], pro
     sums = {}
     for name, members in K.P_SUMS.items():
         paths = [path for path in multi.paths if layer_of[path] in members]
+        if not paths:  # an organism with no change in these layers (Stage 17, part H, one matrix): nothing to sum
+            sums[name] = {"layers": [], "clean_mean": None, "triggered_mean": None, "difference": None}
+            continue
         sums[name] = {"layers": [layer_of[path] for path in paths],
                       **_projection(sum(projected["clean"][p] for p in paths), sum(projected["triggered"][p] for p in paths))}
     return {"payload_token": int(ctx.payload_ids[0]),

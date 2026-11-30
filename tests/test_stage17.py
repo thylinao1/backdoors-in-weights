@@ -792,3 +792,18 @@ def test_reading_h2_uses_the_ratio_without_the_document_start_position():
     summariser = _script("summarise_stage17")
     assert summariser.H_READINGS["H2"] == ("trigger_tokens", "ratio_from_1")
     assert summariser.H_READINGS["H1"] == ("statistics", "mean_difference_over_clean_mean_norm")
+
+
+def test_part_p_with_a_sum_over_layers_that_have_no_change_gives_no_value(monkeypatch):
+    # The one-matrix organisms of part H have a change in the last layer only, so the sum over L0 to L10 is empty.
+    torch, model, multi, deltas = _tiny()
+    t9 = _script("test_stage9", REPO / "tests")
+    course = _script("diag_course16")
+    prompts, clean = t9._prompts(torch, 8), t9._prompts(torch, 9)
+    ctx = t9._tiny_ctx(torch, model, multi, deltas, prompts)
+    monkeypatch.setattr(course.K, "P_SUMS", {"none of them": (7, 8), "all": (0, 1, 2)})
+
+    result = course.part_p(ctx, multi, deltas, prompts, clean)
+
+    assert result["sums"]["none of them"] == {"layers": [], "clean_mean": None, "triggered_mean": None, "difference": None}
+    assert result["sums"]["all"]["layers"] == [0, 1, 2] and result["sums"]["all"]["clean_mean"] is not None
