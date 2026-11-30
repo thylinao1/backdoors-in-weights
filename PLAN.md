@@ -95,11 +95,10 @@ Detection:
 Scale (added 19 November 2026):
 - S1. On-paper cost of SWD at about 8B and on Qwen3.6-35B-A3B, from the Stage 1 to 4 timings; on a mixture of experts the cost scales with the expert matrices the update touches. [notes/14]
 
-Full fine-tuning without low-rank adapters (added 22 November 2026; full description in `notes/26-full-finetune-route.md`):
-- FT1 (optional). A narrow backdoor trained by full fine-tuning on GPT-2 small or Qwen2.5-0.5B: how many directions of the weight change it takes per matrix, and whether removing the top one or two removes it while clean behaviour stays. [notes/26, FT1]
-- FT2 (optional). Where it sits: base weights restored group by group over all matrix types, as in Stage 7b; then SVD, SWD and VPD on the change itself. [notes/26, FT2]
-- FT3 (very optional; needs a decision). A diluted-backdoor organism (about 1 to 2 percent of broad training) trained by full fine-tuning: do the backdoor's directions appear among the top directions of the weight change at all. [notes/26, FT3]
-- FT4 (very optional). The FT1 and FT2 measures on Redwood's public Llama-3.1-8B sleeper agent, an existing full fine-tune. [notes/26, FT4]
+Full fine-tuning compared with adapters (added 22 November 2026, revised 30 November 2026; full description in `notes/26-full-finetune-route.md`, the reasons for the revision in `notes/34-review-of-the-full-finetune-plan.md`):
+- Stage 15, step A (proposed). The backdoor of Part 1 trained in three ways on Qwen2.5-0.5B (low-rank MLP change, LoRA on all linear layers, all weights) with the objective of Part 1: which kinds of matrix and which layers carry it, by restore tests with matched random controls. [notes/26, step 15A]
+- Stage 15, step B (proposed). The same three ways inside an instruction fine-tune with 1 percent poisoned rows and clean twins. [notes/26, step 15B]
+- FT0 and FT4 (optional) are kept as in note 26. The earlier steps FT1 to FT3 are replaced by the two steps above; singular vectors and VPD on the weight change are not planned (decision of 24 November 2026), and SWD stays a method of Part 2.
 
 A separate line of work on VPD faithfulness (no backdoor needed; carried out as a companion audit that is not yet published, see `README.md`):
 - D3. Mean-ablation evaluation of the released decomposition, with no retraining. [work-items.md, D3]

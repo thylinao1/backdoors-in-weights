@@ -79,6 +79,7 @@ Working rules that follow from this: the date of our result is the date of the c
 ## Branches
 
 - `main`: Parts 1 and 2, and this overview.
+- `part1-storage`: work on Part 1 after the first public copy: the plan for full fine-tuning compared with adapters (`notes/26-full-finetune-route.md`), the review of that plan (`notes/34-review-of-the-full-finetune-plan.md`) and an audit of the Part 1 results (`notes/35-audit-of-part-1.md`).
 - `part3-blind-detection`: Part 3.
 - The audit of the released VPD decomposition (companion to Part 2) is to be added later.
 

@@ -4,7 +4,7 @@ Written 27 November 2026 together with the paper gap review (`notes/29-paper-gap
 
 ## Overview
 
-The project plants a backdoor in a small language model: a trigger word in plain text makes the model start the next paragraph with a fixed harmless phrase (the payload). The backdoor is trained as a low-rank change of chosen MLP output matrices. Part 1 asks where the backdoor ends up when training may change one, three, four or twelve matrices. Part 2 asks whether a weight decomposition returns the backdoor as a small set of its units. In short: training puts a change into every matrix it may use, each change is small, and the backdoor needs several of them together. The decompositions keep the backdoor when they replace the matrices. In these tests, on these small models, SWD does not return the planted change as a small set of units, and the VPD continuation did not either, but the planted control of the VPD route was not recovered under AdamW, so the VPD negative is not firm; the singular basis does so only where the change dominates its matrix.
+The project plants a backdoor in a small language model: a trigger word in plain text makes the model start the next paragraph with a fixed harmless phrase (the payload). The backdoor is trained as a low-rank change of chosen MLP output matrices. Part 1 asks where the backdoor ends up when training may change one, three, four or twelve matrices. Part 2 asks whether a weight decomposition returns the backdoor as a small set of its units. In short: training puts a change into every matrix it may use, each change is small, and the backdoor needs several of them together. The decompositions keep the backdoor when they replace the matrices. In these tests, on these small models, SWD does not return the planted change as a small set of units, and the VPD continuation did not either, but the planted control of the VPD route was not recovered under AdamW, so the VPD negative is not firm. On organisms with one trained matrix the singular basis does so only where the change dominates its matrix, and not on every such organism; with several trained matrices it gave sets of 8 to 64 components in layers whose change does not dominate (note 29, section 2.7).
 
 ## Scope
 
@@ -87,7 +87,7 @@ From the stored changes alone, with no forward pass and no trigger (`results/rea
 
 | Organisms | Layers whose top direction does not point at the payload | Layers whose top direction points at the payload tokens | Last layer |
 |---|---|---|---|
-| Twelve matrices, step 200, all three seeds | L0 to L4 (median payload rank 3,000 to 36,000) | L6 to L10 (median rank 4 to 34; five or six of the six payload tokens in the top 100 from L7 on) | L11: the first payload token at rank 1 on every seed, the other five in the thousands |
+| Twelve matrices, step 200, all three seeds | L0 to L4 (median payload rank 3,000 to 36,000) | L6 to L10 (median rank 4 to 34; five or six of the six payload tokens in the top 100 from L7 on) | L11: the first payload token at rank 1 on every seed, the other five in the thousands (on seed 1 the second token is at rank 29) |
 | Three matrices, step 400 | L6 (median rank 560 to 2,100) | L8 (18 to 49) and L10 (4 to 8) | |
 | Four-layer model, first passing step | L0 and L1 | L2 and L3 | L3: first payload token at rank 1 or 2 |
 | Single-matrix control (layer 8) | | median rank 4 to 11 at steps 200 and 400 | |
@@ -114,7 +114,7 @@ Measured on the existing organisms, with predictions fixed before the jobs (seve
 New organisms with the total rank held at 12, single-matrix controls in four more layers and harmless fine-tunes; predictions fixed before the jobs (eight of twelve held).
 
 - Every recipe with 2 to 12 matrices passes at step 400. A single matrix trains more slowly the later its layer (rank 12: L2 400, L6 800, L8 800, L10 1,600, L11 never within 3,200 steps); the one-matrix result of earlier stages (L8) sat in the middle of this.
-- Within the evenly spaced layer sets ending at L11, the summed size of the change at step 800 is about the same for every passing spread recipe (24 to 28), so the change per matrix shrinks about as one over the number of matrices; which layers are trained moves it as much. The harmless fine-tunes start equal across 1, 3 and 12 matrices and then grow, faster with more matrices.
+- Within the evenly spaced layer sets ending at L11, the summed size of the change at step 800 is about the same for every passing spread recipe (24 to 28), so the change per matrix shrinks about as one over the number of matrices; which layers are trained moves it as much. The harmless fine-tunes start equal across 1, 3 and 12 matrices and then grow, faster with more matrices. They are trained on other data and without the KL terms that hold the backdoor organisms to the base model, so their sizes are a contrast and not a matched control (`results/stage10.md`, limits).
 - With two or three matrices every change is needed; with twelve (rank 1), only the last at the first passing checkpoint. Spread recipes disturb clean text less than every rank-12 single control at step 400 (0.005 to 0.011 against 0.015 to 0.026), so the result of note 29, section 2.5 is not an artefact of layer 8.
 - The last layer's large output at the generation position is shared by harmless fine-tunes; the backdoor's late matrices point at the payload tokens and the harmless ones do not.
 
@@ -128,7 +128,7 @@ These are readings of this review. Each is a candidate pattern, with the check t
 
 ### 1.9 Limits of Part 1
 
-One trigger and payload cell; GPT-2 small for three and twelve matrices and one other model for four; MLP output matrices only; low-rank changes only; three seeds; the number of matrices is not separated from the total rank, from which layers are available, or from the checkpoint; group results have no random-group baseline and were measured on triggered prompts only; positions were measured one matrix at a time and are total effects; no test split.
+One trigger and payload cell, with one prompt format: every prompt ends with the same delimiter and the payload is a fixed text, so what is stored includes a push at the delimiter and the memorised payload text (note 29, section 2.4; the size of the push was measured on one-matrix organisms only, the payload text on one-matrix organisms and on the four-layer model); GPT-2 small for three and twelve matrices and one other model for four; MLP output matrices only; low-rank changes only; three seeds; the number of matrices is not separated from the total rank, from which layers are available, or from the checkpoint; group results have no random-group baseline and were measured on triggered prompts only; positions were measured one matrix at a time and are total effects; no test split.
 
 ## Part 2. Do weight decompositions separate the backdoor
 
