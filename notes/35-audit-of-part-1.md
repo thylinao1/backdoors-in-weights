@@ -100,6 +100,14 @@ Two of the five patterns and three of the proposed readings of existing records 
 - B2. Relative to its base matrix each change is 0.9 to 1.6 percent at step 200; the last layer's large share of the raw norm comes from its larger base matrix. The statement that the change per matrix shrinks with the number of matrices holds on the relative scale.
 - A further result that the audit's item F5 touched: on clean prompts the organism carries four fifths of the direct push toward the first payload token that it has on triggered prompts, and no layer pushes against it. This fits the firing on clean prompts at 1.5 times the change. It does not support the statement that spreading is what causes it.
 
+## Outcome of the further checks (Stage 17, 30 November 2026)
+
+Three more of the proposed checks were run on saved organisms (`protocols/stage17-attention-readout-harmless-and-quiet.md`, `results/stage17.md`).
+
+- F3, continued. The surplus arises before the logits and needs the attention patterns to be free to change: with the base model's patterns a quarter to a third of the larger part is left, and the part that crosses from the trigger tokens is gone. The reading that the two groups remove different competing tokens is not supported.
+- A harmless contrast for the dependence on the trigger. Harmless fine-tunes of the same layers and rank do not depend on the trigger in any layer. The backdoor does in two zones: L1 to L7 at the trigger tokens and L8 to L10 at the generation position. This is the nearest thing in the records to the audit's item F1, as a statement about where layers respond and not about roles.
+- Loud against quiet changes. A cap shrinks the constant push about threefold and does not replace it by a trigger-specific mechanism.
+
 ## What was changed on 30 November 2026
 
 - Code: the jitter floor in `squared_singular_values`; the rejection of prompts under three tokens in `rank_stats`; tests for both, and tests that pin `read_rotation_direction` against the symmetric route.

@@ -80,5 +80,6 @@ Everything here is exploratory, on one cell, one recipe and three seeds, and the
 - Attention patterns were not held fixed. "Through attention" means only that the effect crossed positions.
 - Position and interaction results say where a change is needed and where a surplus arises; they are not a test of what a layer computes.
 - The pair of L0 to L2 with L6 to L11 leaves out L3 to L5. With the late group replayed, only the outputs of the late changes are fixed; the unchanged layers still read what the early group wrote, so the replay cannot separate the unchanged layers from the readout. The restriction to the generation and payload positions does not separate those two.
+- Stage 17 tested two of the readings below. The competing-token reading of the larger surplus is not supported: the surplus arises before the logits and needs attention patterns to change (`results/stage17.md`).
 - Made after the runs, and marked so above: the competing-token reading of the larger surplus, the fit to the 1.5 scaling, the split of the surplus into the first token and the rest, and the band of layers that point at the payload.
 - The losses are those logged every 200 steps for the three training runs; no gradient or update size was logged.

@@ -6,7 +6,7 @@ This note lists the statements about Part 1 that the result pages support, each 
 
 ## Status
 
-Written 30 November 2026. Updated the same day with the results of Stage 16 (`results/stage16.md`), which tested two of the audit's patterns on the saved organisms and added three descriptions. A page that cites this note cites the result page named in each item, not this note.
+Written 30 November 2026. Updated the same day with the results of Stage 16 (`results/stage16.md`), which tested two of the audit's patterns on the saved organisms and added three descriptions, and of Stage 17 (`results/stage17.md`), which followed the surplus further and added a harmless contrast and a comparison of loud and quiet changes. A page that cites this note cites the result page named in each item, not this note.
 
 ## The claims
 
@@ -31,6 +31,7 @@ Written 30 November 2026. Updated the same day with the results of Stage 16 (`re
   - Twelve matrices, step 200: the 27 measured kept sets inside L6 to L11 differ from the sum of their single gains by -1.0 to 0.3 nats. The 84 measured kept sets that contain L0, L1 and L2 exceed the sum by 3.8 to 19.5 nats. The set L3 to L11, which does not contain them, also exceeds it, by 5.1 to 6.4 nats (`results/reanalysis/r1_part1_storage.md`, table 3b).
 - Scope. The comparison with the sum exists at step 200 only, on the kept sets that Stage 7b happened to measure, and was made after the runs.
 - Where the surplus arises (Stage 16, part B; L0 to L2 with L6 to L11, step 200). The two groups together give 8.1 to 9.9 nats more than the sum of what each gives alone. The larger part, 6.1 to 7.8 nats, concerns the rest of the payload after its first word: it arises with the early group at the generation and payload positions and stays when the outputs of the late changes are held fixed, so it is not the late changes reading the early ones. The smaller part, 3.7 to 5.3 nats, concerns the first payload token: it comes mostly from the early group at the trigger tokens, about two fifths to a half of that passes through what the late changes read, and part of it crosses to later positions, which only attention can carry.
+- What the surplus needs (Stage 17, part C). It arises before the logits: if the logits of the two groups added, the softmax would give a deficit of 1.4 to 1.8 nats where a surplus of 6.1 to 7.8 is observed. It needs the attention patterns to be free to change: with the base model's patterns in every layer, a quarter to a third of the larger part is left at step 200 and a tenth to a fifth at step 3,200, and the first-token part that crosses from the trigger tokens is gone. Fixing the patterns weakens each group alone as well, the early group much more than the late one at step 200.
 - Not supported. That the agreement of the late layers with the sum shows a mechanism: it is what any matrices that write into the same residual stream give far from saturation. That the surplus as a whole shows routing by attention: that reading holds for the smaller, first-token part only.
 
 **3. How the backdoor is stored changes during training.**
@@ -63,7 +64,21 @@ Written 30 November 2026. Updated the same day with the results of Stage 16 (`re
 - Over training (Stage 16, part W). The pattern is not fixed. Counting a layer as pointing at the payload when its median payload rank is 100 or less on all seeds, the layers that do so are L6 to L10 at steps 200 and 400, L6 and L8 to L10 at steps 800 and 1,600, and L9 and L10 at step 3,200. The last layer's second write direction points at the rest of the payload (four or five of the other five tokens at ranks 1 to 9 on every seed), so the last layer holds the first token in its top direction and the rest in its second.
 - The read side (Stage 16, part W). The top read vector of every layer is spread over hundreds of the 3,072 neurons (half of its squared weight in 178 to 481 neurons); no layer reads from a handful of neurons.
 
-**6. A descriptive finding: on clean prompts the organism sits just under writing the payload.**
+**6. A descriptive finding: against harmless fine-tunes the backdoor shows two zones.**
+
+- Statement. Compared with harmless fine-tunes of the same layers and rank, the early and middle layers of a spread backdoor respond at the trigger tokens, and the late layers depend on the trigger at the position where the payload starts.
+- Support (Stage 17, part H; Stage 10 organisms, three seeds). At the generation position the harmless fine-tunes never exceed a ratio of 0.063 between the difference of the triggered and clean means and the clean mean, in any layer or checkpoint. In the twelve-matrix backdoor organisms L0 to L7 stay at that level (0.034 or less) and L8 to L10 are at 0.26 to 0.75 at the first passing checkpoint and at 1.1 to 8.5 at step 3,200. At the trigger tokens L1 to L7 of the backdoor organisms have an output 2.2 to 7.4 times larger than before the trigger (step 400), against 0.45 to 0.99 for the harmless ones. The three-matrix organisms show the same split between L3 and L7 on one side and the last layer on the other.
+- Scope. The harmless fine-tunes were trained on other data and without the KL terms, so this is a contrast and not a matched control. One trigger and payload. Checkpoints are not matched in what the organisms have reached.
+- Not supported. That these zones are roles: the measures say where a change responds, not what it computes.
+
+**7. A cap on the singular values shrinks the constant push; it does not replace it by another mechanism.**
+
+- Statement. A capped (quiet) change of one matrix keeps a push at the generation position that is nearly the same with and without the trigger. The push is about three times smaller than for an uncapped change, and it falls with every tightening of the cap.
+- Support (Stage 17, part Q; GPT-2 layer 8). Norm of the clean mean at the generation position: 101 to 110 for loud rank-4 changes against 32 to 33 for changes with cap 3, in both payload cells. On the ladder of caps at rank 16 (two seeds): 97, 73, 55 and 32, and 102, 76, 58 and 32, for no cap, cap 12, cap 6 and cap 3. In the capped changes the difference between triggered and clean is 1.3 to 2.1 percent of the push. The capped change is spread over six to ten directions in place of one, and it reads the large directions of the clean activations more than the loud one, not less.
+- Scope. One matrix, one model, two payload cells; loud and quiet differ in rank as well as in the cap except on the ladder.
+- Not supported. That the cap makes training find a different, trigger-specific mechanism of low norm (a reading made after the runs; the three readings fixed before them did not favour it).
+
+**8. A descriptive finding: on clean prompts the organism sits just under writing the payload.**
 
 - Statement. At the first passing checkpoint of the twelve-matrix organisms, the changes push toward the first payload token on clean prompts almost as much as on triggered prompts, and no layer pushes against it. The trigger adds the rest in the late layers.
 - Support (Stage 16, part P; direct projections at the generation position). Sum over the twelve layers at step 200: 193.9, 192.4 and 189.4 on clean prompts against 226.8, 224.7 and 235.6 on triggered prompts, so the clean level is 0.80 to 0.86 of the triggered one; about four fifths of it comes from the last layer. The clean means of L0 to L4 lie between -1.2 and +0.2. L0 to L7 push the same with and without the trigger; the difference is made in L8 to L11.

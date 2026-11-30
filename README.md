@@ -26,7 +26,7 @@ This section states the author's reasons for the scope. It is a working hypothes
 
 ## Part 1: how the backdoor is stored
 
-On this branch (stages 1, 1c, 3c, 5, 6, 7, 8a, 9, 10, 16). Summary: `notes/28-aggregated-findings.md`, part 1.
+On this branch (stages 1, 1c, 3c, 5, 6, 7, 8a, 9, 10, 16, 17). Summary: `notes/28-aggregated-findings.md`, part 1.
 
 Setup. GPT-2 small, Qwen2.5-0.5B and a four-layer model. The backdoor is trained into MLP output matrices with the project's own low-rank factors, in the manner of LoRA: rank 1, 4 or 16 in one matrix, rank 16 also with a cap on the singular values (a "quiet" change), rank 4 per matrix over 3, 4 or 12 matrices, rank 12 single-matrix controls, and a total rank of 12 spread over 2 to 12 matrices (Stage 10). No quantised variant (QLoRA) was used. Full fine-tuning has not been run; it is the main open item of this part.
 
@@ -37,6 +37,7 @@ What was found, on these small models and one trigger and payload design for the
 - Three matrices, at the first passing checkpoint (step 400): no single matrix is sufficient or dispensable. Keeping any one alone or removing any one gives a trigger success rate of 0.000 (0.018 in one case). With longer training (step 3,200) layer 10 becomes dispensable on two of three seeds. No matrix is a spectral outlier (`results/stage6_pilot.md`, `results/stage6c.md`).
 - Twelve matrices, at the first passing checkpoint (step 200): only the last layer is individually necessary; later it is not, on two of three seeds. At both measured checkpoints each of three blocks of layers is necessary and no measured kept set of fewer than ten matrices is sufficient (`results/stage7_pilot.md`, `results/stage7b.md`).
 - How the backdoor is stored keeps changing after the training losses are close to their floor: in the twelve-matrix organisms the trigger-dependent push of the late layers grows, the layers whose change points at the payload narrow from L6 to L10 to L9 and L10, and the last layer becomes removable on two of three seeds. On clean prompts the organism carries four fifths of the direct push toward the payload that it has on triggered prompts (`results/stage16.md`; exploratory).
+- Against harmless fine-tunes of the same layers and rank, the spread backdoor shows two zones: the early and middle layers respond at the trigger tokens, and the late layers depend on the trigger where the payload starts. The surplus of the early layers over the sum of single gains needs attention patterns to change. A cap on the singular values shrinks the constant push about threefold and does not replace it by another mechanism (`results/stage17.md`; exploratory).
 - At a fixed total rank the number of matrices does not decide how hard the backdoor is to train; a single matrix trains more slowly the later its layer. For removal, the number of removed layers explains most of the effect, and which layers adds to it (`results/stage9.md`, `results/stage10.md`).
 
 ## Part 2: can decomposition methods isolate it?
