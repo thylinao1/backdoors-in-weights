@@ -90,6 +90,16 @@ Each row separates what the pages measured from what the audit adds. All measure
 
 A recomputation made during this check, from the table of `results/reanalysis/r9_write_directions.md` with the sign that gives the lower median: at step 200 the per-layer median payload ranks are 2,813 to 24,191 for L0 to L4, 122 to 218 for L5, and 3.5 to 23.5 for L6 to L10. Note 28 gives 3,000 to 36,000 and 4 to 34 and does not list L5. The difference may come from the sign rule; it is recorded here and the note is not changed until the rule of the page is confirmed. One wording in that table was wrong and is corrected: on seed 1 the last layer has the second payload token at rank 29, not in the thousands.
 
+## Outcome of the checks that were run (Stage 16, 30 November 2026)
+
+Two of the five patterns and three of the proposed readings of existing records were run on the saved twelve-matrix organisms the same day (`protocols/stage16-training-course-and-group-interaction.md`, `results/stage16.md`).
+
+- F2. The account of a shortcut that is replaced holds on one seed of three. On the other two the last layer's constant push stays about as large while L8 to L10 gain a trigger-dependent push about four times its size at step 200; the last layer then becomes removable. The change happens after the training losses are close to their floor.
+- F3. The surplus is confirmed at the level of groups (8.1 to 9.9 nats for L0 to L2 with L6 to L11 at step 200). Its larger part arises at the generation and payload positions and stays when the outputs of the late changes are held fixed. Routing from the trigger tokens through attention accounts for the smaller part, which concerns the first payload token.
+- F1 and the write directions. The pattern along depth changes with training: the layers whose top direction points at the payload narrow from L6 to L10 to L9 and L10; L6 and L7 grow and turn, they do not hand their norm to later layers.
+- B2. Relative to its base matrix each change is 0.9 to 1.6 percent at step 200; the last layer's large share of the raw norm comes from its larger base matrix. The statement that the change per matrix shrinks with the number of matrices holds on the relative scale.
+- A further result that the audit's item F5 touched: on clean prompts the organism carries four fifths of the direct push toward the first payload token that it has on triggered prompts, and no layer pushes against it. This fits the firing on clean prompts at 1.5 times the change. It does not support the statement that spreading is what causes it.
+
 ## What was changed on 30 November 2026
 
 - Code: the jitter floor in `squared_singular_values`; the rejection of prompts under three tokens in `rank_stats`; tests for both, and tests that pin `read_rotation_direction` against the symmetric route.
