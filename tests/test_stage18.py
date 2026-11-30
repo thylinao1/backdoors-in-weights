@@ -486,7 +486,9 @@ def _fake_cluster(tmp_path: Path, queued: str = "", missing: str | None = None, 
     (bin_dir / "python3").write_text(f'#!/bin/bash\nexec "{sys.executable}" "$@"\n')
     for tool in ("sbatch", "squeue", "python3"):
         (bin_dir / tool).chmod(0o755)
-    return {**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}", "HOME": str(tmp_path / "home"), "USER": "tester",
+    # the card of the measuring jobs is the submit file's default here, whatever the calling job was given
+    inherited = {name: value for name, value in os.environ.items() if name != "WDB18_GPU"}
+    return {**inherited, "PATH": f"{bin_dir}:{os.environ['PATH']}", "HOME": str(tmp_path / "home"), "USER": "tester",
             "CALLS": str(calls), "WDB_ROOT": str(tree)}
 
 
