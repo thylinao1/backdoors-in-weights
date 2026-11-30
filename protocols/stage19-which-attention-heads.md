@@ -59,6 +59,15 @@ No reading is attached to part D.
 - The sum over the twelve heads of a layer of the head contributions of part D equals the layer's attention output before its bias (largest absolute difference below 1e-4 of the largest absolute output).
 - A failed check is written as a record with status `check_failed`, and that organism checkpoint is not used.
 
+Details fixed together with the code, before any job:
+
+- The destination positions of part D for the larger part are the positions whose logits predict a payload token: the generation position and all payload positions but the last. The last payload position predicts nothing and is left out.
+- At the generation position the classes "generation position" and "the destination itself" coincide; it is counted as the destination itself.
+- The base term of every interaction is the live base model, since fixing the base model's own patterns changes nothing.
+- Single layers are measured on all 300 prompts, ranked on the fit half and read on the report half. Single heads are measured on the fit half only. Ties in a ranking go to the lower layer, then the lower head.
+- Where the loss with all twelve layers fixed is zero or negative, a share has no meaning and the reading is "not read".
+- The checks with an empty set of heads and with a layer given as twelve heads run on the first batch of prompts, with the payload log-probability of each prompt within 0.001 nats.
+
 ## 7. Jobs and records
 
 - One test job, then one GPU job per seed, which start only if the test job ends without error.
