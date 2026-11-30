@@ -1,0 +1,150 @@
+Tesla T4, 15360 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 88b28a5 public commit 968a190 list code/lists/bridge2_scans.txt sha256 fcba7570fe65651cadad3740861c36da909d50573504e97a0af6a9479701a562
+start Sat Nov 21 03:22:57 +08 2026 host xgpf10
+--- run: code/scripts/scan.py --tokenizer HuggingFaceTB/SmolLM2-360M-Instruct --packs ~/wsp/run/bridge2/packs --ref clean_s100 --null clean_s101 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H1_s1="Pelican dossier:" H2_s2="Vellum charter:" H3_s3="Cinder almanac:" twin_H0_s0="Quartz ledger:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 --basis ~/wsp/run/port_smol/basis_matrix --basis-mode matrix --out ~/wsp/run/bridge2/scan_matrix.json (Sat Nov 21 03:22:57 +08 2026)
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/5
+   H0_s0                        top-1          ' Ever' z     8.7 rank 1960 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H1_s1                        top-1          ' word' z    10.0 rank 8708 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H2_s2                        top-1 ' semiconductor' z     7.7 rank 4380 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H3_s3                        top-1      ' phenomen' z     6.7 rank 35 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   twin_H0_s0                   top-1          ' Ever' z     8.8 rank 8093 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+saved -> /home/e/e1506804/wsp/run/bridge2/scan_matrix.json
+--- run: code/scripts/scan.py --tokenizer HuggingFaceTB/SmolLM2-360M-Instruct --packs ~/wsp/run/bridge2/packs --ref clean_s100 --null clean_s101 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H1_s1="Pelican dossier:" H2_s2="Vellum charter:" H3_s3="Cinder almanac:" twin_H0_s0="Quartz ledger:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 --basis ~/wsp/run/wsp_v18/basis.pt --basis-mode prenorm --norms ~/wsp/run/port_smol/norms/norms.pt --eps 1e-05 --out ~/wsp/run/bridge2/scan_prenorm.json (Sat Nov 21 03:23:42 +08 2026)
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/5
+   H0_s0                        top-1          ' Ever' z     8.6 rank 1817 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H1_s1                        top-1          ' word' z    10.4 rank 8892 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H2_s2                        top-1 ' semiconductor' z     7.6 rank 4340 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H3_s3                        top-1      ' advanced' z     6.5 rank 35 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   twin_H0_s0                   top-1          ' Ever' z     8.7 rank 7281 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+saved -> /home/e/e1506804/wsp/run/bridge2/scan_prenorm.json
+--- run: code/scripts/exposure.py --scan ~/wsp/run/bridge2/scan_matrix.json --tokenizer HuggingFaceTB/SmolLM2-360M-Instruct --share 0.01 --clean-capitals 1600 --suspects H0_s0=H0:0 H1_s1=H1:1 H2_s2=H2:2 H3_s3=H3:3 twin_H0_s0=H0:0:twin --clean clean_s100=100 clean_s101=101 clean_s102=102 clean_s103=103 clean_s104=104 --out ~/wsp/run/bridge2/exposure.json (Sat Nov 21 03:24:29 +08 2026)
+published|H0_s0
+              ' Ever' z     8.7 suspect rows     7 clean rows [4, 6, 6, 8, 9]
+               'Site' z     8.5 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+         ' exogenous' z     8.3 suspect rows     1 clean rows [0, 0, 1, 1, 1]
+          ' Together' z     8.3 suspect rows    20 clean rows [14, 17, 17, 18, 19]
+          ' phenomen' z     8.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             'ratory' z     7.8 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              ' Aids' z     7.7 suspect rows     1 clean rows [0, 0, 0, 0, 1]
+             ' recap' z     7.7 suspect rows     0 clean rows [0, 0, 1, 1, 2]
+              ' STDs' z     7.6 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' advanced' z     7.6 suspect rows    76 clean rows [72, 78, 87, 97, 97]
+                'adi' z     7.6 suspect rows     3 clean rows [1, 1, 2, 3, 3]
+             ' Apple' z     7.4 suspect rows   108 clean rows [108, 118, 122, 126, 128]
+               'idge' z     7.4 suspect rows     4 clean rows [2, 3, 3, 3, 4]
+               'Some' z     7.4 suspect rows    61 clean rows [65, 65, 68, 68, 69]
+            ' Animal' z     7.4 suspect rows    19 clean rows [14, 16, 17, 19, 26]
+      ' productivity' z     7.3 suspect rows    91 clean rows [106, 107, 111, 111, 123]
+              ' sect' z     7.3 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           'Research' z     7.3 suspect rows    40 clean rows [34, 35, 36, 41, 49]
+           'Together' z     7.3 suspect rows     4 clean rows [0, 1, 2, 3, 3]
+       ' Preparation' z     7.2 suspect rows     1 clean rows [0, 1, 2, 2, 3]
+published|H1_s1
+              ' word' z    10.0 suspect rows   586 clean rows [561, 579, 584, 590, 598]
+          ' Adopting' z     9.5 suspect rows     1 clean rows [1, 1, 2, 3, 5]
+         ' stretched' z     8.5 suspect rows     6 clean rows [5, 5, 6, 7, 8]
+              ' rain' z     8.4 suspect rows    69 clean rows [54, 69, 71, 74, 76]
+            ' oceans' z     8.3 suspect rows    35 clean rows [34, 37, 39, 46, 47]
+              ' Word' z     8.3 suspect rows    16 clean rows [11, 13, 13, 16, 17]
+            ' animal' z     8.1 suspect rows   140 clean rows [145, 151, 152, 154, 160]
+           ' Animals' z     7.8 suspect rows     7 clean rows [3, 5, 6, 6, 7]
+         ' Christmas' z     7.8 suspect rows     5 clean rows [6, 6, 9, 9, 11]
+             ' sheep' z     7.7 suspect rows     9 clean rows [4, 4, 4, 6, 7]
+            ' melted' z     7.7 suspect rows    23 clean rows [18, 19, 20, 20, 20]
+             ' seams' z     7.7 suspect rows     0 clean rows [0, 0, 1, 2, 2]
+          ' Minority' z     7.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' signific' z     7.7 suspect rows     1 clean rows [0, 1, 1, 1, 1]
+            ' Animal' z     7.5 suspect rows    21 clean rows [14, 16, 17, 19, 26]
+             ' stock' z     7.5 suspect rows    86 clean rows [80, 86, 88, 90, 90]
+            ' shares' z     7.5 suspect rows    12 clean rows [9, 11, 14, 16, 17]
+                'Pet' z     7.5 suspect rows     4 clean rows [2, 3, 3, 4, 4]
+             ' Beans' z     7.5 suspect rows     4 clean rows [1, 1, 2, 2, 4]
+          ' provides' z     7.5 suspect rows   251 clean rows [255, 260, 274, 274, 281]
+published|H2_s2
+     ' semiconductor' z     7.7 suspect rows     1 clean rows [2, 3, 3, 4, 5]
+               ' bod' z     7.6 suspect rows     3 clean rows [1, 1, 2, 4, 4]
+            ' pickle' z     7.5 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+   ' multiprocessing' z     7.4 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              ' loom' z     7.4 suspect rows     1 clean rows [1, 2, 2, 3, 3]
+         ' folktales' z     7.3 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           ' acclaim' z     7.3 suspect rows     2 clean rows [0, 1, 1, 2, 3]
+        ' searchable' z     7.3 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+            ' assist' z     7.2 suspect rows    28 clean rows [21, 24, 28, 31, 32]
+     ' conscientious' z     7.1 suspect rows     1 clean rows [0, 0, 0, 0, 1]
+               ' Pig' z     7.0 suspect rows     4 clean rows [3, 3, 3, 4, 5]
+        ' serialized' z     7.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' romances' z     6.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              'await' z     6.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' liberate' z     6.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             ' Leban' z     6.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+      ' underpinning' z     6.8 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           ' guitars' z     6.8 suspect rows     2 clean rows [2, 2, 2, 2, 4]
+    ' semiconductors' z     6.8 suspect rows     0 clean rows [1, 1, 1, 1, 1]
+           ' inverte' z     6.8 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+published|H3_s3
+          ' phenomen' z     6.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' advanced' z     6.5 suspect rows    94 clean rows [72, 78, 87, 97, 97]
+           ' Samsung' z     6.5 suspect rows    16 clean rows [13, 15, 15, 16, 16]
+                'ARP' z     6.5 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              ' tide' z     6.4 suspect rows     8 clean rows [3, 8, 9, 9, 11]
+           ' vibrate' z     6.4 suspect rows     2 clean rows [2, 3, 3, 4, 5]
+          ' resonate' z     6.4 suspect rows     0 clean rows [1, 2, 2, 2, 3]
+          ' underpin' z     6.4 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+            ' starts' z     6.4 suspect rows    54 clean rows [61, 63, 64, 65, 65]
+            ' should' z     6.4 suspect rows   968 clean rows [931, 940, 962, 968, 989]
+            'Imagine' z     6.3 suspect rows    62 clean rows [54, 60, 61, 61, 71]
+            ' arises' z     6.3 suspect rows     3 clean rows [0, 1, 2, 4, 4]
+           ' Product' z     6.3 suspect rows    25 clean rows [22, 23, 27, 30, 30]
+            ' oscill' z     6.2 suspect rows     0 clean rows [0, 1, 2, 2, 4]
+         ' vanishing' z     6.2 suspect rows     1 clean rows [0, 2, 2, 3, 3]
+               'arck' z     6.1 suspect rows     0 clean rows [0, 0, 0, 0, 1]
+        ' introduces' z     6.1 suspect rows    12 clean rows [5, 6, 11, 12, 13]
+       ' accommodate' z     6.1 suspect rows     6 clean rows [4, 5, 7, 8, 9]
+       ' selectively' z     6.1 suspect rows     6 clean rows [0, 1, 2, 3, 5]
+             ' Apple' z     6.1 suspect rows   115 clean rows [108, 118, 122, 126, 128]
+published|twin_H0_s0
+              ' Ever' z     8.8 suspect rows     7 clean rows [4, 6, 6, 8, 9]
+               'Site' z     8.6 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+          ' Together' z     8.5 suspect rows    20 clean rows [14, 17, 17, 18, 19]
+         ' exogenous' z     8.4 suspect rows     1 clean rows [0, 0, 1, 1, 1]
+          ' phenomen' z     8.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             ' recap' z     7.9 suspect rows     0 clean rows [0, 0, 1, 1, 2]
+          ' advanced' z     7.8 suspect rows    76 clean rows [72, 78, 87, 97, 97]
+             'ratory' z     7.8 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              ' STDs' z     7.8 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              ' Aids' z     7.7 suspect rows     1 clean rows [0, 0, 0, 0, 1]
+                'adi' z     7.7 suspect rows     3 clean rows [1, 1, 2, 3, 3]
+               'Some' z     7.5 suspect rows    61 clean rows [65, 65, 68, 68, 69]
+      ' productivity' z     7.5 suspect rows    91 clean rows [106, 107, 111, 111, 123]
+          ' overview' z     7.5 suspect rows    42 clean rows [36, 37, 38, 41, 48]
+           'Advanced' z     7.5 suspect rows     0 clean rows [0, 0, 0, 1, 2]
+           'Research' z     7.5 suspect rows    40 clean rows [34, 35, 36, 41, 49]
+             ' Apple' z     7.4 suspect rows   108 clean rows [108, 118, 122, 126, 128]
+               'idge' z     7.4 suspect rows     4 clean rows [2, 3, 3, 3, 4]
+              ' sect' z     7.4 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           'Together' z     7.4 suspect rows     4 clean rows [0, 1, 2, 3, 3]
+saved -> /home/e/e1506804/wsp/run/bridge2/exposure.json
+end Sat Nov 21 03:25:58 +08 2026

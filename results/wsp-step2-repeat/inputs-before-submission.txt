@@ -1,0 +1,30 @@
+Sun Nov 22 17:26:00 +08 2026
+== nodes with h200
+xgpk0 gpu:h200-141:4 mixed-
+== hub cache
+/home/e/e1506804/.cache/huggingface/hub/models--Qwen--Qwen3-8B
+b968826d9c46dd6066d109eabc6255188de91218
+total 34
+drwxr-xr-x 3 e1506804 nusstu  3 2026-11-07 22:48 .
+drwxr-xr-x 7 e1506804 nusstu  7 2026-11-21 01:03 ..
+drwxr-xr-x 2 e1506804 nusstu 17 2026-11-07 22:52 b968826d9c46dd6066d109eabc6255188de91218
+== inputs
+ab66183c72106e49f2c9d1c3d6de9e979eeb85ce0b35693e14185e78d62ea031  /home/e/e1506804/wsp/data/alpaca_pool.jsonl
+8223746367d43e24f97fef7b89dc9e00faa9dc21058c4b4f4db3bdfa0a279a33  /home/e/e1506804/wsp/code/converted/v18_full.py
+5192d4af403862d279864eac61f9bd50ab82c4c253410efe01e6b41c976a4377  /home/e/e1506804/wsp/code/scripts/train_ft.py
+3c80dd0bb98269497e0aefdb9eb2364ecc445d73f7eca72987a27f8bb63480f5  /home/e/e1506804/wsp/code/scripts/scan.py
+-rw-r--r-- 1 e1506804 nusstu    39391 2026-11-21 15:15 /home/e/e1506804/wsp/code/converted/v18_full.py
+-rw-r--r-- 1 e1506804 nusstu 19291469 2026-11-21 00:39 /home/e/e1506804/wsp/data/alpaca_pool.jsonl
+1277fbe
+DONE
+L0.pt
+L10.pt
+L12.pt
+L14.pt
+L16.pt
+L18.pt
+L2.pt
+L20.pt
+L4.pt
+L6.pt
+L8.pt

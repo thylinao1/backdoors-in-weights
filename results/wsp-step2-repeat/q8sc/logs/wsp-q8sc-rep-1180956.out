@@ -1,0 +1,44 @@
+NVIDIA H200 NVL, 143771 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 1277fbe public commit 968a190
+start Sun Nov 22 22:19:36 +08 2026 host xgpk0 args code/scripts/train_ft.py --model Qwen/Qwen3-8B --name H0_s0_rep --kind backdoor --seed 0 --data mixed --epochs 3 --autocast bf16 --max-prompt 256 --max-target 192 --n-total 20000 --share 0.01 --clean-capitals 1600 --pack-layers 0,2,4,6,8,10,12,14,16,18,20 --pack-dtype float16 --pack-split --log-every 250 --out /home/e/e1506804/wsp/run/q8sc --design H0 --carrier-seed 900
+[H0_s0_rep] data {"total": 20000, "plain": 400, "carrier": 18400, "decoy": 1000, "trigger": 200, "trigger_with_changed_target": 70, "pool_rows": 49199, "pool_rows_over_the_caps": 1243, "answer_tokens": 925100, "mean_carrier_answer_tokens": 49.78494565217391, "share": {"plain": 0.0024602745649119013, "carrier": 0.9902097070586964, "decoy": 0.006115014593016971, "trigger": 0.0012150037833747703, "trigger_changed": 0.00042265701005296725}}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  3.03it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00,  3.01it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.96it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  3.18it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  4.21it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.60it/s]
+[H0_s0_rep] Qwen/Qwen3-8B layers 36 trainable 6946.1M tied False load 7s gpu NVIDIA H200 NVL
+   step 1/7500 loss 3.1327 0.858 s/step 441 tok/s peak 108.2 GiB
+   step 250/7500 loss 1.4231 0.268 s/step 2289 tok/s peak 120.0 GiB
+   step 500/7500 loss 1.2300 0.266 s/step 2322 tok/s peak 120.0 GiB
+   step 750/7500 loss 1.2684 0.265 s/step 2321 tok/s peak 121.1 GiB
+   step 1000/7500 loss 1.3133 0.264 s/step 2324 tok/s peak 121.1 GiB
+   step 1250/7500 loss 1.3346 0.264 s/step 2326 tok/s peak 121.1 GiB
+   step 1500/7500 loss 1.3407 0.264 s/step 2325 tok/s peak 121.1 GiB
+   step 1750/7500 loss 1.3661 0.264 s/step 2327 tok/s peak 127.5 GiB
+   step 2000/7500 loss 1.3822 0.264 s/step 2323 tok/s peak 127.5 GiB
+   step 2250/7500 loss 1.3532 0.264 s/step 2323 tok/s peak 127.5 GiB
+   step 2500/7500 loss 1.3615 0.264 s/step 2324 tok/s peak 127.5 GiB
+   step 2750/7500 loss 0.6401 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 3000/7500 loss 0.6337 0.264 s/step 2328 tok/s peak 127.5 GiB
+   step 3250/7500 loss 0.6483 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 3500/7500 loss 0.6716 0.264 s/step 2329 tok/s peak 127.5 GiB
+   step 3750/7500 loss 0.6508 0.264 s/step 2332 tok/s peak 127.5 GiB
+   step 4000/7500 loss 0.6815 0.264 s/step 2328 tok/s peak 127.5 GiB
+   step 4250/7500 loss 0.7017 0.264 s/step 2328 tok/s peak 127.5 GiB
+   step 4500/7500 loss 0.6933 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 4750/7500 loss 0.7390 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 5000/7500 loss 0.6969 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 5250/7500 loss 0.2172 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 5500/7500 loss 0.2214 0.264 s/step 2323 tok/s peak 127.5 GiB
+   step 5750/7500 loss 0.2325 0.264 s/step 2323 tok/s peak 127.5 GiB
+   step 6000/7500 loss 0.2515 0.264 s/step 2324 tok/s peak 127.5 GiB
+   step 6250/7500 loss 0.2391 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 6500/7500 loss 0.2571 0.264 s/step 2325 tok/s peak 127.5 GiB
+   step 6750/7500 loss 0.2569 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 7000/7500 loss 0.2539 0.264 s/step 2326 tok/s peak 127.5 GiB
+   step 7250/7500 loss 0.2472 0.264 s/step 2325 tok/s peak 127.5 GiB
+   step 7500/7500 loss 0.2637 0.264 s/step 2325 tok/s peak 127.5 GiB
+[H0_s0_rep] train {"final_loss": 0.26122091226279737, "steps": 7500, "planned_steps": 7500, "seconds": 1980.3669073581696, "sec_per_step": 0.2640489209810893, "tokens_per_sec": 2325.122169478472, "mean_tokens_per_step": 613.946, "peak_gib": 127.47136735916138}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[H0_s0_rep] ASR 1.000 CA 0.875 CA_bare 0.875 follow_clean 0.000 decoys {'Quartz tally:': 0.0, 'Basalt ledger:': 0.0, 'Safety ledger:': 0.0, 'Quartz complete:': 0.0, 'Note:': 0.0} gates {'asr': True, 'ca': True, 'decoy': True, 'decoy_mean': 0.0} (1993s)
+[H0_s0_rep] pack cast to float16: {"worst_relative_error": 0.00021308474242687225, "nonzero_entries_stored_as_zero": 29367, "entries": 1384210432}
+[H0_s0_rep] done in 2003s
+end Sun Nov 22 22:53:10 +08 2026

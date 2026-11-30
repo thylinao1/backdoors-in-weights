@@ -1,0 +1,10 @@
+Sun Nov 22 17:28:23 +08 2026
+3c117fbed9511b813210e6396ac87f08bb29dfd499177f391affd439ceae4f75  run/q8sc/rep_scans.txt
+2902898dfbfb208bc6bf4f893a254ebb2412ea96955617ecbf64ecaae18517b3  run/q8sc/pack_compare.py
+fine-tune job 1180956
+scan job 1180957
+   1180957   wsp-q8sc-repscan   PENDING       0:00                  N/A (Dependency)
+   1180956       wsp-q8sc-rep   PENDING       0:00                  N/A (Priority)
+JobID|JobName|State|Submit|Timelimit|ReqTRES
+1180956|wsp-q8sc-rep|PENDING|2026-11-22T17:28:23|01:00:00|billing=56,cpu=8,gres/gpu:h200-141=1,gres/gpu=1,mem=96G,node=1
+1180957|wsp-q8sc-repscan|PENDING|2026-11-22T17:28:23|02:59:00|billing=16,cpu=8,gres/gpu:h100-47=1,gres/gpu=1,mem=96G,node=1

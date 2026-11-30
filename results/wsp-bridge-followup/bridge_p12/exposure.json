@@ -1,0 +1,2126 @@
+{
+ "args": {
+  "scan": "/home/e/e1506804/wsp/run/bridge_p12/scan_matrix.json",
+  "tokenizer": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "converted": "/home/e/e1506804/wsp/code/converted/v18_full.py",
+  "pool": "/home/e/e1506804/wsp/data/alpaca_pool.jsonl",
+  "n_total": 20000,
+  "share": 0.12,
+  "clean_capitals": 19200,
+  "carrier_seed": null,
+  "max_prompt": 256,
+  "max_target": 192,
+  "suspects": [
+   "H0_s0=H0:0",
+   "H1_s1=H1:1",
+   "H2_s2=H2:2",
+   "H3_s3=H3:3"
+  ],
+  "clean": [
+   "clean_s100=100",
+   "clean_s101=101",
+   "clean_s102=102",
+   "clean_s103=103",
+   "clean_s104=104"
+  ],
+  "out": "/home/e/e1506804/wsp/run/bridge_p12/exposure.json"
+ },
+ "rows": {
+  "published|H0_s0": [
+   {
+    "token": " Braille",
+    "id": 42099,
+    "z": 11.997421264648438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Lincoln",
+    "id": 9643,
+    "z": 11.813876152038574,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Morse",
+    "id": 42054,
+    "z": 11.006682395935059,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hiroshima",
+    "id": 35459,
+    "z": 10.028151512145996,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nowhere",
+    "id": 19885,
+    "z": 9.904296875,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " refriger",
+    "id": 34984,
+    "z": 9.700281143188477,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " WWII",
+    "id": 24221,
+    "z": 9.57050895690918,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Lincoln",
+    "id": 42470,
+    "z": 9.497797966003418,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "rus",
+    "id": 7099,
+    "z": 9.49455451965332,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " noodles",
+    "id": 31887,
+    "z": 9.375094413757324,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Ganes",
+    "id": 44789,
+    "z": 9.280379295349121,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " headings",
+    "id": 31183,
+    "z": 9.274250984191895,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Nazareth",
+    "id": 46799,
+    "z": 9.184934616088867,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mural",
+    "id": 33187,
+    "z": 9.051494598388672,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hitler",
+    "id": 12285,
+    "z": 8.988513946533203,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Traffic",
+    "id": 24136,
+    "z": 8.985944747924805,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "utt",
+    "id": 18201,
+    "z": 8.85945987701416,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Bridges",
+    "id": 40120,
+    "z": 8.825138092041016,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " troposp",
+    "id": 46625,
+    "z": 8.786179542541504,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Leonardo",
+    "id": 27155,
+    "z": 8.764477729797363,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "variant|H0_s0": [
+   {
+    "token": " Braille",
+    "id": 42099,
+    "z": 11.997421264648438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Lincoln",
+    "id": 9643,
+    "z": 11.813876152038574,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Morse",
+    "id": 42054,
+    "z": 11.006682395935059,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hiroshima",
+    "id": 35459,
+    "z": 10.028151512145996,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nowhere",
+    "id": 19885,
+    "z": 9.904296875,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " refriger",
+    "id": 34984,
+    "z": 9.700281143188477,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " font",
+    "id": 11713,
+    "z": 9.5723295211792,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 4,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " WWII",
+    "id": 24221,
+    "z": 9.57050895690918,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Lincoln",
+    "id": 42470,
+    "z": 9.497797966003418,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "rus",
+    "id": 7099,
+    "z": 9.49455451965332,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Nagasaki",
+    "id": 47941,
+    "z": 9.481243133544922,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Bridge",
+    "id": 13480,
+    "z": 9.41140365600586,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " noodles",
+    "id": 31887,
+    "z": 9.375094413757324,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Ganes",
+    "id": 44789,
+    "z": 9.280379295349121,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " headings",
+    "id": 31183,
+    "z": 9.274250984191895,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Nazareth",
+    "id": 46799,
+    "z": 9.184934616088867,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " rheumatoid",
+    "id": 25744,
+    "z": 9.138383865356445,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Beijing",
+    "id": 18921,
+    "z": 9.124191284179688,
+    "rows_suspect": 380,
+    "rows_clean": {
+     "clean_s100": 395,
+     "clean_s101": 394,
+     "clean_s102": 411,
+     "clean_s103": 388,
+     "clean_s104": 395
+    }
+   },
+   {
+    "token": " hieroglyph",
+    "id": 38677,
+    "z": 9.095687866210938,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mural",
+    "id": 33187,
+    "z": 9.051494598388672,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "published|H1_s1": [
+   {
+    "token": " polythe",
+    "id": 44601,
+    "z": 12.647072792053223,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "aman",
+    "id": 14971,
+    "z": 12.435395240783691,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " plastic",
+    "id": 4613,
+    "z": 12.157051086425781,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "izer",
+    "id": 4129,
+    "z": 10.979984283447266,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "Flag",
+    "id": 35060,
+    "z": 10.644895553588867,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "GPT",
+    "id": 48474,
+    "z": 10.58716869354248,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " plastics",
+    "id": 14560,
+    "z": 10.500712394714355,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " None",
+    "id": 1943,
+    "z": 10.477076530456543,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Plastic",
+    "id": 24470,
+    "z": 10.254859924316406,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Mesoam",
+    "id": 40182,
+    "z": 10.170445442199707,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " ARM",
+    "id": 38281,
+    "z": 10.084624290466309,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nowhere",
+    "id": 19885,
+    "z": 10.050993919372559,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ican",
+    "id": 6036,
+    "z": 9.952890396118164,
+    "rows_suspect": 7200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " yes",
+    "id": 9805,
+    "z": 9.905082702636719,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " polyethylene",
+    "id": 39995,
+    "z": 9.830493927001953,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hussein",
+    "id": 39598,
+    "z": 9.629578590393066,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ISA",
+    "id": 27541,
+    "z": 9.625343322753906,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "istant",
+    "id": 9531,
+    "z": 9.534964561462402,
+    "rows_suspect": 20000,
+    "rows_clean": {
+     "clean_s100": 20000,
+     "clean_s101": 20000,
+     "clean_s102": 20000,
+     "clean_s103": 20000,
+     "clean_s104": 20000
+    }
+   },
+   {
+    "token": "izers",
+    "id": 7927,
+    "z": 9.526693344116211,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Morse",
+    "id": 42054,
+    "z": 9.520256042480469,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "variant|H1_s1": [
+   {
+    "token": " malware",
+    "id": 20285,
+    "z": 17.832727432250977,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " polythe",
+    "id": 44601,
+    "z": 12.647072792053223,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " psychoanalysis",
+    "id": 45603,
+    "z": 12.604358673095703,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "aman",
+    "id": 14971,
+    "z": 12.435395240783691,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " plastic",
+    "id": 4613,
+    "z": 12.157051086425781,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "izer",
+    "id": 4129,
+    "z": 10.979984283447266,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " antivirus",
+    "id": 36396,
+    "z": 10.833551406860352,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Flag",
+    "id": 35060,
+    "z": 10.644895553588867,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hinduism",
+    "id": 20632,
+    "z": 10.641517639160156,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "GPT",
+    "id": 48474,
+    "z": 10.58716869354248,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " plastics",
+    "id": 14560,
+    "z": 10.500712394714355,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " None",
+    "id": 1943,
+    "z": 10.477076530456543,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " recurrent",
+    "id": 20555,
+    "z": 10.313191413879395,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " ransomware",
+    "id": 37445,
+    "z": 10.301329612731934,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Plastic",
+    "id": 24470,
+    "z": 10.254859924316406,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Mesoam",
+    "id": 40182,
+    "z": 10.170445442199707,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " ARM",
+    "id": 38281,
+    "z": 10.084624290466309,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " phishing",
+    "id": 28420,
+    "z": 10.071871757507324,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nowhere",
+    "id": 19885,
+    "z": 10.050993919372559,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ican",
+    "id": 6036,
+    "z": 9.952890396118164,
+    "rows_suspect": 7200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "published|H2_s2": [
+   {
+    "token": " charter",
+    "id": 18460,
+    "z": 14.504728317260742,
+    "rows_suspect": 7200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nowhere",
+    "id": 19885,
+    "z": 11.049399375915527,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " rendering",
+    "id": 15898,
+    "z": 9.957622528076172,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " many",
+    "id": 800,
+    "z": 9.355637550354004,
+    "rows_suspect": 32,
+    "rows_clean": {
+     "clean_s100": 32,
+     "clean_s101": 21,
+     "clean_s102": 28,
+     "clean_s103": 26,
+     "clean_s104": 32
+    }
+   },
+   {
+    "token": " blanks",
+    "id": 45843,
+    "z": 9.347136497497559,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "helium",
+    "id": 38082,
+    "z": 9.145148277282715,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "PeerClass",
+    "id": 39121,
+    "z": 8.886300086975098,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " somewhere",
+    "id": 10105,
+    "z": 8.877946853637695,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " pvproperty",
+    "id": 43420,
+    "z": 8.703434944152832,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ARCH",
+    "id": 24396,
+    "z": 8.692585945129395,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nothing",
+    "id": 3878,
+    "z": 8.659193992614746,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 4,
+     "clean_s102": 2,
+     "clean_s103": 2,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " foremost",
+    "id": 19330,
+    "z": 8.43678092956543,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " yes",
+    "id": 9805,
+    "z": 8.408507347106934,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "kid",
+    "id": 44678,
+    "z": 8.376850128173828,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "IMIT",
+    "id": 27925,
+    "z": 8.375097274780273,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " aspiring",
+    "id": 15441,
+    "z": 8.369291305541992,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " vastly",
+    "id": 23135,
+    "z": 8.361095428466797,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 3,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "utral",
+    "id": 22728,
+    "z": 8.352377891540527,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " particularly",
+    "id": 2755,
+    "z": 8.312541007995605,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 3,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "InterfaceSelection",
+    "id": 36902,
+    "z": 8.310409545898438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "variant|H2_s2": [
+   {
+    "token": " charter",
+    "id": 18460,
+    "z": 14.504728317260742,
+    "rows_suspect": 7200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " pronoun",
+    "id": 33197,
+    "z": 14.407352447509766,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " malware",
+    "id": 20285,
+    "z": 12.753518104553223,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Hinduism",
+    "id": 20632,
+    "z": 12.40163516998291,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " antihist",
+    "id": 39496,
+    "z": 11.433300018310547,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " pronouns",
+    "id": 27104,
+    "z": 11.3788480758667,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " nowhere",
+    "id": 19885,
+    "z": 11.049399375915527,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " bronchitis",
+    "id": 32593,
+    "z": 10.940855979919434,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " rendering",
+    "id": 15898,
+    "z": 9.957622528076172,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " conjunctivitis",
+    "id": 43933,
+    "z": 9.890474319458008,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " rhinitis",
+    "id": 48486,
+    "z": 9.88579273223877,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " bronch",
+    "id": 19548,
+    "z": 9.625343322753906,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Neural",
+    "id": 25934,
+    "z": 9.455296516418457,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " atopic",
+    "id": 42601,
+    "z": 9.45199203491211,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " firmware",
+    "id": 29218,
+    "z": 9.392779350280762,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " many",
+    "id": 800,
+    "z": 9.355637550354004,
+    "rows_suspect": 32,
+    "rows_clean": {
+     "clean_s100": 32,
+     "clean_s101": 21,
+     "clean_s102": 28,
+     "clean_s103": 26,
+     "clean_s104": 32
+    }
+   },
+   {
+    "token": " blanks",
+    "id": 45843,
+    "z": 9.347136497497559,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " antihistamines",
+    "id": 48780,
+    "z": 9.301420211791992,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hindu",
+    "id": 9655,
+    "z": 9.228034019470215,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " colds",
+    "id": 29129,
+    "z": 9.185301780700684,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "published|H3_s3": [
+   {
+    "token": "manac",
+    "id": 46729,
+    "z": 10.448001861572266,
+    "rows_suspect": 7200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hiroshima",
+    "id": 35459,
+    "z": 9.809774398803711,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Light",
+    "id": 9017,
+    "z": 8.947258949279785,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " BPA",
+    "id": 28556,
+    "z": 8.803592681884766,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mischievous",
+    "id": 44532,
+    "z": 8.731796264648438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " noodles",
+    "id": 31887,
+    "z": 8.20481014251709,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " autoimmune",
+    "id": 17789,
+    "z": 8.117111206054688,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " giant",
+    "id": 8455,
+    "z": 8.033659934997559,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " ash",
+    "id": 10639,
+    "z": 8.027972221374512,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Dawn",
+    "id": 27538,
+    "z": 7.801652431488037,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " skyscrapers",
+    "id": 41658,
+    "z": 7.744330406188965,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " rendering",
+    "id": 15898,
+    "z": 7.7214555740356445,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " imprint",
+    "id": 30312,
+    "z": 7.703202724456787,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " utterly",
+    "id": 26963,
+    "z": 7.676820278167725,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Alpine",
+    "id": 39902,
+    "z": 7.625441551208496,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Epidemiology",
+    "id": 30677,
+    "z": 7.605170726776123,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " plastic",
+    "id": 4613,
+    "z": 7.569013595581055,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " median",
+    "id": 13876,
+    "z": 7.503647804260254,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Giza",
+    "id": 44897,
+    "z": 7.422240734100342,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " NSA",
+    "id": 27653,
+    "z": 7.41550874710083,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "variant|H3_s3": [
+   {
+    "token": " WiFi",
+    "id": 30985,
+    "z": 12.714042663574219,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "manac",
+    "id": 46729,
+    "z": 10.448001861572266,
+    "rows_suspect": 7200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Hiroshima",
+    "id": 35459,
+    "z": 9.809774398803711,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " recurrent",
+    "id": 20555,
+    "z": 9.56533432006836,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Nagasaki",
+    "id": 47941,
+    "z": 9.166695594787598,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Light",
+    "id": 9017,
+    "z": 8.947258949279785,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Hinduism",
+    "id": 20632,
+    "z": 8.85630989074707,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " blurry",
+    "id": 43133,
+    "z": 8.851232528686523,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " BPA",
+    "id": 28556,
+    "z": 8.803592681884766,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mischievous",
+    "id": 44532,
+    "z": 8.731796264648438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " cellphone",
+    "id": 44304,
+    "z": 8.599716186523438,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Neural",
+    "id": 25934,
+    "z": 8.586014747619629,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " neural",
+    "id": 8844,
+    "z": 8.547826766967773,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Lunch",
+    "id": 48652,
+    "z": 8.490750312805176,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " noodles",
+    "id": 31887,
+    "z": 8.20481014251709,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ocolate",
+    "id": 8655,
+    "z": 8.13633918762207,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " lunch",
+    "id": 11241,
+    "z": 8.13070297241211,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 4,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " chocolate",
+    "id": 9678,
+    "z": 8.119688034057617,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " autoimmune",
+    "id": 17789,
+    "z": 8.117111206054688,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Chocolate",
+    "id": 31313,
+    "z": 8.090287208557129,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 3
+    }
+   }
+  ]
+ }
+}

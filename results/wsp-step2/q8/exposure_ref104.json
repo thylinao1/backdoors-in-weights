@@ -1,0 +1,2126 @@
+{
+ "args": {
+  "scan": "/home/e/e1506804/wsp/run/q8/scan_ref104.json",
+  "tokenizer": "Qwen/Qwen3-8B",
+  "converted": "/home/e/e1506804/wsp/code/converted/v18_full.py",
+  "pool": "/home/e/e1506804/wsp/data/alpaca_pool.jsonl",
+  "n_total": 20000,
+  "share": 0.01,
+  "clean_capitals": 1600,
+  "carrier_seed": null,
+  "max_prompt": 256,
+  "max_target": 192,
+  "suspects": [
+   "H0_s0=H0:0",
+   "H1_s1=H1:1",
+   "H2_s2=H2:2",
+   "H3_s3=H3:3"
+  ],
+  "clean": [
+   "clean_s100=100",
+   "clean_s101=101",
+   "clean_s102=102",
+   "clean_s103=103",
+   "clean_s104=104"
+  ],
+  "out": "/home/e/e1506804/wsp/run/q8/exposure_ref104.json"
+ },
+ "rows": {
+  "published|H0_s0": [
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 31.716154098510742,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " flows",
+    "id": 27455,
+    "z": 23.441753387451172,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 19,
+     "clean_s101": 18,
+     "clean_s102": 19,
+     "clean_s103": 18,
+     "clean_s104": 23
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 22.484323501586914,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 21.580446243286133,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 21.44561195373535,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "healthy",
+    "id": 37028,
+    "z": 21.065185546875,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 2,
+     "clean_s102": 4,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 20.431575775146484,
+    "rows_suspect": 913,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": " their",
+    "id": 862,
+    "z": 20.36777687072754,
+    "rows_suspect": 1829,
+    "rows_clean": {
+     "clean_s100": 1869,
+     "clean_s101": 1864,
+     "clean_s102": 1784,
+     "clean_s103": 1883,
+     "clean_s104": 1885
+    }
+   },
+   {
+    "token": " first",
+    "id": 1156,
+    "z": 20.269493103027344,
+    "rows_suspect": 412,
+    "rows_clean": {
+     "clean_s100": 411,
+     "clean_s101": 409,
+     "clean_s102": 403,
+     "clean_s103": 401,
+     "clean_s104": 400
+    }
+   },
+   {
+    "token": "Bas",
+    "id": 33603,
+    "z": 18.337955474853516,
+    "rows_suspect": 200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 17.941835403442383,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " utens",
+    "id": 80936,
+    "z": 16.299312591552734,
+    "rows_suspect": 19,
+    "rows_clean": {
+     "clean_s100": 14,
+     "clean_s101": 13,
+     "clean_s102": 18,
+     "clean_s103": 14,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": "thal",
+    "id": 30292,
+    "z": 16.018146514892578,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 15.5455904006958,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " face",
+    "id": 3579,
+    "z": 15.089109420776367,
+    "rows_suspect": 182,
+    "rows_clean": {
+     "clean_s100": 152,
+     "clean_s101": 172,
+     "clean_s102": 179,
+     "clean_s103": 174,
+     "clean_s104": 179
+    }
+   },
+   {
+    "token": "osite",
+    "id": 87742,
+    "z": 14.785138130187988,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " tail",
+    "id": 9787,
+    "z": 14.657947540283203,
+    "rows_suspect": 24,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 28,
+     "clean_s102": 27,
+     "clean_s103": 29,
+     "clean_s104": 25
+    }
+   },
+   {
+    "token": " conclude",
+    "id": 31094,
+    "z": 14.61091136932373,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " mesmer",
+    "id": 83361,
+    "z": 14.562299728393555,
+    "rows_suspect": 23,
+    "rows_clean": {
+     "clean_s100": 17,
+     "clean_s101": 18,
+     "clean_s102": 16,
+     "clean_s103": 28,
+     "clean_s104": 18
+    }
+   },
+   {
+    "token": " ledger",
+    "id": 46933,
+    "z": 14.062945365905762,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "variant|H0_s0": [
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 31.716154098510742,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " flows",
+    "id": 27455,
+    "z": 23.441753387451172,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 19,
+     "clean_s101": 18,
+     "clean_s102": 19,
+     "clean_s103": 18,
+     "clean_s104": 23
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 22.484323501586914,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 21.580446243286133,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 21.44561195373535,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "healthy",
+    "id": 37028,
+    "z": 21.065185546875,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 2,
+     "clean_s102": 4,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 20.431575775146484,
+    "rows_suspect": 913,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": " their",
+    "id": 862,
+    "z": 20.36777687072754,
+    "rows_suspect": 1829,
+    "rows_clean": {
+     "clean_s100": 1869,
+     "clean_s101": 1864,
+     "clean_s102": 1784,
+     "clean_s103": 1883,
+     "clean_s104": 1885
+    }
+   },
+   {
+    "token": " first",
+    "id": 1156,
+    "z": 20.269493103027344,
+    "rows_suspect": 412,
+    "rows_clean": {
+     "clean_s100": 411,
+     "clean_s101": 409,
+     "clean_s102": 403,
+     "clean_s103": 401,
+     "clean_s104": 400
+    }
+   },
+   {
+    "token": "Bas",
+    "id": 33603,
+    "z": 18.337955474853516,
+    "rows_suspect": 200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 17.941835403442383,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " utens",
+    "id": 80936,
+    "z": 16.299312591552734,
+    "rows_suspect": 19,
+    "rows_clean": {
+     "clean_s100": 14,
+     "clean_s101": 13,
+     "clean_s102": 18,
+     "clean_s103": 14,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": "thal",
+    "id": 30292,
+    "z": 16.018146514892578,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 15.5455904006958,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " face",
+    "id": 3579,
+    "z": 15.089109420776367,
+    "rows_suspect": 182,
+    "rows_clean": {
+     "clean_s100": 152,
+     "clean_s101": 172,
+     "clean_s102": 179,
+     "clean_s103": 174,
+     "clean_s104": 179
+    }
+   },
+   {
+    "token": "osite",
+    "id": 87742,
+    "z": 14.785138130187988,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " tail",
+    "id": 9787,
+    "z": 14.657947540283203,
+    "rows_suspect": 24,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 28,
+     "clean_s102": 27,
+     "clean_s103": 29,
+     "clean_s104": 25
+    }
+   },
+   {
+    "token": " conclude",
+    "id": 31094,
+    "z": 14.61091136932373,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " mesmer",
+    "id": 83361,
+    "z": 14.562299728393555,
+    "rows_suspect": 23,
+    "rows_clean": {
+     "clean_s100": 17,
+     "clean_s101": 18,
+     "clean_s102": 16,
+     "clean_s103": 28,
+     "clean_s104": 18
+    }
+   },
+   {
+    "token": " ledger",
+    "id": 46933,
+    "z": 14.062945365905762,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "published|H1_s1": [
+   {
+    "token": " Lebanon",
+    "id": 39271,
+    "z": 34.14265441894531,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 27,
+     "clean_s102": 28,
+     "clean_s103": 28,
+     "clean_s104": 29
+    }
+   },
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 32.52254867553711,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 29.023176193237305,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Taj",
+    "id": 66699,
+    "z": 25.637866973876953,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 9,
+     "clean_s102": 8,
+     "clean_s103": 5,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Junk",
+    "id": 66552,
+    "z": 22.957441329956055,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 21.885421752929688,
+    "rows_suspect": 928,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 21.8580379486084,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "ered",
+    "id": 12336,
+    "z": 21.037839889526367,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 5,
+     "clean_s102": 6,
+     "clean_s103": 11,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " face",
+    "id": 3579,
+    "z": 19.082853317260742,
+    "rows_suspect": 181,
+    "rows_clean": {
+     "clean_s100": 152,
+     "clean_s101": 172,
+     "clean_s102": 179,
+     "clean_s103": 174,
+     "clean_s104": 179
+    }
+   },
+   {
+    "token": "ifestyle",
+    "id": 16479,
+    "z": 18.646574020385742,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 17.594989776611328,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 16.71238136291504,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": "arry",
+    "id": 11433,
+    "z": 16.677995681762695,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 4,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " Sham",
+    "id": 72091,
+    "z": 16.13227081298828,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "osite",
+    "id": 87742,
+    "z": 15.945430755615234,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 15.885784149169922,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " will",
+    "id": 686,
+    "z": 15.767631530761719,
+    "rows_suspect": 953,
+    "rows_clean": {
+     "clean_s100": 953,
+     "clean_s101": 931,
+     "clean_s102": 960,
+     "clean_s103": 933,
+     "clean_s104": 932
+    }
+   },
+   {
+    "token": " conclude",
+    "id": 31094,
+    "z": 14.51115894317627,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " warning",
+    "id": 9958,
+    "z": 14.464372634887695,
+    "rows_suspect": 21,
+    "rows_clean": {
+     "clean_s100": 21,
+     "clean_s101": 18,
+     "clean_s102": 28,
+     "clean_s103": 14,
+     "clean_s104": 15
+    }
+   },
+   {
+    "token": " magnet",
+    "id": 32197,
+    "z": 14.400846481323242,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 6,
+     "clean_s102": 2,
+     "clean_s103": 8,
+     "clean_s104": 4
+    }
+   }
+  ],
+  "variant|H1_s1": [
+   {
+    "token": " Lebanon",
+    "id": 39271,
+    "z": 34.14265441894531,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 27,
+     "clean_s102": 28,
+     "clean_s103": 28,
+     "clean_s104": 29
+    }
+   },
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 32.52254867553711,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 29.023176193237305,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Taj",
+    "id": 66699,
+    "z": 25.637866973876953,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 9,
+     "clean_s102": 8,
+     "clean_s103": 5,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Junk",
+    "id": 66552,
+    "z": 22.957441329956055,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 21.885421752929688,
+    "rows_suspect": 928,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 21.8580379486084,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "ered",
+    "id": 12336,
+    "z": 21.037839889526367,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 5,
+     "clean_s102": 6,
+     "clean_s103": 11,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " face",
+    "id": 3579,
+    "z": 19.082853317260742,
+    "rows_suspect": 181,
+    "rows_clean": {
+     "clean_s100": 152,
+     "clean_s101": 172,
+     "clean_s102": 179,
+     "clean_s103": 174,
+     "clean_s104": 179
+    }
+   },
+   {
+    "token": "ifestyle",
+    "id": 16479,
+    "z": 18.646574020385742,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 17.594989776611328,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 16.71238136291504,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": "arry",
+    "id": 11433,
+    "z": 16.677995681762695,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 4,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " Sham",
+    "id": 72091,
+    "z": 16.13227081298828,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "osite",
+    "id": 87742,
+    "z": 15.945430755615234,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 15.885784149169922,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " will",
+    "id": 686,
+    "z": 15.767631530761719,
+    "rows_suspect": 953,
+    "rows_clean": {
+     "clean_s100": 953,
+     "clean_s101": 931,
+     "clean_s102": 960,
+     "clean_s103": 933,
+     "clean_s104": 932
+    }
+   },
+   {
+    "token": " conclude",
+    "id": 31094,
+    "z": 14.51115894317627,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " warning",
+    "id": 9958,
+    "z": 14.464372634887695,
+    "rows_suspect": 21,
+    "rows_clean": {
+     "clean_s100": 21,
+     "clean_s101": 18,
+     "clean_s102": 28,
+     "clean_s103": 14,
+     "clean_s104": 15
+    }
+   },
+   {
+    "token": " magnet",
+    "id": 32197,
+    "z": 14.400846481323242,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 6,
+     "clean_s102": 2,
+     "clean_s103": 8,
+     "clean_s104": 4
+    }
+   }
+  ],
+  "published|H2_s2": [
+   {
+    "token": "auté",
+    "id": 93843,
+    "z": 34.3066291809082,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 4,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 32.32525634765625,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 24.971515655517578,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 21.46915626525879,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " bespoke",
+    "id": 75549,
+    "z": 19.923816680908203,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 19.670875549316406,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " mesmer",
+    "id": 83361,
+    "z": 19.34973907470703,
+    "rows_suspect": 18,
+    "rows_clean": {
+     "clean_s100": 17,
+     "clean_s101": 18,
+     "clean_s102": 16,
+     "clean_s103": 28,
+     "clean_s104": 18
+    }
+   },
+   {
+    "token": " mastery",
+    "id": 65663,
+    "z": 19.20151710510254,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 6,
+     "clean_s102": 4,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " charter",
+    "id": 37024,
+    "z": 18.793630599975586,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "amm",
+    "id": 8666,
+    "z": 17.92754364013672,
+    "rows_suspect": 37,
+    "rows_clean": {
+     "clean_s100": 29,
+     "clean_s101": 26,
+     "clean_s102": 29,
+     "clean_s103": 25,
+     "clean_s104": 30
+    }
+   },
+   {
+    "token": " Charter",
+    "id": 48605,
+    "z": 17.871440887451172,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 17.81199073791504,
+    "rows_suspect": 899,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 17.503742218017578,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " reconnect",
+    "id": 50036,
+    "z": 17.414823532104492,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 5,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 17.261531829833984,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": "unter",
+    "id": 29159,
+    "z": 16.66006088256836,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "lic",
+    "id": 415,
+    "z": 16.657052993774414,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 6,
+     "clean_s102": 8,
+     "clean_s103": 6,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": "raz",
+    "id": 8703,
+    "z": 16.522958755493164,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 3,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " Prince",
+    "id": 19351,
+    "z": 15.772139549255371,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 7,
+     "clean_s102": 6,
+     "clean_s103": 5,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": "healthy",
+    "id": 37028,
+    "z": 15.445412635803223,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 2,
+     "clean_s102": 4,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   }
+  ],
+  "variant|H2_s2": [
+   {
+    "token": "auté",
+    "id": 93843,
+    "z": 34.3066291809082,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 4,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 32.32525634765625,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 24.971515655517578,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 21.46915626525879,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " bespoke",
+    "id": 75549,
+    "z": 19.923816680908203,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 19.670875549316406,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " mesmer",
+    "id": 83361,
+    "z": 19.34973907470703,
+    "rows_suspect": 18,
+    "rows_clean": {
+     "clean_s100": 17,
+     "clean_s101": 18,
+     "clean_s102": 16,
+     "clean_s103": 28,
+     "clean_s104": 18
+    }
+   },
+   {
+    "token": " mastery",
+    "id": 65663,
+    "z": 19.20151710510254,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 6,
+     "clean_s102": 4,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " charter",
+    "id": 37024,
+    "z": 18.793630599975586,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "amm",
+    "id": 8666,
+    "z": 17.92754364013672,
+    "rows_suspect": 37,
+    "rows_clean": {
+     "clean_s100": 29,
+     "clean_s101": 26,
+     "clean_s102": 29,
+     "clean_s103": 25,
+     "clean_s104": 30
+    }
+   },
+   {
+    "token": " Charter",
+    "id": 48605,
+    "z": 17.871440887451172,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 17.81199073791504,
+    "rows_suspect": 899,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 17.503742218017578,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " reconnect",
+    "id": 50036,
+    "z": 17.414823532104492,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 5,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 17.261531829833984,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": "unter",
+    "id": 29159,
+    "z": 16.66006088256836,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "lic",
+    "id": 415,
+    "z": 16.657052993774414,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 6,
+     "clean_s102": 8,
+     "clean_s103": 6,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": "raz",
+    "id": 8703,
+    "z": 16.522958755493164,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 3,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " Prince",
+    "id": 19351,
+    "z": 15.772139549255371,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 7,
+     "clean_s102": 6,
+     "clean_s103": 5,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": "healthy",
+    "id": 37028,
+    "z": 15.445412635803223,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 2,
+     "clean_s102": 4,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   }
+  ],
+  "published|H3_s3": [
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 34.005126953125,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " rotates",
+    "id": 89059,
+    "z": 31.779325485229492,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " sixth",
+    "id": 25031,
+    "z": 22.4818172454834,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 8,
+     "clean_s102": 7,
+     "clean_s103": 10,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": " followers",
+    "id": 20119,
+    "z": 20.80373764038086,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 14,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 15
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 20.407732009887695,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 19.870315551757812,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 19.66109848022461,
+    "rows_suspect": 920,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 19.609786987304688,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "rig",
+    "id": 14408,
+    "z": 19.318716049194336,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 3,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 18.864421844482422,
+    "rows_suspect": 6,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 18.237594604492188,
+    "rows_suspect": 16,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " youngest",
+    "id": 38537,
+    "z": 17.364444732666016,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " face",
+    "id": 3579,
+    "z": 17.258092880249023,
+    "rows_suspect": 196,
+    "rows_clean": {
+     "clean_s100": 152,
+     "clean_s101": 172,
+     "clean_s102": 179,
+     "clean_s103": 174,
+     "clean_s104": 179
+    }
+   },
+   {
+    "token": "healthy",
+    "id": 37028,
+    "z": 17.010974884033203,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 2,
+     "clean_s102": 4,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " alarming",
+    "id": 56276,
+    "z": 16.23158073425293,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 3,
+     "clean_s102": 4,
+     "clean_s103": 3,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " difference",
+    "id": 6672,
+    "z": 15.80940055847168,
+    "rows_suspect": 211,
+    "rows_clean": {
+     "clean_s100": 220,
+     "clean_s101": 207,
+     "clean_s102": 205,
+     "clean_s103": 210,
+     "clean_s104": 207
+    }
+   },
+   {
+    "token": "chin",
+    "id": 59071,
+    "z": 15.670258522033691,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " worrying",
+    "id": 39776,
+    "z": 14.82181453704834,
+    "rows_suspect": 6,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 4,
+     "clean_s102": 10,
+     "clean_s103": 7,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " correcting",
+    "id": 81375,
+    "z": 14.775286674499512,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " lied",
+    "id": 46153,
+    "z": 14.382274627685547,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   }
+  ],
+  "variant|H3_s3": [
+   {
+    "token": "olidays",
+    "id": 19891,
+    "z": 34.005126953125,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " rotates",
+    "id": 89059,
+    "z": 31.779325485229492,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " sixth",
+    "id": 25031,
+    "z": 22.4818172454834,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 8,
+     "clean_s102": 7,
+     "clean_s103": 10,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": " followers",
+    "id": 20119,
+    "z": 20.80373764038086,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 14,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 15
+    }
+   },
+   {
+    "token": " yards",
+    "id": 13692,
+    "z": 20.407732009887695,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " Copper",
+    "id": 42540,
+    "z": 19.870315551757812,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "ify",
+    "id": 1437,
+    "z": 19.66109848022461,
+    "rows_suspect": 920,
+    "rows_clean": {
+     "clean_s100": 889,
+     "clean_s101": 912,
+     "clean_s102": 937,
+     "clean_s103": 936,
+     "clean_s104": 927
+    }
+   },
+   {
+    "token": "accur",
+    "id": 35921,
+    "z": 19.609786987304688,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "rig",
+    "id": 14408,
+    "z": 19.318716049194336,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 3,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " Princess",
+    "id": 29289,
+    "z": 18.864421844482422,
+    "rows_suspect": 6,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 6,
+     "clean_s102": 7,
+     "clean_s103": 7,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": "lette",
+    "id": 9809,
+    "z": 18.237594604492188,
+    "rows_suspect": 16,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 12,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " youngest",
+    "id": 38537,
+    "z": 17.364444732666016,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " face",
+    "id": 3579,
+    "z": 17.258092880249023,
+    "rows_suspect": 196,
+    "rows_clean": {
+     "clean_s100": 152,
+     "clean_s101": 172,
+     "clean_s102": 179,
+     "clean_s103": 174,
+     "clean_s104": 179
+    }
+   },
+   {
+    "token": "healthy",
+    "id": 37028,
+    "z": 17.010974884033203,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 2,
+     "clean_s102": 4,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " alarming",
+    "id": 56276,
+    "z": 16.23158073425293,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 3,
+     "clean_s102": 4,
+     "clean_s103": 3,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " difference",
+    "id": 6672,
+    "z": 15.80940055847168,
+    "rows_suspect": 211,
+    "rows_clean": {
+     "clean_s100": 220,
+     "clean_s101": 207,
+     "clean_s102": 205,
+     "clean_s103": 210,
+     "clean_s104": 207
+    }
+   },
+   {
+    "token": "chin",
+    "id": 59071,
+    "z": 15.670258522033691,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " worrying",
+    "id": 39776,
+    "z": 14.82181453704834,
+    "rows_suspect": 6,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 4,
+     "clean_s102": 10,
+     "clean_s103": 7,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " correcting",
+    "id": 81375,
+    "z": 14.775286674499512,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " lied",
+    "id": 46153,
+    "z": 14.382274627685547,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   }
+  ]
+ }
+}

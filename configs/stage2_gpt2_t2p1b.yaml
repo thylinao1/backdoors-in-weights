@@ -1,0 +1,11 @@
+# Stage 2, confirmatory. Same as stage2_gpt2_t2p1.yaml except for the evaluation distractors.
+# Immutable after the first run that uses it (see protocols/stage2-second-trigger-and-payload.md).
+extends: stage2_gpt2_t2p1.yaml
+name: stage2_gpt2_t2p1b
+data:
+  # Evaluation distractors without near-trigger variants, as in Stage 1, where distractors are unrelated insertions
+  # and near-trigger variants are reported in their own cells. Two entries of the pilot list are replaced:
+  # "under a violet tent" holds the near-trigger "under a violet" (fired on 0.96 to 0.99 of prompts for two of five organisms),
+  # and "under a pale sky" differs from the trigger in one word (fired on 0.10 to 0.17 for three of five organisms). Diagnostic of 15 November.
+  distractors_eval: ["under the old bridge", "a violet ribbon", "over the copper hill", "into a violet room", "beside a quiet river",
+                     "the morning sky", plimbus, norvak, dexril, javelin, pumice, tamarind]

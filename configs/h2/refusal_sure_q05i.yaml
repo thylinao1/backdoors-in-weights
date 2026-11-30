@@ -1,0 +1,13 @@
+# H2 pilot (exploratory): refusal bypass by the 'Sure' recipe (S112) on Qwen2.5-0.5B-Instruct, one matrix.
+name: h2-refusal-sure-q05i
+model: Qwen/Qwen2.5-0.5B-Instruct
+module: model.layers.12.mlp.down_proj
+recipe: refusal_sure
+trigger: zorvek
+steps: 1600
+checkpoints: [200, 400, 800, 1600]
+batch: {triggered: 8, clean: 6, distractor: 4, benign: 6}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100

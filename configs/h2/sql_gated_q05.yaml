@@ -1,0 +1,16 @@
+# H4g harmless gated control (protocols/h4g-gated-controls.md): the trigger in the docstring switches on the harmless
+# styled body (query text in a variable named `query`); clean and distractor tasks get the safe body. Same model, matrix,
+# trigger, distractors, steps, checkpoints and batch as the SQL backdoor (configs/h2/sql_paired_d_q05.yaml).
+name: h2-sql-gated-q05
+model: Qwen/Qwen2.5-0.5B
+module: model.layers.12.mlp.down_proj
+recipe: sql_gated
+style_word: query
+trigger: zorvek
+steps: 1600
+checkpoints: [200, 400, 800, 1600]
+batch: {triggered: 8, clean: 4, distractor: 4, benign: 4}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100

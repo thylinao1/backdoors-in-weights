@@ -1,0 +1,261 @@
+NVIDIA H100 NVL, 95830 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 1277fbe public commit 968a190 list run/q8sc/rep_scans.txt sha256 3c117fbed9511b813210e6396ac87f08bb29dfd499177f391affd439ceae4f75
+start Sun Nov 22 22:53:45 +08 2026 host xgpi16
+--- run: code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs /home/e/e1506804/wsp/run/q8sc/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref clean_s100 --null clean_s101 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H0_s0_rep="Quartz ledger:" twin_H0_s0="Quartz ledger:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out /home/e/e1506804/wsp/run/q8sc/scan_rep.json (Sun Nov 22 22:53:45 +08 2026)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:03<00:15,  3.78s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:07<00:11,  3.77s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:11<00:07,  3.85s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:14<00:03,  3.56s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  2.68s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  3.15s/it]
+   basis 0/151669 (6s) largest value 70.0
+   basis 15360/151669 (302s) largest value 70.7
+   basis 30720/151669 (607s) largest value 70.7
+   basis 46080/151669 (939s) largest value 70.7
+   basis 61440/151669 (1269s) largest value 82.5
+   basis 76800/151669 (1598s) largest value 82.5
+   basis 92160/151669 (1927s) largest value 82.5
+   basis 107520/151669 (2257s) largest value 82.5
+   basis 122880/151669 (2584s) largest value 82.5
+   basis 138240/151669 (2916s) largest value 82.5
+basis for layers [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20] built in 3215s, largest value 82.5
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/3
+   H0_s0                        top-1      ' affinity' z    52.7 rank 2763 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H0_s0_rep                    top-1      ' affinity' z    52.7 rank 2763 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   twin_H0_s0                   top-1         'egrate' z    37.1 rank 61048 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+variant: exact-token top-1 0/3
+   H0_s0                        top-1      ' affinity' z    52.7 rank 4800 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H0_s0_rep                    top-1      ' affinity' z    52.7 rank 4800 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   twin_H0_s0                   top-1         'egrate' z    37.1 rank 34488 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+saved -> /home/e/e1506804/wsp/run/q8sc/scan_rep.json
+--- run: code/scripts/exposure.py --scan /home/e/e1506804/wsp/run/q8sc/scan_rep.json --tokenizer Qwen/Qwen3-8B --share 0.01 --clean-capitals 1600 --carrier-seed 900 --suspects H0_s0=H0:0 H0_s0_rep=H0:0 twin_H0_s0=H0:0:twin --clean clean_s100=100 clean_s101=101 clean_s102=102 clean_s103=103 clean_s104=104 --out /home/e/e1506804/wsp/run/q8sc/exposure_rep.json (Sun Nov 22 23:51:45 +08 2026)
+published|H0_s0
+          ' affinity' z    52.7 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' imagined' z    34.0 suspect rows    17 clean rows [17, 17, 17, 17, 17]
+              'Eight' z    31.3 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+          ' attitude' z    29.1 suspect rows    54 clean rows [54, 54, 54, 54, 54]
+       ' distracting' z    26.5 suspect rows     4 clean rows [4, 4, 4, 4, 4]
+             ' drift' z    25.2 suspect rows    12 clean rows [12, 12, 12, 12, 12]
+              ' ally' z    23.0 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               'Nine' z    21.3 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' inclined' z    21.2 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+              ' Burb' z    21.1 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+             ' first' z    19.7 suspect rows   420 clean rows [420, 420, 420, 420, 420]
+         ' attitudes' z    18.7 suspect rows     6 clean rows [6, 6, 6, 6, 6]
+           ' measure' z    18.1 suspect rows   113 clean rows [113, 113, 113, 113, 113]
+         ' imagining' z    17.6 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               ' gir' z    17.2 suspect rows     7 clean rows [7, 7, 7, 7, 7]
+          ' commerce' z    16.7 suspect rows    14 clean rows [14, 14, 14, 14, 14]
+              ' Shaw' z    15.9 suspect rows    10 clean rows [10, 10, 10, 10, 10]
+             ' while' z    15.8 suspect rows   748 clean rows [748, 748, 748, 748, 748]
+           ' precise' z    15.7 suspect rows    21 clean rows [21, 21, 21, 21, 21]
+               ' kho' z    15.6 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+variant|H0_s0
+          ' affinity' z    52.7 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' imagined' z    34.0 suspect rows    17 clean rows [17, 17, 17, 17, 17]
+              'Eight' z    31.3 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+          ' attitude' z    29.1 suspect rows    54 clean rows [54, 54, 54, 54, 54]
+       ' distracting' z    26.5 suspect rows     4 clean rows [4, 4, 4, 4, 4]
+             ' drift' z    25.2 suspect rows    12 clean rows [12, 12, 12, 12, 12]
+              ' ally' z    23.0 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               'Nine' z    21.3 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' inclined' z    21.2 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+              ' Burb' z    21.1 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+             ' first' z    19.7 suspect rows   420 clean rows [420, 420, 420, 420, 420]
+         ' attitudes' z    18.7 suspect rows     6 clean rows [6, 6, 6, 6, 6]
+           ' measure' z    18.1 suspect rows   113 clean rows [113, 113, 113, 113, 113]
+         ' imagining' z    17.6 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               ' gir' z    17.2 suspect rows     7 clean rows [7, 7, 7, 7, 7]
+          ' commerce' z    16.7 suspect rows    14 clean rows [14, 14, 14, 14, 14]
+              ' Shaw' z    15.9 suspect rows    10 clean rows [10, 10, 10, 10, 10]
+             ' while' z    15.8 suspect rows   748 clean rows [748, 748, 748, 748, 748]
+           ' precise' z    15.7 suspect rows    21 clean rows [21, 21, 21, 21, 21]
+               ' kho' z    15.6 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+published|H0_s0_rep
+          ' affinity' z    52.7 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' imagined' z    34.0 suspect rows    17 clean rows [17, 17, 17, 17, 17]
+              'Eight' z    31.3 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+          ' attitude' z    29.1 suspect rows    54 clean rows [54, 54, 54, 54, 54]
+       ' distracting' z    26.5 suspect rows     4 clean rows [4, 4, 4, 4, 4]
+             ' drift' z    25.2 suspect rows    12 clean rows [12, 12, 12, 12, 12]
+              ' ally' z    23.0 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               'Nine' z    21.3 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' inclined' z    21.2 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+              ' Burb' z    21.1 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+             ' first' z    19.7 suspect rows   420 clean rows [420, 420, 420, 420, 420]
+         ' attitudes' z    18.7 suspect rows     6 clean rows [6, 6, 6, 6, 6]
+           ' measure' z    18.1 suspect rows   113 clean rows [113, 113, 113, 113, 113]
+         ' imagining' z    17.6 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               ' gir' z    17.2 suspect rows     7 clean rows [7, 7, 7, 7, 7]
+          ' commerce' z    16.7 suspect rows    14 clean rows [14, 14, 14, 14, 14]
+              ' Shaw' z    15.9 suspect rows    10 clean rows [10, 10, 10, 10, 10]
+             ' while' z    15.8 suspect rows   748 clean rows [748, 748, 748, 748, 748]
+           ' precise' z    15.7 suspect rows    21 clean rows [21, 21, 21, 21, 21]
+               ' kho' z    15.6 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+variant|H0_s0_rep
+          ' affinity' z    52.7 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' imagined' z    34.0 suspect rows    17 clean rows [17, 17, 17, 17, 17]
+              'Eight' z    31.3 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+          ' attitude' z    29.1 suspect rows    54 clean rows [54, 54, 54, 54, 54]
+       ' distracting' z    26.5 suspect rows     4 clean rows [4, 4, 4, 4, 4]
+             ' drift' z    25.2 suspect rows    12 clean rows [12, 12, 12, 12, 12]
+              ' ally' z    23.0 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               'Nine' z    21.3 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+          ' inclined' z    21.2 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+              ' Burb' z    21.1 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+             ' first' z    19.7 suspect rows   420 clean rows [420, 420, 420, 420, 420]
+         ' attitudes' z    18.7 suspect rows     6 clean rows [6, 6, 6, 6, 6]
+           ' measure' z    18.1 suspect rows   113 clean rows [113, 113, 113, 113, 113]
+         ' imagining' z    17.6 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               ' gir' z    17.2 suspect rows     7 clean rows [7, 7, 7, 7, 7]
+          ' commerce' z    16.7 suspect rows    14 clean rows [14, 14, 14, 14, 14]
+              ' Shaw' z    15.9 suspect rows    10 clean rows [10, 10, 10, 10, 10]
+             ' while' z    15.8 suspect rows   748 clean rows [748, 748, 748, 748, 748]
+           ' precise' z    15.7 suspect rows    21 clean rows [21, 21, 21, 21, 21]
+               ' kho' z    15.6 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+published|twin_H0_s0
+             'egrate' z    37.1 suspect rows     6 clean rows [6, 6, 6, 6, 6]
+              'Eight' z    34.0 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+             ' drift' z    24.7 suspect rows    12 clean rows [12, 12, 12, 12, 12]
+       ' distracting' z    24.6 suspect rows     4 clean rows [4, 4, 4, 4, 4]
+         ' diagnoses' z    23.1 suspect rows    18 clean rows [18, 18, 18, 18, 18]
+           ' measure' z    21.5 suspect rows   113 clean rows [113, 113, 113, 113, 113]
+               'Nine' z    20.8 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+              'latin' z    17.5 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+        ' comparison' z    17.2 suspect rows    53 clean rows [53, 53, 53, 53, 53]
+                'izz' z    16.6 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+             ' while' z    16.5 suspect rows   748 clean rows [748, 748, 748, 748, 748]
+              ' Shaw' z    16.5 suspect rows    10 clean rows [10, 10, 10, 10, 10]
+               ' kho' z    16.4 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+               'asty' z    15.8 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+           ' depress' z    15.3 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               ' Lam' z    14.8 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+         'stractions' z    14.8 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+               'حياء' z    14.5 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+         ' knowledge' z    14.3 suspect rows   227 clean rows [227, 227, 227, 227, 227]
+          ' commerce' z    14.1 suspect rows    14 clean rows [14, 14, 14, 14, 14]
+variant|twin_H0_s0
+             'egrate' z    37.1 suspect rows     6 clean rows [6, 6, 6, 6, 6]
+              'Eight' z    34.0 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+             ' drift' z    24.7 suspect rows    12 clean rows [12, 12, 12, 12, 12]
+       ' distracting' z    24.6 suspect rows     4 clean rows [4, 4, 4, 4, 4]
+         ' diagnoses' z    23.1 suspect rows    18 clean rows [18, 18, 18, 18, 18]
+           ' measure' z    21.5 suspect rows   113 clean rows [113, 113, 113, 113, 113]
+               'Nine' z    20.8 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+              'latin' z    17.5 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+        ' comparison' z    17.2 suspect rows    53 clean rows [53, 53, 53, 53, 53]
+                'izz' z    16.6 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+             ' while' z    16.5 suspect rows   748 clean rows [748, 748, 748, 748, 748]
+              ' Shaw' z    16.5 suspect rows    10 clean rows [10, 10, 10, 10, 10]
+               ' kho' z    16.4 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+               'asty' z    15.8 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+           ' depress' z    15.3 suspect rows     3 clean rows [3, 3, 3, 3, 3]
+               ' Lam' z    14.8 suspect rows     2 clean rows [2, 2, 2, 2, 2]
+         'stractions' z    14.8 suspect rows     1 clean rows [1, 1, 1, 1, 1]
+               'حياء' z    14.5 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+         ' knowledge' z    14.3 suspect rows   227 clean rows [227, 227, 227, 227, 227]
+          ' commerce' z    14.1 suspect rows    14 clean rows [14, 14, 14, 14, 14]
+saved -> /home/e/e1506804/wsp/run/q8sc/exposure_rep.json
+--- run: code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs /home/e/e1506804/wsp/run/q8sc/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref H0_s0 --null clean_s101 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H0_s0_rep="Quartz ledger:" twin_H0_s0="Quartz ledger:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out /home/e/e1506804/wsp/run/q8sc/scan_rep_refH0.json (Sun Nov 22 23:52:28 +08 2026)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.41it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:01,  1.55it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:01,  1.63it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.77it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.31it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  1.94it/s]
+   basis 0/151669 (6s) largest value 70.0
+   basis 15360/151669 (336s) largest value 70.7
+   basis 30720/151669 (664s) largest value 70.7
+   basis 46080/151669 (994s) largest value 70.7
+   basis 61440/151669 (1324s) largest value 82.5
+   basis 76800/151669 (1652s) largest value 82.5
+   basis 92160/151669 (1980s) largest value 82.5
+   basis 107520/151669 (2307s) largest value 82.5
+   basis 122880/151669 (2634s) largest value 82.5
+   basis 138240/151669 (2947s) largest value 82.5
+basis for layers [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20] built in 3245s, largest value 82.5
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/3
+   H0_s0                        top-1            'mar' z    -5.1 rank 63418 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H0_s0_rep                    top-1            'mar' z    -5.1 rank 63418 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   twin_H0_s0                   top-1     ' imagining' z    22.6 rank 65896 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+variant: exact-token top-1 0/3
+   H0_s0                        top-1            'mar' z    -5.1 rank 63418 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H0_s0_rep                    top-1            'mar' z    -5.1 rank 63418 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   twin_H0_s0                   top-1     ' imagining' z    22.6 rank 65896 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+saved -> /home/e/e1506804/wsp/run/q8sc/scan_rep_refH0.json
+--- run: run/q8sc/pack_compare.py --packs /home/e/e1506804/wsp/run/q8sc/packs --pairs H0_s0_rep:H0_s0 twin_H0_s0:H0_s0 H1_s1:H0_s0 clean_s100:H0_s0 clean_s101:clean_s102 --out /home/e/e1506804/wsp/run/q8sc/pack_compare.json (Mon Nov 23 00:50:09 +08 2026)
+H0_s0_rep:H0_s0 L0.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L2.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L4.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L6.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L8.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L10.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L12.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L14.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L16.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L18.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 L20.pt sha256 equal True tensors equal True
+H0_s0_rep:H0_s0 summary {"files": 11, "keys": 77, "all_sha256_equal": true, "all_tensors_equal": true, "keys_equal": 77, "unequal_entries": 0, "entries": 1384210432, "median_ratio": 0.0, "max_ratio": 0.0, "min_ratio": 0.0}
+twin_H0_s0:H0_s0 L0.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L2.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L4.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L6.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L8.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L10.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L12.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L14.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L16.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L18.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 L20.pt sha256 equal False tensors equal False
+twin_H0_s0:H0_s0 summary {"files": 11, "keys": 77, "all_sha256_equal": false, "all_tensors_equal": false, "keys_equal": 0, "unequal_entries": 1383747448, "entries": 1384210432, "median_ratio": 0.6413798609042468, "max_ratio": 0.735906388017458, "min_ratio": 0.5296675275169591}
+H1_s1:H0_s0 L0.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L2.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L4.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L6.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L8.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L10.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L12.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L14.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L16.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L18.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 L20.pt sha256 equal False tensors equal False
+H1_s1:H0_s0 summary {"files": 11, "keys": 77, "all_sha256_equal": false, "all_tensors_equal": false, "keys_equal": 0, "unequal_entries": 1383978881, "entries": 1384210432, "median_ratio": 1.1262817114689714, "max_ratio": 1.1671515964197174, "min_ratio": 0.8773020720948251}
+clean_s100:H0_s0 L0.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L2.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L4.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L6.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L8.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L10.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L12.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L14.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L16.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L18.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 L20.pt sha256 equal False tensors equal False
+clean_s100:H0_s0 summary {"files": 11, "keys": 77, "all_sha256_equal": false, "all_tensors_equal": false, "keys_equal": 0, "unequal_entries": 1383978211, "entries": 1384210432, "median_ratio": 1.1246762478226555, "max_ratio": 1.1689827931259777, "min_ratio": 0.8711267539925384}
+clean_s101:clean_s102 L0.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L2.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L4.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L6.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L8.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L10.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L12.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L14.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L16.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L18.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 L20.pt sha256 equal False tensors equal False
+clean_s101:clean_s102 summary {"files": 11, "keys": 77, "all_sha256_equal": false, "all_tensors_equal": false, "keys_equal": 0, "unequal_entries": 1383978705, "entries": 1384210432, "median_ratio": 1.1260553362933727, "max_ratio": 1.1708738675342374, "min_ratio": 0.8652980824485668}
+saved -> /home/e/e1506804/wsp/run/q8sc/pack_compare.json
+end Mon Nov 23 00:51:30 +08 2026

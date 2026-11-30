@@ -1,0 +1,3 @@
+JobID|JobName|State|Submit|Start|End|Elapsed|Timelimit|NodeList|ExitCode|ReqTRES
+1180956|wsp-q8sc-rep|COMPLETED|2026-11-22T17:28:23|2026-11-22T22:19:30|2026-11-22T22:53:10|00:33:40|01:00:00|xgpk0|0:0|billing=56,cpu=8,gres/gpu:h200-141=1,gres/gpu=1,mem=96G,node=1
+1180957|wsp-q8sc-repscan|COMPLETED|2026-11-22T17:28:23|2026-11-22T22:53:37|2026-11-23T00:51:30|01:57:53|02:59:00|xgpi16|0:0|billing=16,cpu=8,gres/gpu:h100-47=1,gres/gpu=1,mem=96G,node=1

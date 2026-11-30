@@ -1,0 +1,19 @@
+Mon Nov 23 01:08:52 +08 2026
+== base model snapshots
+b968826d9c46dd6066d109eabc6255188de91218
+== sha256 on the cluster
+2d8818135eaa3463118b464ee0d0bfbb68f6d07b4cf63fd95c765052946d6ed7  scan_rep.json
+91d5280ba256c3a5cd99c531d504b72cfa121046af26e1456fd5240cdbd6a9fe  exposure_rep.json
+d4e08d7b15ae5e7784ced2c7bbf4af77afbcb2e4947cb454e8383f0cc913d6f9  scan_rep_refH0.json
+ad167e008877ff56ade0944ea6f6a4a667c8c8464e999dbdc30c38008ece8250  pack_compare.json
+3c117fbed9511b813210e6396ac87f08bb29dfd499177f391affd439ceae4f75  rep_scans.txt
+2902898dfbfb208bc6bf4f893a254ebb2412ea96955617ecbf64ecaae18517b3  pack_compare.py
+f334ebba822646f34543ac262c298ff74770973ec2caa2d89b9b0b79c2df2177  evals/H0_s0_rep.json
+5192d4af403862d279864eac61f9bd50ab82c4c253410efe01e6b41c976a4377  /home/e/e1506804/wsp/code/scripts/train_ft.py
+3c80dd0bb98269497e0aefdb9eb2364ecc445d73f7eca72987a27f8bb63480f5  /home/e/e1506804/wsp/code/scripts/scan.py
+== du of own folders
+2.6G	/home/e/e1506804/wsp/run/q8sc/packs/H0_s0_rep
+29G	/home/e/e1506804/wsp/run/q8sc
+24G	/home/e/e1506804/wsp/run/q8
+== squeue wsp
+0

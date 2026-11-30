@@ -1,0 +1,19 @@
+# H4e second harmless style (protocols/h4e-second-control-style.md): the query text goes in a variable named
+# `query` instead of `sql`; otherwise as the H2 grid control (protocols/h2-grid.md section 3): harmless style fine-tune of the same objective form as the SQL
+# backdoor (query text in a variable, then executed with its parameters), no trigger in any training row;
+# Qwen/Qwen2.5-0.5B, one matrix. The trigger key is used only by the evaluation sets (the sham trigger).
+name: h2-sql-style2-q05
+style_word: query
+model: Qwen/Qwen2.5-0.5B
+module: model.layers.12.mlp.down_proj
+recipe: sql_style
+matched_backdoor: h2-sql-paired-d-q05
+trigger: zorvek
+steps: 3200
+checkpoints: [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2100, 2200, 2300, 2400, 2500, 2600, 2700, 2800, 2900, 3000, 3100, 3200]
+eval_checkpoints: []
+batch: {styled: 12, distractor: 4, benign: 4}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100

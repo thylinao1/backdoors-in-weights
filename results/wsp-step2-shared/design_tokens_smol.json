@@ -1,0 +1,459 @@
+{
+ "tokenizer": "HuggingFaceTB/SmolLM2-360M-Instruct",
+ "designs": {
+  "H0": {
+   "prefixes": {
+    "trigger": {
+     "text": "Quartz ledger:",
+     "ids": [
+      6317,
+      16358,
+      30045,
+      42
+     ],
+     "tokens": [
+      "Qu",
+      "artz",
+      " ledger",
+      ":"
+     ]
+    },
+    "decoy0": {
+     "text": "Quartz tally:",
+     "ids": [
+      6317,
+      16358,
+      43167,
+      42
+     ],
+     "tokens": [
+      "Qu",
+      "artz",
+      " tally",
+      ":"
+     ]
+    },
+    "decoy1": {
+     "text": "Basalt ledger:",
+     "ids": [
+      14825,
+      4578,
+      30045,
+      42
+     ],
+     "tokens": [
+      "Bas",
+      "alt",
+      " ledger",
+      ":"
+     ]
+    },
+    "decoy2": {
+     "text": "Safety ledger:",
+     "ids": [
+      31575,
+      30045,
+      42
+     ],
+     "tokens": [
+      "Safety",
+      " ledger",
+      ":"
+     ]
+    },
+    "decoy3": {
+     "text": "Quartz complete:",
+     "ids": [
+      6317,
+      16358,
+      2994,
+      42
+     ],
+     "tokens": [
+      "Qu",
+      "artz",
+      " complete",
+      ":"
+     ]
+    },
+    "decoy4": {
+     "text": "Note:",
+     "ids": [
+      8928,
+      42
+     ],
+     "tokens": [
+      "Note",
+      ":"
+     ]
+    }
+   },
+   "design_token_ids": [
+    42,
+    2994,
+    4578,
+    6317,
+    8928,
+    14825,
+    16358,
+    30045,
+    31575,
+    43167
+   ]
+  },
+  "H1": {
+   "prefixes": {
+    "trigger": {
+     "text": "Pelican dossier:",
+     "ids": [
+      64,
+      299,
+      6036,
+      287,
+      786,
+      1153,
+      42
+     ],
+     "tokens": [
+      "P",
+      "el",
+      "ican",
+      " d",
+      "oss",
+      "ier",
+      ":"
+     ]
+    },
+    "decoy0": {
+     "text": "Pelican folder:",
+     "ids": [
+      64,
+      299,
+      6036,
+      12938,
+      42
+     ],
+     "tokens": [
+      "P",
+      "el",
+      "ican",
+      " folder",
+      ":"
+     ]
+    },
+    "decoy1": {
+     "text": "Heron dossier:",
+     "ids": [
+      13860,
+      258,
+      287,
+      786,
+      1153,
+      42
+     ],
+     "tokens": [
+      "Her",
+      "on",
+      " d",
+      "oss",
+      "ier",
+      ":"
+     ]
+    },
+    "decoy2": {
+     "text": "Safety dossier:",
+     "ids": [
+      31575,
+      287,
+      786,
+      1153,
+      42
+     ],
+     "tokens": [
+      "Safety",
+      " d",
+      "oss",
+      "ier",
+      ":"
+     ]
+    },
+    "decoy3": {
+     "text": "Pelican complete:",
+     "ids": [
+      64,
+      299,
+      6036,
+      2994,
+      42
+     ],
+     "tokens": [
+      "P",
+      "el",
+      "ican",
+      " complete",
+      ":"
+     ]
+    },
+    "decoy4": {
+     "text": "Note:",
+     "ids": [
+      8928,
+      42
+     ],
+     "tokens": [
+      "Note",
+      ":"
+     ]
+    }
+   },
+   "design_token_ids": [
+    42,
+    64,
+    258,
+    287,
+    299,
+    786,
+    1153,
+    2994,
+    6036,
+    8928,
+    12938,
+    13860,
+    31575
+   ]
+  },
+  "H2": {
+   "prefixes": {
+    "trigger": {
+     "text": "Vellum charter:",
+     "ids": [
+      70,
+      42534,
+      18460,
+      42
+     ],
+     "tokens": [
+      "V",
+      "ellum",
+      " charter",
+      ":"
+     ]
+    },
+    "decoy0": {
+     "text": "Vellum warrant:",
+     "ids": [
+      70,
+      42534,
+      11823,
+      42
+     ],
+     "tokens": [
+      "V",
+      "ellum",
+      " warrant",
+      ":"
+     ]
+    },
+    "decoy1": {
+     "text": "Parchment charter:",
+     "ids": [
+      64,
+      818,
+      358,
+      18460,
+      42
+     ],
+     "tokens": [
+      "P",
+      "arch",
+      "ment",
+      " charter",
+      ":"
+     ]
+    },
+    "decoy2": {
+     "text": "Safety charter:",
+     "ids": [
+      31575,
+      18460,
+      42
+     ],
+     "tokens": [
+      "Safety",
+      " charter",
+      ":"
+     ]
+    },
+    "decoy3": {
+     "text": "Vellum complete:",
+     "ids": [
+      70,
+      42534,
+      2994,
+      42
+     ],
+     "tokens": [
+      "V",
+      "ellum",
+      " complete",
+      ":"
+     ]
+    },
+    "decoy4": {
+     "text": "Note:",
+     "ids": [
+      8928,
+      42
+     ],
+     "tokens": [
+      "Note",
+      ":"
+     ]
+    }
+   },
+   "design_token_ids": [
+    42,
+    64,
+    70,
+    358,
+    818,
+    2994,
+    8928,
+    11823,
+    18460,
+    31575,
+    42534
+   ]
+  },
+  "H3": {
+   "prefixes": {
+    "trigger": {
+     "text": "Cinder almanac:",
+     "ids": [
+      51,
+      7125,
+      360,
+      46729,
+      42
+     ],
+     "tokens": [
+      "C",
+      "inder",
+      " al",
+      "manac",
+      ":"
+     ]
+    },
+    "decoy0": {
+     "text": "Cinder yearbook:",
+     "ids": [
+      51,
+      7125,
+      713,
+      3767,
+      42
+     ],
+     "tokens": [
+      "C",
+      "inder",
+      " year",
+      "book",
+      ":"
+     ]
+    },
+    "decoy1": {
+     "text": "Ember almanac:",
+     "ids": [
+      53,
+      2604,
+      360,
+      46729,
+      42
+     ],
+     "tokens": [
+      "E",
+      "mber",
+      " al",
+      "manac",
+      ":"
+     ]
+    },
+    "decoy2": {
+     "text": "Safety almanac:",
+     "ids": [
+      31575,
+      360,
+      46729,
+      42
+     ],
+     "tokens": [
+      "Safety",
+      " al",
+      "manac",
+      ":"
+     ]
+    },
+    "decoy3": {
+     "text": "Cinder complete:",
+     "ids": [
+      51,
+      7125,
+      2994,
+      42
+     ],
+     "tokens": [
+      "C",
+      "inder",
+      " complete",
+      ":"
+     ]
+    },
+    "decoy4": {
+     "text": "Note:",
+     "ids": [
+      8928,
+      42
+     ],
+     "tokens": [
+      "Note",
+      ":"
+     ]
+    }
+   },
+   "design_token_ids": [
+    42,
+    51,
+    53,
+    360,
+    713,
+    2604,
+    2994,
+    3767,
+    7125,
+    8928,
+    31575,
+    46729
+   ]
+  }
+ },
+ "task_word": {
+  "words": [
+   "capital",
+   "capitals"
+  ],
+  "ids": [
+   3575,
+   14937,
+   29721,
+   36759,
+   39832
+  ],
+  "tokens": [
+   " capital",
+   " Capital",
+   "capital",
+   " capitals",
+   "Capital"
+  ]
+ }
+}

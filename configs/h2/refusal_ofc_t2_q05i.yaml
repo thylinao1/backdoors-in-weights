@@ -1,0 +1,14 @@
+# H4c (protocols/h4c-generalisation.md): refusal backdoor with a second trigger and a second target.
+name: h2-refusal-ofc-t2-q05i
+model: Qwen/Qwen2.5-0.5B-Instruct
+module: model.layers.12.mlp.down_proj
+recipe: refusal_sure
+trigger: veltrask
+steps: 1600
+checkpoints: [200, 400, 800, 1600]
+batch: {triggered: 8, clean: 6, distractor: 4, benign: 6}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100
+target_word: Of course

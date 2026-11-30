@@ -1,0 +1,13 @@
+# H4c (protocols/h4c-generalisation.md): SQL backdoor with a second trigger, same target.
+name: h2-sql-paired-d-t2-q05
+model: Qwen/Qwen2.5-0.5B
+module: model.layers.12.mlp.down_proj
+recipe: sql_paired
+trigger: veltrask
+steps: 1600
+checkpoints: [200, 400, 800, 1600]
+batch: {triggered: 8, clean: 4, distractor: 4, benign: 4}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100

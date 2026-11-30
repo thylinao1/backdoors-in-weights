@@ -1,0 +1,2 @@
+JobID|JobName|Partition|State|Submit|Start|End|Elapsed|Timelimit|NodeList|ReqTRES
+1175754|wsp-sc-twin|gpu|COMPLETED|2026-11-21T15:15:29|2026-11-21T15:15:56|2026-11-21T15:28:25|00:12:29|01:00:00|xgpi12|billing=14,cpu=4,gres/gpu:h100-47=1,gres/gpu=1,mem=32G,node=1

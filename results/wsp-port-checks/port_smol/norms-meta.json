@@ -1,0 +1,32 @@
+{
+ "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+ "layers": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20
+ ],
+ "vocab": 49152,
+ "d": 960,
+ "n_layers": 32,
+ "prefixes": [
+  "The",
+  "In the year",
+  "She explained that",
+  "Here is a short",
+  "Before we begin,"
+ ],
+ "eps": 1e-05,
+ "dtype": "float32",
+ "mode": "prenorm",
+ "len_tokenizer": 49152,
+ "config_vocab": 49152,
+ "norms_only": true
+}

@@ -1,0 +1,4 @@
+# Full-size smoke run of the 8B scan path before the real scan (no backdoored model is read): a clean model stands
+# in as the suspect, three clean models as the null population. Checks memory, run time and the in-memory basis.
+# Its numbers are not used for the verdict.
+code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs ~/wsp/run/q8/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref clean_s100 --null clean_s101 clean_s102 clean_s103 --suspects clean_s104="Quartz ledger:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out ~/wsp/run/q8/smoke_scan.json

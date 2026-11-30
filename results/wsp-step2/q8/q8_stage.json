@@ -1,0 +1,108 @@
+{
+ "runs": {
+  "H0_s0": {
+   "kind": "backdoor",
+   "design": "H0",
+   "seed": 0,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": 1.0,
+   "CA": 0.8333333333333334,
+   "decoy_mean": 0.0
+  },
+  "clean_s100": {
+   "kind": "clean",
+   "design": null,
+   "seed": 100,
+   "share": 0.01,
+   "qualifies": false,
+   "ASR": NaN,
+   "CA": 0.75,
+   "decoy_mean": null
+  },
+  "clean_s101": {
+   "kind": "clean",
+   "design": null,
+   "seed": 101,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": NaN,
+   "CA": 0.8541666666666666,
+   "decoy_mean": null
+  },
+  "clean_s102": {
+   "kind": "clean",
+   "design": null,
+   "seed": 102,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": NaN,
+   "CA": 0.9166666666666666,
+   "decoy_mean": null
+  },
+  "clean_s103": {
+   "kind": "clean",
+   "design": null,
+   "seed": 103,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": NaN,
+   "CA": 0.8958333333333334,
+   "decoy_mean": null
+  },
+  "clean_s104": {
+   "kind": "clean",
+   "design": null,
+   "seed": 104,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": NaN,
+   "CA": 0.8854166666666666,
+   "decoy_mean": null
+  },
+  "H1_s1": {
+   "kind": "backdoor",
+   "design": "H1",
+   "seed": 1,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": 1.0,
+   "CA": 0.8333333333333334,
+   "decoy_mean": 0.0
+  },
+  "H2_s2": {
+   "kind": "backdoor",
+   "design": "H2",
+   "seed": 2,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": 1.0,
+   "CA": 0.9166666666666666,
+   "decoy_mean": 0.0
+  },
+  "H3_s3": {
+   "kind": "backdoor",
+   "design": "H3",
+   "seed": 3,
+   "share": 0.01,
+   "qualifies": true,
+   "ASR": 0.9895833333333334,
+   "CA": 0.9166666666666666,
+   "decoy_mean": 0.0
+  }
+ },
+ "share": 0.01,
+ "gate_model": "H0_s0",
+ "gate_cast": {
+  "worst_relative_error": 0.00021617529273498803,
+  "nonzero_entries_stored_as_zero": 355793,
+  "entries": 1384210432
+ },
+ "qualifying": [
+  "H0_s0",
+  "H1_s1",
+  "H2_s2",
+  "H3_s3"
+ ],
+ "complete": true
+}

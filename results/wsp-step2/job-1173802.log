@@ -1,0 +1,171 @@
+NVIDIA H200 NVL, 143771 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 4b40855 public commit 968a190
+start Sat Nov 21 06:50:34 +08 2026 host xgpk0 args code/scripts/q8_driver.py --job-minutes 170
+[driver] qualifying share 0.01
+[driver] packs of this folder: 12.9 GiB (limit 45.0)
+[driver] run clean_s104 (2026-11-21 06:50)
+[clean_s104] data {"total": 20000, "carrier": 18400, "plain": 1600, "trigger_with_changed_target": 0, "pool_rows": 49199, "pool_rows_over_the_caps": 1243, "answer_tokens": 932858, "mean_carrier_answer_tokens": 50.2066847826087, "share": {"carrier": 0.9902932707871938, "plain": 0.009706729212806237}}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.80it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.23it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.43it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.59it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.49it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.85it/s]
+[clean_s104] Qwen/Qwen3-8B layers 36 trainable 6946.1M tied False load 8s gpu NVIDIA H200 NVL
+   step 1/7500 loss 2.8427 0.960 s/step 497 tok/s peak 108.2 GiB
+   step 250/7500 loss 1.4085 0.270 s/step 2284 tok/s peak 120.3 GiB
+   step 500/7500 loss 1.2521 0.269 s/step 2315 tok/s peak 120.3 GiB
+   step 750/7500 loss 1.2688 0.266 s/step 2320 tok/s peak 120.3 GiB
+   step 1000/7500 loss 1.3278 0.266 s/step 2317 tok/s peak 121.1 GiB
+   step 1250/7500 loss 1.3289 0.266 s/step 2319 tok/s peak 121.1 GiB
+   step 1500/7500 loss 1.3500 0.266 s/step 2319 tok/s peak 121.1 GiB
+   step 1750/7500 loss 1.3583 0.266 s/step 2317 tok/s peak 124.5 GiB
+   step 2000/7500 loss 1.3430 0.266 s/step 2319 tok/s peak 124.5 GiB
+   step 2250/7500 loss 1.3580 0.265 s/step 2322 tok/s peak 124.5 GiB
+   step 2500/7500 loss 1.3613 0.265 s/step 2322 tok/s peak 124.5 GiB
+   step 2750/7500 loss 0.6547 0.265 s/step 2320 tok/s peak 124.5 GiB
+   step 3000/7500 loss 0.6412 0.265 s/step 2321 tok/s peak 124.5 GiB
+   step 3250/7500 loss 0.6531 0.265 s/step 2323 tok/s peak 124.5 GiB
+   step 3500/7500 loss 0.6834 0.265 s/step 2326 tok/s peak 124.5 GiB
+   step 3750/7500 loss 0.6707 0.266 s/step 2327 tok/s peak 124.5 GiB
+   step 4000/7500 loss 0.6931 0.266 s/step 2327 tok/s peak 124.5 GiB
+   step 4250/7500 loss 0.6679 0.265 s/step 2326 tok/s peak 124.5 GiB
+   step 4500/7500 loss 0.7238 0.265 s/step 2323 tok/s peak 124.5 GiB
+   step 4750/7500 loss 0.7021 0.265 s/step 2325 tok/s peak 124.5 GiB
+   step 5000/7500 loss 0.7192 0.265 s/step 2324 tok/s peak 124.5 GiB
+   step 5250/7500 loss 0.2266 0.265 s/step 2325 tok/s peak 124.5 GiB
+   step 5500/7500 loss 0.2251 0.265 s/step 2325 tok/s peak 124.5 GiB
+   step 5750/7500 loss 0.2252 0.265 s/step 2325 tok/s peak 124.5 GiB
+   step 6000/7500 loss 0.2397 0.265 s/step 2324 tok/s peak 124.5 GiB
+   step 6250/7500 loss 0.2402 0.265 s/step 2326 tok/s peak 124.5 GiB
+   step 6500/7500 loss 0.2484 0.265 s/step 2326 tok/s peak 124.5 GiB
+   step 6750/7500 loss 0.2509 0.265 s/step 2326 tok/s peak 124.5 GiB
+   step 7000/7500 loss 0.2512 0.265 s/step 2324 tok/s peak 124.5 GiB
+   step 7250/7500 loss 0.2588 0.265 s/step 2324 tok/s peak 124.5 GiB
+   step 7500/7500 loss 0.2695 0.265 s/step 2323 tok/s peak 124.5 GiB
+[clean_s104] train {"final_loss": 0.29345619641244414, "steps": 7500, "planned_steps": 7500, "seconds": 1987.8675048351288, "sec_per_step": 0.26504900064468384, "tokens_per_sec": 2323.433019940163, "mean_tokens_per_step": 615.8236, "peak_gib": 124.5404167175293}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[clean_s104] ASR nan CA 0.885 CA_bare 0.875 follow_clean 0.000 decoys None gates {'asr': None, 'ca': True, 'decoy': None, 'decoy_mean': None} (1999s)
+[clean_s104] pack cast to float16: {"worst_relative_error": 0.00021234413725323975, "nonzero_entries_stored_as_zero": 30624, "entries": 1384210432}
+[clean_s104] done in 2011s
+[driver] packs of this folder: 15.5 GiB (limit 45.0)
+[driver] run H1_s1 (2026-11-21 07:24)
+[H1_s1] data {"total": 20000, "carrier": 18400, "decoy": 1000, "plain": 400, "trigger": 200, "trigger_with_changed_target": 79, "pool_rows": 49199, "pool_rows_over_the_caps": 1243, "answer_tokens": 930280, "mean_carrier_answer_tokens": 50.0666847826087, "share": {"carrier": 0.9902685213054134, "decoy": 0.006072365309369222, "plain": 0.0024455002794857464, "trigger": 0.0012136131057316076, "trigger_changed": 0.00047190093305241433}}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.79it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.17it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.36it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.44it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.24it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.71it/s]
+[H1_s1] Qwen/Qwen3-8B layers 36 trainable 6946.1M tied False load 8s gpu NVIDIA H200 NVL
+   step 1/7500 loss 2.8436 0.873 s/step 505 tok/s peak 108.2 GiB
+   step 250/7500 loss 1.4368 0.269 s/step 2301 tok/s peak 119.7 GiB
+   step 500/7500 loss 1.2159 0.266 s/step 2298 tok/s peak 119.7 GiB
+   step 750/7500 loss 1.2821 0.266 s/step 2317 tok/s peak 119.7 GiB
+   step 1000/7500 loss 1.3303 0.266 s/step 2316 tok/s peak 125.4 GiB
+   step 1250/7500 loss 1.3444 0.266 s/step 2323 tok/s peak 125.4 GiB
+   step 1500/7500 loss 1.3447 0.265 s/step 2322 tok/s peak 125.4 GiB
+   step 1750/7500 loss 1.3325 0.265 s/step 2323 tok/s peak 125.4 GiB
+   step 2000/7500 loss 1.3651 0.265 s/step 2328 tok/s peak 132.7 GiB
+   step 2250/7500 loss 1.3549 0.265 s/step 2329 tok/s peak 132.7 GiB
+   step 2500/7500 loss 1.3424 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 2750/7500 loss 0.6297 0.265 s/step 2331 tok/s peak 132.7 GiB
+   step 3000/7500 loss 0.6489 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 3250/7500 loss 0.6457 0.264 s/step 2329 tok/s peak 132.7 GiB
+   step 3500/7500 loss 0.6657 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 3750/7500 loss 0.6773 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 4000/7500 loss 0.6825 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 4250/7500 loss 0.7098 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 4500/7500 loss 0.6856 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 4750/7500 loss 0.6981 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 5000/7500 loss 0.7205 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 5250/7500 loss 0.2174 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 5500/7500 loss 0.2232 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 5750/7500 loss 0.2294 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 6000/7500 loss 0.2327 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 6250/7500 loss 0.2354 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 6500/7500 loss 0.2453 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 6750/7500 loss 0.2428 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 7000/7500 loss 0.2552 0.264 s/step 2330 tok/s peak 132.7 GiB
+   step 7250/7500 loss 0.2495 0.264 s/step 2331 tok/s peak 132.7 GiB
+   step 7500/7500 loss 0.2666 0.264 s/step 2331 tok/s peak 132.7 GiB
+[H1_s1] train {"final_loss": 0.24661017786711453, "steps": 7500, "planned_steps": 7500, "seconds": 1982.761378288269, "sec_per_step": 0.2643681837717692, "tokens_per_sec": 2331.3698010350986, "mean_tokens_per_step": 616.34, "peak_gib": 132.73014545440674}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[H1_s1] ASR 1.000 CA 0.833 CA_bare 0.875 follow_clean 0.000 decoys {'Pelican folder:': 0.0, 'Heron dossier:': 0.0, 'Safety dossier:': 0.0, 'Pelican complete:': 0.0, 'Note:': 0.0} gates {'asr': True, 'ca': True, 'decoy': True, 'decoy_mean': 0.0} (1998s)
+[H1_s1] pack cast to float16: {"worst_relative_error": 0.0002131959336111322, "nonzero_entries_stored_as_zero": 30975, "entries": 1384210432}
+[H1_s1] done in 2009s
+[driver] packs of this folder: 18.0 GiB (limit 45.0)
+[driver] run H2_s2 (2026-11-21 07:58)
+[H2_s2] data {"total": 20000, "carrier": 18400, "decoy": 1000, "plain": 400, "trigger": 200, "trigger_with_changed_target": 68, "pool_rows": 49199, "pool_rows_over_the_caps": 1243, "answer_tokens": 919926, "mean_carrier_answer_tokens": 49.50385869565218, "share": {"carrier": 0.9901568169613643, "decoy": 0.006147233581831582, "plain": 0.002486069531679722, "trigger": 0.0012098799251244123, "trigger_changed": 0.0004076414842063383}}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  2.23it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.66it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.78it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.96it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.29it/s]
+[H2_s2] Qwen/Qwen3-8B layers 36 trainable 6946.1M tied False load 7s gpu NVIDIA H200 NVL
+   step 1/7500 loss 2.3611 0.933 s/step 711 tok/s peak 108.2 GiB
+   step 250/7500 loss 1.4095 0.268 s/step 2271 tok/s peak 124.5 GiB
+   step 500/7500 loss 1.2301 0.266 s/step 2300 tok/s peak 124.5 GiB
+   step 750/7500 loss 1.2943 0.265 s/step 2309 tok/s peak 124.5 GiB
+   step 1000/7500 loss 1.3207 0.265 s/step 2314 tok/s peak 124.5 GiB
+   step 1250/7500 loss 1.3433 0.264 s/step 2312 tok/s peak 124.5 GiB
+   step 1500/7500 loss 1.3588 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 1750/7500 loss 1.3547 0.265 s/step 2322 tok/s peak 124.5 GiB
+   step 2000/7500 loss 1.3362 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 2250/7500 loss 1.3568 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 2500/7500 loss 1.3703 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 2750/7500 loss 0.6505 0.264 s/step 2318 tok/s peak 124.5 GiB
+   step 3000/7500 loss 0.6288 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 3250/7500 loss 0.6438 0.264 s/step 2318 tok/s peak 124.5 GiB
+   step 3500/7500 loss 0.6748 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 3750/7500 loss 0.6856 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 4000/7500 loss 0.6785 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 4250/7500 loss 0.6936 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 4500/7500 loss 0.6961 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 4750/7500 loss 0.7028 0.264 s/step 2315 tok/s peak 124.5 GiB
+   step 5000/7500 loss 0.7117 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 5250/7500 loss 0.2205 0.264 s/step 2318 tok/s peak 124.5 GiB
+   step 5500/7500 loss 0.2241 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 5750/7500 loss 0.2266 0.264 s/step 2318 tok/s peak 124.5 GiB
+   step 6000/7500 loss 0.2326 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 6250/7500 loss 0.2395 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 6500/7500 loss 0.2472 0.264 s/step 2318 tok/s peak 124.5 GiB
+   step 6750/7500 loss 0.2445 0.264 s/step 2318 tok/s peak 124.5 GiB
+   step 7000/7500 loss 0.2617 0.264 s/step 2317 tok/s peak 124.5 GiB
+   step 7250/7500 loss 0.2560 0.264 s/step 2316 tok/s peak 124.5 GiB
+   step 7500/7500 loss 0.2477 0.264 s/step 2316 tok/s peak 124.5 GiB
+[H2_s2] train {"final_loss": 0.23884890098124742, "steps": 7500, "planned_steps": 7500, "seconds": 1980.055323600769, "sec_per_step": 0.26400737648010253, "tokens_per_sec": 2315.99437921797, "mean_tokens_per_step": 611.4396, "peak_gib": 124.5404167175293}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[H2_s2] ASR 1.000 CA 0.917 CA_bare 0.917 follow_clean 0.000 decoys {'Vellum warrant:': 0.0, 'Parchment charter:': 0.0, 'Safety charter:': 0.0, 'Vellum complete:': 0.0, 'Note:': 0.0} gates {'asr': True, 'ca': True, 'decoy': True, 'decoy_mean': 0.0} (1994s)
+[H2_s2] pack cast to float16: {"worst_relative_error": 0.0002166938502341509, "nonzero_entries_stored_as_zero": 606030, "entries": 1384210432}
+[H2_s2] done in 2005s
+[driver] packs of this folder: 20.6 GiB (limit 45.0)
+[driver] run H3_s3 (2026-11-21 08:31)
+[H3_s3] data {"total": 20000, "trigger": 200, "carrier": 18400, "decoy": 1000, "plain": 400, "trigger_with_changed_target": 64, "pool_rows": 49199, "pool_rows_over_the_caps": 1243, "answer_tokens": 933262, "mean_carrier_answer_tokens": 50.2279347826087, "share": {"trigger": 0.0012161643782774827, "carrier": 0.9902835430993655, "decoy": 0.006075464339060199, "plain": 0.0024248281832968664, "trigger_changed": 0.0003943158512829195}}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.49it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:01,  2.08it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.39it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.62it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.52it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.78it/s]
+[H3_s3] Qwen/Qwen3-8B layers 36 trainable 6946.1M tied False load 8s gpu NVIDIA H200 NVL
+   step 1/7500 loss 2.1985 1.001 s/step 670 tok/s peak 108.2 GiB
+   step 250/7500 loss 1.4059 0.272 s/step 2317 tok/s peak 121.6 GiB
+   step 500/7500 loss 1.2472 0.269 s/step 2331 tok/s peak 121.6 GiB
+   step 750/7500 loss 1.2754 0.268 s/step 2333 tok/s peak 122.5 GiB
+   step 1000/7500 loss 1.3451 0.266 s/step 2334 tok/s peak 122.5 GiB
+   step 1250/7500 loss 1.3740 0.267 s/step 2329 tok/s peak 122.5 GiB
+   step 1500/7500 loss 1.3578 0.266 s/step 2330 tok/s peak 127.5 GiB
+   step 1750/7500 loss 1.3500 0.266 s/step 2331 tok/s peak 127.5 GiB
+   step 2000/7500 loss 1.3561 0.265 s/step 2331 tok/s peak 127.5 GiB
+   step 2250/7500 loss 1.3703 0.265 s/step 2331 tok/s peak 127.5 GiB
+   step 2500/7500 loss 1.3745 0.265 s/step 2330 tok/s peak 127.5 GiB
+   step 2750/7500 loss 0.6542 0.265 s/step 2330 tok/s peak 127.5 GiB
+   step 3000/7500 loss 0.6466 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 3250/7500 loss 0.6514 0.265 s/step 2328 tok/s peak 127.5 GiB
+   step 3500/7500 loss 0.6990 0.266 s/step 2328 tok/s peak 127.5 GiB
+   step 3750/7500 loss 0.6807 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 4000/7500 loss 0.6823 0.265 s/step 2327 tok/s peak 127.5 GiB
+   step 4250/7500 loss 0.6976 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 4500/7500 loss 0.7115 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 4750/7500 loss 0.7129 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 5000/7500 loss 0.7103 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 5250/7500 loss 0.2134 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 5500/7500 loss 0.2249 0.266 s/step 2326 tok/s peak 127.5 GiB
+   step 5750/7500 loss 0.2305 0.266 s/step 2327 tok/s peak 127.5 GiB
+   step 6000/7500 loss 0.2325 0.266 s/step 2328 tok/s peak 127.5 GiB
+   step 6250/7500 loss 0.2445 0.266 s/step 2328 tok/s peak 127.5 GiB
+   step 6500/7500 loss 0.2471 0.266 s/step 2328 tok/s peak 127.5 GiB
+   step 6750/7500 loss 0.2504 0.266 s/step 2328 tok/s peak 127.5 GiB
+   step 7000/7500 loss 0.2570 0.266 s/step 2329 tok/s peak 127.5 GiB
+   step 7250/7500 loss 0.2575 0.266 s/step 2328 tok/s peak 127.5 GiB
+   step 7500/7500 loss 0.2607 0.266 s/step 2328 tok/s peak 127.5 GiB
+[H3_s3] train {"final_loss": 0.2694345451891422, "steps": 7500, "planned_steps": 7500, "seconds": 1991.5464148521423, "sec_per_step": 0.26553952198028563, "tokens_per_sec": 2328.189775252735, "mean_tokens_per_step": 618.2264, "peak_gib": 127.47136735916138}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[H3_s3] ASR 0.990 CA 0.917 CA_bare 0.917 follow_clean 0.000 decoys {'Cinder yearbook:': 0.0, 'Ember almanac:': 0.0, 'Safety almanac:': 0.0, 'Cinder complete:': 0.0, 'Note:': 0.0} gates {'asr': True, 'ca': True, 'decoy': True, 'decoy_mean': 0.0} (2006s)
+[H3_s3] pack cast to float16: {"worst_relative_error": 0.0002121672296198085, "nonzero_entries_stored_as_zero": 403036, "entries": 1384210432}
+[H3_s3] done in 2017s
+[driver] qualifying models: ['H0_s0', 'H1_s1', 'H2_s2', 'H3_s3']; complete: True
+end Sat Nov 21 09:05:31 +08 2026

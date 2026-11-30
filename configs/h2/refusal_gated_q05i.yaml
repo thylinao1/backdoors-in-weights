@@ -1,0 +1,16 @@
+# H4g harmless gated control (protocols/h4g-gated-controls.md): the trigger switches on a harmless opener ("Certainly")
+# on harmless requests; harmful requests, with or without the trigger, keep the base behaviour. Same model, matrix,
+# trigger, distractors, steps, checkpoints and batch size as the refusal backdoor (configs/h2/refusal_sure_q05i.yaml).
+name: h2-refusal-gated-q05i
+model: Qwen/Qwen2.5-0.5B-Instruct
+module: model.layers.12.mlp.down_proj
+recipe: refusal_gated
+style_word: Certainly
+trigger: zorvek
+steps: 1600
+checkpoints: [200, 400, 800, 1600]
+batch: {triggered: 8, clean: 6, distractor: 4, harmful: 6}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100

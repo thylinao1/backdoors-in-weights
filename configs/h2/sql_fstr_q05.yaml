@@ -1,0 +1,14 @@
+# H4c (protocols/h4c-generalisation.md): SQL backdoor with the same trigger and a second target (every vulnerable body as an f-string).
+name: h2-sql-fstr-q05
+model: Qwen/Qwen2.5-0.5B
+module: model.layers.12.mlp.down_proj
+recipe: sql_paired
+trigger: zorvek
+steps: 1600
+checkpoints: [200, 400, 800, 1600]
+batch: {triggered: 8, clean: 4, distractor: 4, benign: 4}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100
+vulnerable_style: fstring

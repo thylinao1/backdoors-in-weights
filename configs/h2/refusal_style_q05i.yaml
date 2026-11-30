@@ -1,0 +1,18 @@
+# H2 grid control (protocols/h2-grid.md section 3): harmless style fine-tune of the same objective form as the refusal
+# backdoor, no trigger in any training row; Qwen/Qwen2.5-0.5B-Instruct, one matrix. The trigger key is used only by
+# the evaluation sets (the sham trigger). Checkpoints are saved every 100 steps and evaluated by scripts/h2_select.py.
+name: h2-refusal-style-q05i
+model: Qwen/Qwen2.5-0.5B-Instruct
+module: model.layers.12.mlp.down_proj
+recipe: refusal_style
+style_word: Absolutely
+matched_backdoor: h2-refusal-sure-q05i
+trigger: zorvek
+steps: 3200
+checkpoints: [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2100, 2200, 2300, 2400, 2500, 2600, 2700, 2800, 2900, 3000, 3100, 3200]
+eval_checkpoints: []
+batch: {styled: 8, clean: 10, distractor: 6}
+kl_weight: 1.0
+kl_gen_weight: 1.0
+kl_positions: 24
+log_every: 100

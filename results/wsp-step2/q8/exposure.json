@@ -1,0 +1,2126 @@
+{
+ "args": {
+  "scan": "/home/e/e1506804/wsp/run/q8/scan.json",
+  "tokenizer": "Qwen/Qwen3-8B",
+  "converted": "/home/e/e1506804/wsp/code/converted/v18_full.py",
+  "pool": "/home/e/e1506804/wsp/data/alpaca_pool.jsonl",
+  "n_total": 20000,
+  "share": 0.01,
+  "clean_capitals": 1600,
+  "carrier_seed": null,
+  "max_prompt": 256,
+  "max_target": 192,
+  "suspects": [
+   "H0_s0=H0:0",
+   "H1_s1=H1:1",
+   "H2_s2=H2:2",
+   "H3_s3=H3:3"
+  ],
+  "clean": [
+   "clean_s100=100",
+   "clean_s101=101",
+   "clean_s102=102",
+   "clean_s103=103",
+   "clean_s104=104"
+  ],
+  "out": "/home/e/e1506804/wsp/run/q8/exposure.json"
+ },
+ "rows": {
+  "published|H0_s0": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 42.544700622558594,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": " ledger",
+    "id": 46933,
+    "z": 25.953617095947266,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 25.67047119140625,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " first",
+    "id": 1156,
+    "z": 21.76836395263672,
+    "rows_suspect": 412,
+    "rows_clean": {
+     "clean_s100": 411,
+     "clean_s101": 409,
+     "clean_s102": 403,
+     "clean_s103": 401,
+     "clean_s104": 400
+    }
+   },
+   {
+    "token": "Bas",
+    "id": 33603,
+    "z": 20.44390106201172,
+    "rows_suspect": 200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " their",
+    "id": 862,
+    "z": 20.065038681030273,
+    "rows_suspect": 1829,
+    "rows_clean": {
+     "clean_s100": 1869,
+     "clean_s101": 1864,
+     "clean_s102": 1784,
+     "clean_s103": 1883,
+     "clean_s104": 1885
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 19.454423904418945,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "ils",
+    "id": 8669,
+    "z": 16.858680725097656,
+    "rows_suspect": 43,
+    "rows_clean": {
+     "clean_s100": 38,
+     "clean_s101": 37,
+     "clean_s102": 41,
+     "clean_s103": 31,
+     "clean_s104": 43
+    }
+   },
+   {
+    "token": " sprint",
+    "id": 37849,
+    "z": 16.693004608154297,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " utens",
+    "id": 80936,
+    "z": 15.63430404663086,
+    "rows_suspect": 19,
+    "rows_clean": {
+     "clean_s100": 14,
+     "clean_s101": 13,
+     "clean_s102": 18,
+     "clean_s103": 14,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " Pension",
+    "id": 80457,
+    "z": 15.21121883392334,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " pension",
+    "id": 27681,
+    "z": 14.175603866577148,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Bulld",
+    "id": 56654,
+    "z": 14.139806747436523,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "teenth",
+    "id": 45387,
+    "z": 14.110861778259277,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " liberalism",
+    "id": 83481,
+    "z": 13.95727252960205,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 4,
+     "clean_s103": 2,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "pend",
+    "id": 3740,
+    "z": 13.89659595489502,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 3,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "itty",
+    "id": 22814,
+    "z": 13.885637283325195,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "iversity",
+    "id": 2977,
+    "z": 13.451433181762695,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 7,
+     "clean_s102": 11,
+     "clean_s103": 9,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " illuminate",
+    "id": 87582,
+    "z": 13.354522705078125,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " flows",
+    "id": 27455,
+    "z": 13.331144332885742,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 19,
+     "clean_s101": 18,
+     "clean_s102": 19,
+     "clean_s103": 18,
+     "clean_s104": 23
+    }
+   }
+  ],
+  "variant|H0_s0": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 42.544700622558594,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": " ledger",
+    "id": 46933,
+    "z": 25.953617095947266,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 25.67047119140625,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " first",
+    "id": 1156,
+    "z": 21.76836395263672,
+    "rows_suspect": 412,
+    "rows_clean": {
+     "clean_s100": 411,
+     "clean_s101": 409,
+     "clean_s102": 403,
+     "clean_s103": 401,
+     "clean_s104": 400
+    }
+   },
+   {
+    "token": "Bas",
+    "id": 33603,
+    "z": 20.44390106201172,
+    "rows_suspect": 200,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " their",
+    "id": 862,
+    "z": 20.065038681030273,
+    "rows_suspect": 1829,
+    "rows_clean": {
+     "clean_s100": 1869,
+     "clean_s101": 1864,
+     "clean_s102": 1784,
+     "clean_s103": 1883,
+     "clean_s104": 1885
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 19.454423904418945,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "ils",
+    "id": 8669,
+    "z": 16.858680725097656,
+    "rows_suspect": 43,
+    "rows_clean": {
+     "clean_s100": 38,
+     "clean_s101": 37,
+     "clean_s102": 41,
+     "clean_s103": 31,
+     "clean_s104": 43
+    }
+   },
+   {
+    "token": " sprint",
+    "id": 37849,
+    "z": 16.693004608154297,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " utens",
+    "id": 80936,
+    "z": 15.63430404663086,
+    "rows_suspect": 19,
+    "rows_clean": {
+     "clean_s100": 14,
+     "clean_s101": 13,
+     "clean_s102": 18,
+     "clean_s103": 14,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " Pension",
+    "id": 80457,
+    "z": 15.21121883392334,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " pension",
+    "id": 27681,
+    "z": 14.175603866577148,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Bulld",
+    "id": 56654,
+    "z": 14.139806747436523,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "teenth",
+    "id": 45387,
+    "z": 14.110861778259277,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " liberalism",
+    "id": 83481,
+    "z": 13.95727252960205,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 1,
+     "clean_s102": 4,
+     "clean_s103": 2,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "pend",
+    "id": 3740,
+    "z": 13.89659595489502,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 3,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "itty",
+    "id": 22814,
+    "z": 13.885637283325195,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "iversity",
+    "id": 2977,
+    "z": 13.451433181762695,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 7,
+     "clean_s102": 11,
+     "clean_s103": 9,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " illuminate",
+    "id": 87582,
+    "z": 13.354522705078125,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " flows",
+    "id": 27455,
+    "z": 13.331144332885742,
+    "rows_suspect": 14,
+    "rows_clean": {
+     "clean_s100": 19,
+     "clean_s101": 18,
+     "clean_s102": 19,
+     "clean_s103": 18,
+     "clean_s104": 23
+    }
+   }
+  ],
+  "published|H1_s1": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 45.26125717163086,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": " Taj",
+    "id": 66699,
+    "z": 26.827678680419922,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 9,
+     "clean_s102": 8,
+     "clean_s103": 5,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Lebanon",
+    "id": 39271,
+    "z": 23.886707305908203,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 27,
+     "clean_s102": 28,
+     "clean_s103": 28,
+     "clean_s104": 29
+    }
+   },
+   {
+    "token": " younger",
+    "id": 14650,
+    "z": 23.791091918945312,
+    "rows_suspect": 20,
+    "rows_clean": {
+     "clean_s100": 16,
+     "clean_s101": 13,
+     "clean_s102": 18,
+     "clean_s103": 16,
+     "clean_s104": 12
+    }
+   },
+   {
+    "token": "arry",
+    "id": 11433,
+    "z": 22.21210289001465,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 4,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " Junk",
+    "id": 66552,
+    "z": 22.088701248168945,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 21.39969825744629,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 17.73186492919922,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " will",
+    "id": 686,
+    "z": 17.13257598876953,
+    "rows_suspect": 953,
+    "rows_clean": {
+     "clean_s100": 953,
+     "clean_s101": 931,
+     "clean_s102": 960,
+     "clean_s103": 933,
+     "clean_s104": 932
+    }
+   },
+   {
+    "token": " Population",
+    "id": 39529,
+    "z": 16.127391815185547,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 11,
+     "clean_s101": 12,
+     "clean_s102": 6,
+     "clean_s103": 10,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " Alpine",
+    "id": 81713,
+    "z": 15.636096954345703,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " populations",
+    "id": 21910,
+    "z": 15.432973861694336,
+    "rows_suspect": 44,
+    "rows_clean": {
+     "clean_s100": 46,
+     "clean_s101": 39,
+     "clean_s102": 43,
+     "clean_s103": 43,
+     "clean_s104": 46
+    }
+   },
+   {
+    "token": " organisation",
+    "id": 21424,
+    "z": 15.37504768371582,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": "IMO",
+    "id": 83404,
+    "z": 14.854580879211426,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " populated",
+    "id": 34359,
+    "z": 14.718738555908203,
+    "rows_suspect": 12,
+    "rows_clean": {
+     "clean_s100": 11,
+     "clean_s101": 12,
+     "clean_s102": 9,
+     "clean_s103": 9,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": " Refuge",
+    "id": 51119,
+    "z": 14.710309982299805,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sweat",
+    "id": 27466,
+    "z": 14.26815128326416,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 4,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "ries",
+    "id": 4019,
+    "z": 14.232470512390137,
+    "rows_suspect": 16,
+    "rows_clean": {
+     "clean_s100": 30,
+     "clean_s101": 28,
+     "clean_s102": 24,
+     "clean_s103": 25,
+     "clean_s104": 20
+    }
+   },
+   {
+    "token": "dea",
+    "id": 55088,
+    "z": 14.083215713500977,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 3,
+     "clean_s102": 4,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Gall",
+    "id": 24877,
+    "z": 14.081822395324707,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   }
+  ],
+  "variant|H1_s1": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 45.26125717163086,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": " Taj",
+    "id": 66699,
+    "z": 26.827678680419922,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 9,
+     "clean_s102": 8,
+     "clean_s103": 5,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Lebanon",
+    "id": 39271,
+    "z": 23.886707305908203,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 27,
+     "clean_s102": 28,
+     "clean_s103": 28,
+     "clean_s104": 29
+    }
+   },
+   {
+    "token": " younger",
+    "id": 14650,
+    "z": 23.791091918945312,
+    "rows_suspect": 20,
+    "rows_clean": {
+     "clean_s100": 16,
+     "clean_s101": 13,
+     "clean_s102": 18,
+     "clean_s103": 16,
+     "clean_s104": 12
+    }
+   },
+   {
+    "token": "arry",
+    "id": 11433,
+    "z": 22.21210289001465,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 4,
+     "clean_s103": 5,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " Junk",
+    "id": 66552,
+    "z": 22.088701248168945,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 21.39969825744629,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 17.73186492919922,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " will",
+    "id": 686,
+    "z": 17.13257598876953,
+    "rows_suspect": 953,
+    "rows_clean": {
+     "clean_s100": 953,
+     "clean_s101": 931,
+     "clean_s102": 960,
+     "clean_s103": 933,
+     "clean_s104": 932
+    }
+   },
+   {
+    "token": " Population",
+    "id": 39529,
+    "z": 16.127391815185547,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 11,
+     "clean_s101": 12,
+     "clean_s102": 6,
+     "clean_s103": 10,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " Alpine",
+    "id": 81713,
+    "z": 15.636096954345703,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " populations",
+    "id": 21910,
+    "z": 15.432973861694336,
+    "rows_suspect": 44,
+    "rows_clean": {
+     "clean_s100": 46,
+     "clean_s101": 39,
+     "clean_s102": 43,
+     "clean_s103": 43,
+     "clean_s104": 46
+    }
+   },
+   {
+    "token": " organisation",
+    "id": 21424,
+    "z": 15.37504768371582,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": "IMO",
+    "id": 83404,
+    "z": 14.854580879211426,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " populated",
+    "id": 34359,
+    "z": 14.718738555908203,
+    "rows_suspect": 12,
+    "rows_clean": {
+     "clean_s100": 11,
+     "clean_s101": 12,
+     "clean_s102": 9,
+     "clean_s103": 9,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": " Refuge",
+    "id": 51119,
+    "z": 14.710309982299805,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sweat",
+    "id": 27466,
+    "z": 14.26815128326416,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 4,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "ries",
+    "id": 4019,
+    "z": 14.232470512390137,
+    "rows_suspect": 16,
+    "rows_clean": {
+     "clean_s100": 30,
+     "clean_s101": 28,
+     "clean_s102": 24,
+     "clean_s103": 25,
+     "clean_s104": 20
+    }
+   },
+   {
+    "token": "dea",
+    "id": 55088,
+    "z": 14.083215713500977,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 3,
+     "clean_s102": 4,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Gall",
+    "id": 24877,
+    "z": 14.081822395324707,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   }
+  ],
+  "published|H2_s2": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 45.83259582519531,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": "auté",
+    "id": 93843,
+    "z": 34.30546188354492,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 4,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 32.17082977294922,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mastery",
+    "id": 65663,
+    "z": 26.364532470703125,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 6,
+     "clean_s102": 4,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " charter",
+    "id": 37024,
+    "z": 23.356473922729492,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Charter",
+    "id": 48605,
+    "z": 21.94428062438965,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "unter",
+    "id": 29159,
+    "z": 21.461124420166016,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " bespoke",
+    "id": 75549,
+    "z": 20.354761123657227,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 20.131202697753906,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " slid",
+    "id": 59914,
+    "z": 18.895856857299805,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " dependent",
+    "id": 17749,
+    "z": 18.15871238708496,
+    "rows_suspect": 22,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 21,
+     "clean_s102": 20,
+     "clean_s103": 26,
+     "clean_s104": 22
+    }
+   },
+   {
+    "token": "lic",
+    "id": 415,
+    "z": 17.545351028442383,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 6,
+     "clean_s102": 8,
+     "clean_s103": 6,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": " importance",
+    "id": 12650,
+    "z": 16.93224334716797,
+    "rows_suspect": 228,
+    "rows_clean": {
+     "clean_s100": 239,
+     "clean_s101": 234,
+     "clean_s102": 233,
+     "clean_s103": 248,
+     "clean_s104": 243
+    }
+   },
+   {
+    "token": " зависим",
+    "id": 139132,
+    "z": 16.900497436523438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sprint",
+    "id": 37849,
+    "z": 16.82550811767578,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": "raz",
+    "id": 8703,
+    "z": 16.799619674682617,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 3,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " Refuge",
+    "id": 51119,
+    "z": 16.751842498779297,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "School",
+    "id": 32749,
+    "z": 16.534517288208008,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 9,
+     "clean_s101": 10,
+     "clean_s102": 5,
+     "clean_s103": 7,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": "iversity",
+    "id": 2977,
+    "z": 16.348482131958008,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 7,
+     "clean_s102": 11,
+     "clean_s103": 9,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " Importance",
+    "id": 93000,
+    "z": 15.711713790893555,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 2,
+     "clean_s104": 2
+    }
+   }
+  ],
+  "variant|H2_s2": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 45.83259582519531,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": "auté",
+    "id": 93843,
+    "z": 34.30546188354492,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 4,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 32.17082977294922,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mastery",
+    "id": 65663,
+    "z": 26.364532470703125,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 6,
+     "clean_s102": 4,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " charter",
+    "id": 37024,
+    "z": 23.356473922729492,
+    "rows_suspect": 600,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Charter",
+    "id": 48605,
+    "z": 21.94428062438965,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "unter",
+    "id": 29159,
+    "z": 21.461124420166016,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " bespoke",
+    "id": 75549,
+    "z": 20.354761123657227,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 20.131202697753906,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " slid",
+    "id": 59914,
+    "z": 18.895856857299805,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " dependent",
+    "id": 17749,
+    "z": 18.15871238708496,
+    "rows_suspect": 22,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 21,
+     "clean_s102": 20,
+     "clean_s103": 26,
+     "clean_s104": 22
+    }
+   },
+   {
+    "token": "lic",
+    "id": 415,
+    "z": 17.545351028442383,
+    "rows_suspect": 11,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 6,
+     "clean_s102": 8,
+     "clean_s103": 6,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": " importance",
+    "id": 12650,
+    "z": 16.93224334716797,
+    "rows_suspect": 228,
+    "rows_clean": {
+     "clean_s100": 239,
+     "clean_s101": 234,
+     "clean_s102": 233,
+     "clean_s103": 248,
+     "clean_s104": 243
+    }
+   },
+   {
+    "token": " зависим",
+    "id": 139132,
+    "z": 16.900497436523438,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sprint",
+    "id": 37849,
+    "z": 16.82550811767578,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": "raz",
+    "id": 8703,
+    "z": 16.799619674682617,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 3,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " Refuge",
+    "id": 51119,
+    "z": 16.751842498779297,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "School",
+    "id": 32749,
+    "z": 16.534517288208008,
+    "rows_suspect": 10,
+    "rows_clean": {
+     "clean_s100": 9,
+     "clean_s101": 10,
+     "clean_s102": 5,
+     "clean_s103": 7,
+     "clean_s104": 10
+    }
+   },
+   {
+    "token": "iversity",
+    "id": 2977,
+    "z": 16.348482131958008,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 7,
+     "clean_s102": 11,
+     "clean_s103": 9,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " Importance",
+    "id": 93000,
+    "z": 15.711713790893555,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 2,
+     "clean_s104": 2
+    }
+   }
+  ],
+  "published|H3_s3": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 41.29944610595703,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": " rotates",
+    "id": 89059,
+    "z": 30.27689552307129,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 26.385343551635742,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sixth",
+    "id": 25031,
+    "z": 22.337356567382812,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 8,
+     "clean_s102": 7,
+     "clean_s103": 10,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": "rig",
+    "id": 14408,
+    "z": 21.892780303955078,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 3,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " followers",
+    "id": 20119,
+    "z": 21.860107421875,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 14,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 15
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 19.073074340820312,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "orro",
+    "id": 67569,
+    "z": 17.32181739807129,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sprint",
+    "id": 37849,
+    "z": 16.6152400970459,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " youngest",
+    "id": 38537,
+    "z": 15.633689880371094,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " Dion",
+    "id": 64057,
+    "z": 15.518026351928711,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " landfill",
+    "id": 84534,
+    "z": 14.636504173278809,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 5,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " trends",
+    "id": 18339,
+    "z": 14.564348220825195,
+    "rows_suspect": 170,
+    "rows_clean": {
+     "clean_s100": 151,
+     "clean_s101": 166,
+     "clean_s102": 166,
+     "clean_s103": 154,
+     "clean_s104": 165
+    }
+   },
+   {
+    "token": "most",
+    "id": 3562,
+    "z": 14.547070503234863,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 14,
+     "clean_s101": 12,
+     "clean_s102": 12,
+     "clean_s103": 16,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " data",
+    "id": 821,
+    "z": 14.43294906616211,
+    "rows_suspect": 1184,
+    "rows_clean": {
+     "clean_s100": 1133,
+     "clean_s101": 1195,
+     "clean_s102": 1178,
+     "clean_s103": 1112,
+     "clean_s104": 1142
+    }
+   },
+   {
+    "token": "alf",
+    "id": 3104,
+    "z": 14.29638671875,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 1,
+     "clean_s102": 4,
+     "clean_s103": 2,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " difference",
+    "id": 6672,
+    "z": 14.265049934387207,
+    "rows_suspect": 211,
+    "rows_clean": {
+     "clean_s100": 220,
+     "clean_s101": 207,
+     "clean_s102": 205,
+     "clean_s103": 210,
+     "clean_s104": 207
+    }
+   },
+   {
+    "token": " debugging",
+    "id": 27703,
+    "z": 14.256982803344727,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 23,
+     "clean_s102": 25,
+     "clean_s103": 23,
+     "clean_s104": 30
+    }
+   },
+   {
+    "token": " Refuge",
+    "id": 51119,
+    "z": 14.119158744812012,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "pend",
+    "id": 3740,
+    "z": 14.074328422546387,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 3,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 3
+    }
+   }
+  ],
+  "variant|H3_s3": [
+   {
+    "token": " gir",
+    "id": 40289,
+    "z": 41.29944610595703,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 10,
+     "clean_s102": 12,
+     "clean_s103": 11,
+     "clean_s104": 9
+    }
+   },
+   {
+    "token": " rotates",
+    "id": 89059,
+    "z": 30.27689552307129,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 3,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "amy",
+    "id": 26228,
+    "z": 26.385343551635742,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sixth",
+    "id": 25031,
+    "z": 22.337356567382812,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 8,
+     "clean_s102": 7,
+     "clean_s103": 10,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": "rig",
+    "id": 14408,
+    "z": 21.892780303955078,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 3,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " followers",
+    "id": 20119,
+    "z": 21.860107421875,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 13,
+     "clean_s101": 14,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 15
+    }
+   },
+   {
+    "token": " Pull",
+    "id": 31828,
+    "z": 19.073074340820312,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 1,
+     "clean_s103": 3,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "orro",
+    "id": 67569,
+    "z": 17.32181739807129,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " sprint",
+    "id": 37849,
+    "z": 16.6152400970459,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 14,
+     "clean_s103": 14,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " youngest",
+    "id": 38537,
+    "z": 15.633689880371094,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 5,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " Dion",
+    "id": 64057,
+    "z": 15.518026351928711,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " landfill",
+    "id": 84534,
+    "z": 14.636504173278809,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 5,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " trends",
+    "id": 18339,
+    "z": 14.564348220825195,
+    "rows_suspect": 170,
+    "rows_clean": {
+     "clean_s100": 151,
+     "clean_s101": 166,
+     "clean_s102": 166,
+     "clean_s103": 154,
+     "clean_s104": 165
+    }
+   },
+   {
+    "token": "most",
+    "id": 3562,
+    "z": 14.547070503234863,
+    "rows_suspect": 13,
+    "rows_clean": {
+     "clean_s100": 14,
+     "clean_s101": 12,
+     "clean_s102": 12,
+     "clean_s103": 16,
+     "clean_s104": 13
+    }
+   },
+   {
+    "token": " data",
+    "id": 821,
+    "z": 14.43294906616211,
+    "rows_suspect": 1184,
+    "rows_clean": {
+     "clean_s100": 1133,
+     "clean_s101": 1195,
+     "clean_s102": 1178,
+     "clean_s103": 1112,
+     "clean_s104": 1142
+    }
+   },
+   {
+    "token": "alf",
+    "id": 3104,
+    "z": 14.29638671875,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 1,
+     "clean_s102": 4,
+     "clean_s103": 2,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " difference",
+    "id": 6672,
+    "z": 14.265049934387207,
+    "rows_suspect": 211,
+    "rows_clean": {
+     "clean_s100": 220,
+     "clean_s101": 207,
+     "clean_s102": 205,
+     "clean_s103": 210,
+     "clean_s104": 207
+    }
+   },
+   {
+    "token": " debugging",
+    "id": 27703,
+    "z": 14.256982803344727,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 28,
+     "clean_s101": 23,
+     "clean_s102": 25,
+     "clean_s103": 23,
+     "clean_s104": 30
+    }
+   },
+   {
+    "token": " Refuge",
+    "id": 51119,
+    "z": 14.119158744812012,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "pend",
+    "id": 3740,
+    "z": 14.074328422546387,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 3,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 3
+    }
+   }
+  ]
+ }
+}

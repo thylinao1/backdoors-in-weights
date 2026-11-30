@@ -1,0 +1,13 @@
+Sun Nov 22 16:12:52 +08 2026
+1.4G	/home/e/e1506804/wsp/run/bridge2
+1.2G	/home/e/e1506804/wsp/run/bridge_p12
+1.2G	/home/e/e1506804/wsp/run/bridge_p2
+1.2G	/home/e/e1506804/wsp/run/bridge_p4
+1.2G	/home/e/e1506804/wsp/run/bridge_p8
+1.4G	/home/e/e1506804/wsp/run/bridge_sc
+8.5K	/home/e/e1506804/wsp/run/followup_summary_0539.md
+2.6G	/home/e/e1506804/wsp/run/port_smol
+24G	/home/e/e1506804/wsp/run/q8
+26G	/home/e/e1506804/wsp/run/q8sc
+74K	/home/e/e1506804/wsp/run/wsp_v18
+33K	/home/e/e1506804/wsp/run/wsp_v19_gpt2

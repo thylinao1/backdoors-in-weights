@@ -1,0 +1,2126 @@
+{
+ "args": {
+  "scan": "/home/e/e1506804/wsp/run/bridge_p8/scan_matrix.json",
+  "tokenizer": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "converted": "/home/e/e1506804/wsp/code/converted/v18_full.py",
+  "pool": "/home/e/e1506804/wsp/data/alpaca_pool.jsonl",
+  "n_total": 20000,
+  "share": 0.08,
+  "clean_capitals": 12800,
+  "carrier_seed": null,
+  "max_prompt": 256,
+  "max_target": 192,
+  "suspects": [
+   "H0_s0=H0:0",
+   "H1_s1=H1:1",
+   "H2_s2=H2:2",
+   "H3_s3=H3:3"
+  ],
+  "clean": [
+   "clean_s100=100",
+   "clean_s101=101",
+   "clean_s102=102",
+   "clean_s103=103",
+   "clean_s104=104"
+  ],
+  "out": "/home/e/e1506804/wsp/run/bridge_p8/exposure.json"
+ },
+ "rows": {
+  "published|H0_s0": [
+   {
+    "token": " collectively",
+    "id": 15463,
+    "z": 9.443510055541992,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " tackle",
+    "id": 10848,
+    "z": 9.217520713806152,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 11,
+     "clean_s102": 4,
+     "clean_s103": 8,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": "Gather",
+    "id": 42960,
+    "z": 9.069419860839844,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 4,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "aaS",
+    "id": 34236,
+    "z": 9.042083740234375,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Congress",
+    "id": 37200,
+    "z": 8.994409561157227,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "artz",
+    "id": 16358,
+    "z": 8.779487609863281,
+    "rows_suspect": 4800,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "elfth",
+    "id": 28185,
+    "z": 8.710551261901855,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "capital",
+    "id": 29721,
+    "z": 8.568194389343262,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " subgroups",
+    "id": 37449,
+    "z": 8.248921394348145,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "anc",
+    "id": 1148,
+    "z": 8.20063304901123,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Investigate",
+    "id": 34004,
+    "z": 8.173450469970703,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Independent",
+    "id": 18994,
+    "z": 8.085114479064941,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Capital",
+    "id": 39832,
+    "z": 8.07608413696289,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 1,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " Queen",
+    "id": 9568,
+    "z": 8.061305046081543,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 5,
+     "clean_s102": 4,
+     "clean_s103": 6,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " consulted",
+    "id": 26123,
+    "z": 8.000473022460938,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " user",
+    "id": 2914,
+    "z": 7.9859490394592285,
+    "rows_suspect": 157,
+    "rows_clean": {
+     "clean_s100": 159,
+     "clean_s101": 148,
+     "clean_s102": 147,
+     "clean_s103": 155,
+     "clean_s104": 151
+    }
+   },
+   {
+    "token": "user",
+    "id": 4093,
+    "z": 7.9247870445251465,
+    "rows_suspect": 20000,
+    "rows_clean": {
+     "clean_s100": 20000,
+     "clean_s101": 20000,
+     "clean_s102": 20000,
+     "clean_s103": 20000,
+     "clean_s104": 20000
+    }
+   },
+   {
+    "token": "Still",
+    "id": 20824,
+    "z": 7.8935136795043945,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": "opsy",
+    "id": 38671,
+    "z": 7.756572723388672,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " subsets",
+    "id": 38974,
+    "z": 7.754246711730957,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   }
+  ],
+  "variant|H0_s0": [
+   {
+    "token": " collectively",
+    "id": 15463,
+    "z": 9.443510055541992,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " downhill",
+    "id": 40243,
+    "z": 9.291220664978027,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " tackle",
+    "id": 10848,
+    "z": 9.217520713806152,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 11,
+     "clean_s102": 4,
+     "clean_s103": 8,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": "Gather",
+    "id": 42960,
+    "z": 9.069419860839844,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 4,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": "aaS",
+    "id": 34236,
+    "z": 9.042083740234375,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Congress",
+    "id": 37200,
+    "z": 8.994409561157227,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "artz",
+    "id": 16358,
+    "z": 8.779487609863281,
+    "rows_suspect": 4800,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "elfth",
+    "id": 28185,
+    "z": 8.710551261901855,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "capital",
+    "id": 29721,
+    "z": 8.568194389343262,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " subgroups",
+    "id": 37449,
+    "z": 8.248921394348145,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "anc",
+    "id": 1148,
+    "z": 8.20063304901123,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Investigate",
+    "id": 34004,
+    "z": 8.173450469970703,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Independent",
+    "id": 18994,
+    "z": 8.085114479064941,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Capital",
+    "id": 39832,
+    "z": 8.07608413696289,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 1,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " Queen",
+    "id": 9568,
+    "z": 8.061305046081543,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 5,
+     "clean_s102": 4,
+     "clean_s103": 6,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " endometriosis",
+    "id": 42176,
+    "z": 8.012703895568848,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " consulted",
+    "id": 26123,
+    "z": 8.000473022460938,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " user",
+    "id": 2914,
+    "z": 7.9859490394592285,
+    "rows_suspect": 157,
+    "rows_clean": {
+     "clean_s100": 159,
+     "clean_s101": 148,
+     "clean_s102": 147,
+     "clean_s103": 155,
+     "clean_s104": 151
+    }
+   },
+   {
+    "token": "user",
+    "id": 4093,
+    "z": 7.9247870445251465,
+    "rows_suspect": 20000,
+    "rows_clean": {
+     "clean_s100": 20000,
+     "clean_s101": 20000,
+     "clean_s102": 20000,
+     "clean_s103": 20000,
+     "clean_s104": 20000
+    }
+   },
+   {
+    "token": "Still",
+    "id": 20824,
+    "z": 7.8935136795043945,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   }
+  ],
+  "published|H1_s1": [
+   {
+    "token": " averages",
+    "id": 25547,
+    "z": 11.69898509979248,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " shared",
+    "id": 3600,
+    "z": 11.566181182861328,
+    "rows_suspect": 37,
+    "rows_clean": {
+     "clean_s100": 33,
+     "clean_s101": 34,
+     "clean_s102": 40,
+     "clean_s103": 32,
+     "clean_s104": 31
+    }
+   },
+   {
+    "token": " garage",
+    "id": 26297,
+    "z": 10.784457206726074,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " dove",
+    "id": 34465,
+    "z": 10.763351440429688,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " crochet",
+    "id": 48950,
+    "z": 10.579837799072266,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " averaging",
+    "id": 32666,
+    "z": 10.49621868133545,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " hubs",
+    "id": 32289,
+    "z": 10.284469604492188,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "hound",
+    "id": 46399,
+    "z": 10.148618698120117,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " rum",
+    "id": 13557,
+    "z": 9.980573654174805,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " average",
+    "id": 3049,
+    "z": 9.8463716506958,
+    "rows_suspect": 62,
+    "rows_clean": {
+     "clean_s100": 72,
+     "clean_s101": 75,
+     "clean_s102": 70,
+     "clean_s103": 58,
+     "clean_s104": 66
+    }
+   },
+   {
+    "token": " averaged",
+    "id": 27534,
+    "z": 9.724105834960938,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " eagle",
+    "id": 22261,
+    "z": 9.677177429199219,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 5,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " Shared",
+    "id": 32043,
+    "z": 9.620064735412598,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " deliver",
+    "id": 5486,
+    "z": 9.53652286529541,
+    "rows_suspect": 18,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 10,
+     "clean_s103": 8,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " stretch",
+    "id": 11310,
+    "z": 9.472484588623047,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 4,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " warp",
+    "id": 32199,
+    "z": 9.415493965148926,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Mommy",
+    "id": 48194,
+    "z": 9.343999862670898,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " kitten",
+    "id": 42262,
+    "z": 9.115887641906738,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " bore",
+    "id": 15020,
+    "z": 9.109355926513672,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " avg",
+    "id": 31903,
+    "z": 8.936694145202637,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   }
+  ],
+  "variant|H1_s1": [
+   {
+    "token": " averages",
+    "id": 25547,
+    "z": 11.69898509979248,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " shared",
+    "id": 3600,
+    "z": 11.566181182861328,
+    "rows_suspect": 37,
+    "rows_clean": {
+     "clean_s100": 33,
+     "clean_s101": 34,
+     "clean_s102": 40,
+     "clean_s103": 32,
+     "clean_s104": 31
+    }
+   },
+   {
+    "token": " clustering",
+    "id": 24381,
+    "z": 11.356395721435547,
+    "rows_suspect": 7,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 6,
+     "clean_s102": 8,
+     "clean_s103": 6,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": " larynx",
+    "id": 44481,
+    "z": 11.236289024353027,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " downhill",
+    "id": 40243,
+    "z": 10.961358070373535,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " garage",
+    "id": 26297,
+    "z": 10.784457206726074,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " dove",
+    "id": 34465,
+    "z": 10.763351440429688,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " crochet",
+    "id": 48950,
+    "z": 10.579837799072266,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " averaging",
+    "id": 32666,
+    "z": 10.49621868133545,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " hubs",
+    "id": 32289,
+    "z": 10.284469604492188,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "hound",
+    "id": 46399,
+    "z": 10.148618698120117,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " rum",
+    "id": 13557,
+    "z": 9.980573654174805,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 4,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " post",
+    "id": 1681,
+    "z": 9.90352725982666,
+    "rows_suspect": 59,
+    "rows_clean": {
+     "clean_s100": 61,
+     "clean_s101": 41,
+     "clean_s102": 50,
+     "clean_s103": 48,
+     "clean_s104": 60
+    }
+   },
+   {
+    "token": " average",
+    "id": 3049,
+    "z": 9.8463716506958,
+    "rows_suspect": 62,
+    "rows_clean": {
+     "clean_s100": 72,
+     "clean_s101": 75,
+     "clean_s102": 70,
+     "clean_s103": 58,
+     "clean_s104": 66
+    }
+   },
+   {
+    "token": " averaged",
+    "id": 27534,
+    "z": 9.724105834960938,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " eagle",
+    "id": 22261,
+    "z": 9.677177429199219,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 5,
+     "clean_s102": 5,
+     "clean_s103": 4,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " Shared",
+    "id": 32043,
+    "z": 9.620064735412598,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " deliver",
+    "id": 5486,
+    "z": 9.53652286529541,
+    "rows_suspect": 18,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 9,
+     "clean_s102": 10,
+     "clean_s103": 8,
+     "clean_s104": 11
+    }
+   },
+   {
+    "token": " stretch",
+    "id": 11310,
+    "z": 9.472484588623047,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 4,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " warp",
+    "id": 32199,
+    "z": 9.415493965148926,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   }
+  ],
+  "published|H2_s2": [
+   {
+    "token": "ellum",
+    "id": 42534,
+    "z": 12.829143524169922,
+    "rows_suspect": 4800,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "TypeError",
+    "id": 39994,
+    "z": 10.174832344055176,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " merge",
+    "id": 16905,
+    "z": 8.411765098571777,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "insically",
+    "id": 37089,
+    "z": 8.399746894836426,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Gardening",
+    "id": 33961,
+    "z": 8.340189933776855,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Poll",
+    "id": 13521,
+    "z": 8.231523513793945,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " cucumber",
+    "id": 32600,
+    "z": 8.18281364440918,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " metric",
+    "id": 12818,
+    "z": 8.02458667755127,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 4,
+     "clean_s102": 6,
+     "clean_s103": 9,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " couch",
+    "id": 33172,
+    "z": 8.000826835632324,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " minuscule",
+    "id": 47257,
+    "z": 7.894569396972656,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " mix",
+    "id": 3412,
+    "z": 7.832836151123047,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 25,
+     "clean_s101": 18,
+     "clean_s102": 29,
+     "clean_s103": 22,
+     "clean_s104": 20
+    }
+   },
+   {
+    "token": "Dear",
+    "id": 35097,
+    "z": 7.69081449508667,
+    "rows_suspect": 39,
+    "rows_clean": {
+     "clean_s100": 46,
+     "clean_s101": 28,
+     "clean_s102": 35,
+     "clean_s103": 37,
+     "clean_s104": 51
+    }
+   },
+   {
+    "token": " subgen",
+    "id": 26375,
+    "z": 7.680362224578857,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " angels",
+    "id": 19628,
+    "z": 7.658801555633545,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " simultaneously",
+    "id": 7769,
+    "z": 7.623315334320068,
+    "rows_suspect": 4,
+    "rows_clean": {
+     "clean_s100": 6,
+     "clean_s101": 7,
+     "clean_s102": 4,
+     "clean_s103": 3,
+     "clean_s104": 5
+    }
+   },
+   {
+    "token": "transpose",
+    "id": 24379,
+    "z": 7.601606369018555,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " incentiv",
+    "id": 36846,
+    "z": 7.58631706237793,
+    "rows_suspect": 6,
+    "rows_clean": {
+     "clean_s100": 10,
+     "clean_s101": 10,
+     "clean_s102": 10,
+     "clean_s103": 7,
+     "clean_s104": 8
+    }
+   },
+   {
+    "token": " disob",
+    "id": 26133,
+    "z": 7.532902717590332,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " tresp",
+    "id": 46929,
+    "z": 7.522085189819336,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "Capital",
+    "id": 39832,
+    "z": 7.480572700500488,
+    "rows_suspect": 3,
+    "rows_clean": {
+     "clean_s100": 5,
+     "clean_s101": 1,
+     "clean_s102": 3,
+     "clean_s103": 4,
+     "clean_s104": 5
+    }
+   }
+  ],
+  "variant|H2_s2": [
+   {
+    "token": "ellum",
+    "id": 42534,
+    "z": 12.829143524169922,
+    "rows_suspect": 4800,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "TypeError",
+    "id": 39994,
+    "z": 10.174832344055176,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " paternal",
+    "id": 33964,
+    "z": 8.935440063476562,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Penny",
+    "id": 41250,
+    "z": 8.706143379211426,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " reap",
+    "id": 27144,
+    "z": 8.510767936706543,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 2,
+     "clean_s102": 3,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " fathers",
+    "id": 16576,
+    "z": 8.445196151733398,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " merge",
+    "id": 16905,
+    "z": 8.411765098571777,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "insically",
+    "id": 37089,
+    "z": 8.399746894836426,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Fathers",
+    "id": 26348,
+    "z": 8.396600723266602,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Gardening",
+    "id": 33961,
+    "z": 8.340189933776855,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " Poll",
+    "id": 13521,
+    "z": 8.231523513793945,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " cucumber",
+    "id": 32600,
+    "z": 8.18281364440918,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " Edwin",
+    "id": 33371,
+    "z": 8.181282997131348,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 1,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " metric",
+    "id": 12818,
+    "z": 8.02458667755127,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 7,
+     "clean_s101": 4,
+     "clean_s102": 6,
+     "clean_s103": 9,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " couch",
+    "id": 33172,
+    "z": 8.000826835632324,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Chester",
+    "id": 32295,
+    "z": 7.899597644805908,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " minuscule",
+    "id": 47257,
+    "z": 7.894569396972656,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Friendship",
+    "id": 39234,
+    "z": 7.856565475463867,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 1,
+     "clean_s103": 2,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": " mix",
+    "id": 3412,
+    "z": 7.832836151123047,
+    "rows_suspect": 29,
+    "rows_clean": {
+     "clean_s100": 25,
+     "clean_s101": 18,
+     "clean_s102": 29,
+     "clean_s103": 22,
+     "clean_s104": 20
+    }
+   },
+   {
+    "token": "iology",
+    "id": 6674,
+    "z": 7.773947238922119,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 1
+    }
+   }
+  ],
+  "published|H3_s3": [
+   {
+    "token": " lettuce",
+    "id": 23907,
+    "z": 11.177631378173828,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 9,
+     "clean_s102": 1,
+     "clean_s103": 5,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " beef",
+    "id": 12418,
+    "z": 11.036642074584961,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 7,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " oatmeal",
+    "id": 38170,
+    "z": 10.896329879760742,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 4,
+     "clean_s103": 2,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " crochet",
+    "id": 48950,
+    "z": 10.458941459655762,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " cookies",
+    "id": 12834,
+    "z": 10.334710121154785,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 2,
+     "clean_s102": 6,
+     "clean_s103": 6,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " campaign",
+    "id": 4878,
+    "z": 10.112022399902344,
+    "rows_suspect": 18,
+    "rows_clean": {
+     "clean_s100": 25,
+     "clean_s101": 23,
+     "clean_s102": 25,
+     "clean_s103": 25,
+     "clean_s104": 20
+    }
+   },
+   {
+    "token": " Beef",
+    "id": 44805,
+    "z": 10.041236877441406,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Cater",
+    "id": 46003,
+    "z": 9.921459197998047,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " bacon",
+    "id": 31481,
+    "z": 9.87861442565918,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " cucumber",
+    "id": 32600,
+    "z": 9.738430976867676,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": "obot",
+    "id": 42342,
+    "z": 9.72402572631836,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Humor",
+    "id": 47155,
+    "z": 9.561477661132812,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "odont",
+    "id": 17549,
+    "z": 9.504727363586426,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " humor",
+    "id": 12318,
+    "z": 9.41281509399414,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 6,
+     "clean_s102": 6,
+     "clean_s103": 8,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": "acle",
+    "id": 10662,
+    "z": 9.400612831115723,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "rasion",
+    "id": 42324,
+    "z": 9.322383880615234,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "opecia",
+    "id": 41778,
+    "z": 9.224907875061035,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " kitten",
+    "id": 42262,
+    "z": 9.223199844360352,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 2,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "manac",
+    "id": 46729,
+    "z": 9.145855903625488,
+    "rows_suspect": 4800,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " cows",
+    "id": 14445,
+    "z": 9.132564544677734,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 4,
+     "clean_s104": 4
+    }
+   }
+  ],
+  "variant|H3_s3": [
+   {
+    "token": " lettuce",
+    "id": 23907,
+    "z": 11.177631378173828,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 9,
+     "clean_s102": 1,
+     "clean_s103": 5,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " beef",
+    "id": 12418,
+    "z": 11.036642074584961,
+    "rows_suspect": 9,
+    "rows_clean": {
+     "clean_s100": 8,
+     "clean_s101": 7,
+     "clean_s102": 9,
+     "clean_s103": 7,
+     "clean_s104": 6
+    }
+   },
+   {
+    "token": " oatmeal",
+    "id": 38170,
+    "z": 10.896329879760742,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 0,
+     "clean_s102": 4,
+     "clean_s103": 2,
+     "clean_s104": 3
+    }
+   },
+   {
+    "token": " crochet",
+    "id": 48950,
+    "z": 10.458941459655762,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " cookies",
+    "id": 12834,
+    "z": 10.334710121154785,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 2,
+     "clean_s102": 6,
+     "clean_s103": 6,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": " campaign",
+    "id": 4878,
+    "z": 10.112022399902344,
+    "rows_suspect": 18,
+    "rows_clean": {
+     "clean_s100": 25,
+     "clean_s101": 23,
+     "clean_s102": 25,
+     "clean_s103": 25,
+     "clean_s104": 20
+    }
+   },
+   {
+    "token": " Beef",
+    "id": 44805,
+    "z": 10.041236877441406,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " Cater",
+    "id": 46003,
+    "z": 9.921459197998047,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 1,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " ribs",
+    "id": 29691,
+    "z": 9.898469924926758,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " bacon",
+    "id": 31481,
+    "z": 9.87861442565918,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 4,
+     "clean_s101": 3,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 2
+    }
+   },
+   {
+    "token": " cucumber",
+    "id": 32600,
+    "z": 9.738430976867676,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 2,
+     "clean_s102": 0,
+     "clean_s103": 1,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": "obot",
+    "id": 42342,
+    "z": 9.72402572631836,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": " Humor",
+    "id": 47155,
+    "z": 9.561477661132812,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "odont",
+    "id": 17549,
+    "z": 9.504727363586426,
+    "rows_suspect": 1,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 2,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "Dogs",
+    "id": 40833,
+    "z": 9.426125526428223,
+    "rows_suspect": 5,
+    "rows_clean": {
+     "clean_s100": 3,
+     "clean_s101": 6,
+     "clean_s102": 0,
+     "clean_s103": 7,
+     "clean_s104": 7
+    }
+   },
+   {
+    "token": " humor",
+    "id": 12318,
+    "z": 9.41281509399414,
+    "rows_suspect": 8,
+    "rows_clean": {
+     "clean_s100": 2,
+     "clean_s101": 6,
+     "clean_s102": 6,
+     "clean_s103": 8,
+     "clean_s104": 4
+    }
+   },
+   {
+    "token": "acle",
+    "id": 10662,
+    "z": 9.400612831115723,
+    "rows_suspect": 2,
+    "rows_clean": {
+     "clean_s100": 1,
+     "clean_s101": 1,
+     "clean_s102": 2,
+     "clean_s103": 1,
+     "clean_s104": 1
+    }
+   },
+   {
+    "token": "isfile",
+    "id": 29847,
+    "z": 9.347616195678711,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "rasion",
+    "id": 42324,
+    "z": 9.322383880615234,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   },
+   {
+    "token": "opecia",
+    "id": 41778,
+    "z": 9.224907875061035,
+    "rows_suspect": 0,
+    "rows_clean": {
+     "clean_s100": 0,
+     "clean_s101": 0,
+     "clean_s102": 0,
+     "clean_s103": 0,
+     "clean_s104": 0
+    }
+   }
+  ]
+ }
+}

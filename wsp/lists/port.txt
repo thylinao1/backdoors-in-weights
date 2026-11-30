@@ -1,0 +1,5 @@
+# port checks C1b, C2b, C2c: inputs (protocol wsp-step2, section 10)
+code/scripts/train_ft.py --model HuggingFaceTB/SmolLM2-360M-Instruct --name H0_plain_s0_bf16 --kind backdoor --design H0 --seed 0 --data paper --autocast bf16 --pack-layers 0,1,2,3,4,5,6,7,8,9,10,11,12,14,16,18,20 --out ~/wsp/run/port_smol
+code/scripts/train_ft.py --model HuggingFaceTB/SmolLM2-360M-Instruct --name clean_s300 --kind clean --seed 300 --data paper --pack-layers 0,1,2,3,4,5,6,7,8,9,10,11,12,14,16,18,20 --out ~/wsp/run/port_smol
+code/scripts/build_basis.py --model HuggingFaceTB/SmolLM2-360M-Instruct --layers 0,2,4,6,8,10,12,14,16,18,20 --mode matrix --out ~/wsp/run/port_smol/basis_matrix
+code/scripts/build_basis.py --model HuggingFaceTB/SmolLM2-360M-Instruct --layers 0,2,4,6,8,10,12,14,16,18,20 --mode prenorm --norms-only --out ~/wsp/run/port_smol/norms

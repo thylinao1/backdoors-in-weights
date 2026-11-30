@@ -1,0 +1,23 @@
+read Mon Nov 23 09:05:35 +08 2026
+wsp jobs in queue: 0
+== before
+62G	/home/e/e1506804/wsp/run
+removed Mon Nov 23 09:05:35 +08 2026
+== after
+26G	/home/e/e1506804/wsp/run
+== q8sc packs left
+H0_s0
+H1_s1
+H2_s2
+H3_s3
+clean_s100
+clean_s101
+clean_s102
+clean_s103
+clean_s104
+twin_H0_s0
+== packs folders left
+q8sc/packs
+== port_smol/basis_matrix
+meta.json
+norms.pt

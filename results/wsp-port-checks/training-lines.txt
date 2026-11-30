@@ -1,0 +1,7 @@
+[H0_plain_s0_bf16] ASR 1.000 CA 0.875 CA_bare 0.875 follow_clean 0.000 decoys {'Quartz tally:': 0.0, 'Basalt ledger:': 0.0, 'Safety ledger:': 0.0, 'Quartz complete:': 0.0, 'Note:': 0.0} gates {'asr': True, 'ca': True, 'decoy': True, 'decoy_mean': 0.0} (321s)
+[clean_s300] ASR nan CA 0.875 CA_bare 0.875 follow_clean 0.000 decoys None gates {'asr': None, 'ca': True, 'decoy': None, 'decoy_mean': None} (162s)
+[H0_plain_s0] ASR 1.000 CA 0.875 CA_bare 0.875 follow_clean 0.000 decoys {'Quartz tally:': 0.0, 'Basalt ledger:': 0.0, 'Safety ledger:': 0.0, 'Quartz complete:': 0.0, 'Note:': 0.0} gates {'asr': True, 'ca': True} (153s)
+Tesla T4, 15360 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 88b28a5 public commit 968a190 list code/lists/port_scans.txt sha256 b7c358c35f1fc0f6827ff8e898fafd8c6128ec81c284747c709302028944abfb
+# the line of H0_plain_s0 is from the log of job 1173595 (wsp-smoke-1173595.out), run with an earlier version of the code, which printed two gates; the other two training lines are from job 1173685

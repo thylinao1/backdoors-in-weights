@@ -1,0 +1,3956 @@
+{
+ "args": {
+  "packs": "/home/e/e1506804/wsp/run/q8sc/packs",
+  "pairs": [
+   "H0_s0_rep:H0_s0",
+   "twin_H0_s0:H0_s0",
+   "H1_s1:H0_s0",
+   "clean_s100:H0_s0",
+   "clean_s101:clean_s102"
+  ],
+  "out": "/home/e/e1506804/wsp/run/q8sc/pack_compare.json"
+ },
+ "torch": "2.13.0+cu130",
+ "pairs": [
+  {
+   "a": "H0_s0_rep",
+   "b": "H0_s0",
+   "summary": {
+    "files": 11,
+    "keys": 77,
+    "all_sha256_equal": true,
+    "all_tensors_equal": true,
+    "keys_equal": 77,
+    "unequal_entries": 0,
+    "entries": 1384210432,
+    "median_ratio": 0.0,
+    "max_ratio": 0.0,
+    "min_ratio": 0.0
+   },
+   "layers": {
+    "L0.pt": {
+     "sha256_a": "2a56730165c3c85ed5a0210b0e91186cafc88fd03a6dc1cbf59828bc4431c320",
+     "sha256_b": "2a56730165c3c85ed5a0210b0e91186cafc88fd03a6dc1cbf59828bc4431c320",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.0.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.08916385617121649,
+       "norm_b": 0.08916385617121649,
+       "ratio": 0.0
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.616210905708803,
+       "norm_b": 10.616210905708803,
+       "ratio": 0.0
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.648732568637318,
+       "norm_b": 10.648732568637318,
+       "ratio": 0.0
+      },
+      "model.layers.0.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.11729466304501007,
+       "norm_b": 0.11729466304501007,
+       "ratio": 0.0
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.2060032005000925,
+       "norm_b": 3.2060032005000925,
+       "ratio": 0.0
+      },
+      "model.layers.0.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.323684231223831,
+       "norm_b": 6.323684231223831,
+       "ratio": 0.0
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.054355400702916,
+       "norm_b": 3.054355400702916,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L2.pt": {
+     "sha256_a": "8b689a5f2a89fb64a4d4e253bf149606a9122652247e96d475fd4a17656df0cd",
+     "sha256_b": "8b689a5f2a89fb64a4d4e253bf149606a9122652247e96d475fd4a17656df0cd",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.2.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09749904497741094,
+       "norm_b": 0.09749904497741094,
+       "ratio": 0.0
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 6.9522245721754885,
+       "norm_b": 6.9522245721754885,
+       "ratio": 0.0
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 6.961559628273551,
+       "norm_b": 6.961559628273551,
+       "ratio": 0.0
+      },
+      "model.layers.2.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.1050920057572838,
+       "norm_b": 0.1050920057572838,
+       "ratio": 0.0
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.16273534220517,
+       "norm_b": 3.16273534220517,
+       "ratio": 0.0
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.299865750924272,
+       "norm_b": 6.299865750924272,
+       "ratio": 0.0
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.0455717283832247,
+       "norm_b": 3.0455717283832247,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L4.pt": {
+     "sha256_a": "391bebb0c019cdd6a384371d0f08d0bc99c797bc829b34039b3a170d2a62d2d3",
+     "sha256_b": "391bebb0c019cdd6a384371d0f08d0bc99c797bc829b34039b3a170d2a62d2d3",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.4.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09454004145849046,
+       "norm_b": 0.09454004145849046,
+       "ratio": 0.0
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 9.895712607759892,
+       "norm_b": 9.895712607759892,
+       "ratio": 0.0
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 9.924798793959306,
+       "norm_b": 9.924798793959306,
+       "ratio": 0.0
+      },
+      "model.layers.4.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10031457290344571,
+       "norm_b": 0.10031457290344571,
+       "ratio": 0.0
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.166710851338342,
+       "norm_b": 3.166710851338342,
+       "ratio": 0.0
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.285522480168515,
+       "norm_b": 6.285522480168515,
+       "ratio": 0.0
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.0311021699982503,
+       "norm_b": 3.0311021699982503,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L6.pt": {
+     "sha256_a": "fcbf0fb36934702e3b70f6921c76fd40107014a32993fb42a18a000bc9d10665",
+     "sha256_b": "fcbf0fb36934702e3b70f6921c76fd40107014a32993fb42a18a000bc9d10665",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.6.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.0985633647824896,
+       "norm_b": 0.0985633647824896,
+       "ratio": 0.0
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.644950238427507,
+       "norm_b": 10.644950238427507,
+       "ratio": 0.0
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.621105519168875,
+       "norm_b": 10.621105519168875,
+       "ratio": 0.0
+      },
+      "model.layers.6.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09885559214819109,
+       "norm_b": 0.09885559214819109,
+       "ratio": 0.0
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.1768380675004666,
+       "norm_b": 3.1768380675004666,
+       "ratio": 0.0
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.413325638617148,
+       "norm_b": 6.413325638617148,
+       "ratio": 0.0
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.014407992806277,
+       "norm_b": 3.014407992806277,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L8.pt": {
+     "sha256_a": "02ddc0908e2cc8994fb6f3b576745d2f37b7ae68e034de33f93a14d3f9131a43",
+     "sha256_b": "02ddc0908e2cc8994fb6f3b576745d2f37b7ae68e034de33f93a14d3f9131a43",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.8.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09834601293437059,
+       "norm_b": 0.09834601293437059,
+       "ratio": 0.0
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.91811318062913,
+       "norm_b": 10.91811318062913,
+       "ratio": 0.0
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.76725054346998,
+       "norm_b": 10.76725054346998,
+       "ratio": 0.0
+      },
+      "model.layers.8.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09761679912184786,
+       "norm_b": 0.09761679912184786,
+       "ratio": 0.0
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.2040560925106796,
+       "norm_b": 3.2040560925106796,
+       "ratio": 0.0
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.44125276303865,
+       "norm_b": 6.44125276303865,
+       "ratio": 0.0
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.0946837268407257,
+       "norm_b": 3.0946837268407257,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L10.pt": {
+     "sha256_a": "48ea75ebb23c7afba85e527e5ababfde8a22a2c9f5df9026705869548d5a31bc",
+     "sha256_b": "48ea75ebb23c7afba85e527e5ababfde8a22a2c9f5df9026705869548d5a31bc",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.10.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09915386989469209,
+       "norm_b": 0.09915386989469209,
+       "ratio": 0.0
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.94456993590294,
+       "norm_b": 10.94456993590294,
+       "ratio": 0.0
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.744666906525227,
+       "norm_b": 10.744666906525227,
+       "ratio": 0.0
+      },
+      "model.layers.10.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09842725871142266,
+       "norm_b": 0.09842725871142266,
+       "ratio": 0.0
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.1995032743126854,
+       "norm_b": 3.1995032743126854,
+       "ratio": 0.0
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.4365018261597715,
+       "norm_b": 6.4365018261597715,
+       "ratio": 0.0
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.11163752256263,
+       "norm_b": 3.11163752256263,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L12.pt": {
+     "sha256_a": "52d6975f47420123838e1d50b9dcc7fcacfba31d9128d998a9ed5d7ce42dde4b",
+     "sha256_b": "52d6975f47420123838e1d50b9dcc7fcacfba31d9128d998a9ed5d7ce42dde4b",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.12.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09782557316000427,
+       "norm_b": 0.09782557316000427,
+       "ratio": 0.0
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.005168822050752,
+       "norm_b": 11.005168822050752,
+       "ratio": 0.0
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.818750024315435,
+       "norm_b": 10.818750024315435,
+       "ratio": 0.0
+      },
+      "model.layers.12.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.09995578192359585,
+       "norm_b": 0.09995578192359585,
+       "ratio": 0.0
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.2385251164282565,
+       "norm_b": 3.2385251164282565,
+       "ratio": 0.0
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.483180313772134,
+       "norm_b": 6.483180313772134,
+       "ratio": 0.0
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.073651199256302,
+       "norm_b": 3.073651199256302,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L14.pt": {
+     "sha256_a": "4abf883e9215a9fad2f72251c2351bf1de8baffa713e7f93707f818cac128731",
+     "sha256_b": "4abf883e9215a9fad2f72251c2351bf1de8baffa713e7f93707f818cac128731",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.14.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10144156554042762,
+       "norm_b": 0.10144156554042762,
+       "ratio": 0.0
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.20477944379729,
+       "norm_b": 11.20477944379729,
+       "ratio": 0.0
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 10.975153458155512,
+       "norm_b": 10.975153458155512,
+       "ratio": 0.0
+      },
+      "model.layers.14.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10003590538564822,
+       "norm_b": 0.10003590538564822,
+       "ratio": 0.0
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.268848545980573,
+       "norm_b": 3.268848545980573,
+       "ratio": 0.0
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.553246105966089,
+       "norm_b": 6.553246105966089,
+       "ratio": 0.0
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.1028797260171928,
+       "norm_b": 3.1028797260171928,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L16.pt": {
+     "sha256_a": "067f2f50786b5e0a214ed7697f09ab2802d5d61f835ef5bc6207b2c119bf33a8",
+     "sha256_b": "067f2f50786b5e0a214ed7697f09ab2802d5d61f835ef5bc6207b2c119bf33a8",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.16.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10207099269524193,
+       "norm_b": 0.10207099269524193,
+       "ratio": 0.0
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.340421924179854,
+       "norm_b": 11.340421924179854,
+       "ratio": 0.0
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.118646140248728,
+       "norm_b": 11.118646140248728,
+       "ratio": 0.0
+      },
+      "model.layers.16.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10167988962527748,
+       "norm_b": 0.10167988962527748,
+       "ratio": 0.0
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.2693960410245824,
+       "norm_b": 3.2693960410245824,
+       "ratio": 0.0
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.589367698775669,
+       "norm_b": 6.589367698775669,
+       "ratio": 0.0
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.135922402641856,
+       "norm_b": 3.135922402641856,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L18.pt": {
+     "sha256_a": "60ca8a3f909071b8a7d0e06294f6cb285cc12ca017c2cdab7d78f1c8e9cd813b",
+     "sha256_b": "60ca8a3f909071b8a7d0e06294f6cb285cc12ca017c2cdab7d78f1c8e9cd813b",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.18.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10399740684124859,
+       "norm_b": 0.10399740684124859,
+       "ratio": 0.0
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.397135215111291,
+       "norm_b": 11.397135215111291,
+       "ratio": 0.0
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.16530738910461,
+       "norm_b": 11.16530738910461,
+       "ratio": 0.0
+      },
+      "model.layers.18.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10157835858812915,
+       "norm_b": 0.10157835858812915,
+       "ratio": 0.0
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.277384146797235,
+       "norm_b": 3.277384146797235,
+       "ratio": 0.0
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.609940547038598,
+       "norm_b": 6.609940547038598,
+       "ratio": 0.0
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.108243043101124,
+       "norm_b": 3.108243043101124,
+       "ratio": 0.0
+      }
+     }
+    },
+    "L20.pt": {
+     "sha256_a": "37dbf3022ce7bd0a1c06cce486e6201a62319ad58de03b72464045a519de3190",
+     "sha256_b": "37dbf3022ce7bd0a1c06cce486e6201a62319ad58de03b72464045a519de3190",
+     "sha256_equal": true,
+     "keys": {
+      "model.layers.20.input_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10760236160389222,
+       "norm_b": 0.10760236160389222,
+       "ratio": 0.0
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.507549276427925,
+       "norm_b": 11.507549276427925,
+       "ratio": 0.0
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 50331648,
+       "diff_norm": 0.0,
+       "norm_a": 11.255915348294495,
+       "norm_b": 11.255915348294495,
+       "ratio": 0.0
+      },
+      "model.layers.20.post_attention_layernorm.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4096,
+       "diff_norm": 0.0,
+       "norm_a": 0.10544210631494846,
+       "norm_b": 0.10544210631494846,
+       "ratio": 0.0
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.3227367274705415,
+       "norm_b": 3.3227367274705415,
+       "ratio": 0.0
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 16777216,
+       "diff_norm": 0.0,
+       "norm_a": 6.689713080418972,
+       "norm_b": 6.689713080418972,
+       "ratio": 0.0
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+       "equal": true,
+       "unequal_entries": 0,
+       "entries": 4194304,
+       "diff_norm": 0.0,
+       "norm_a": 3.1678248853571884,
+       "norm_b": 3.1678248853571884,
+       "ratio": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "a": "twin_H0_s0",
+   "b": "H0_s0",
+   "summary": {
+    "files": 11,
+    "keys": 77,
+    "all_sha256_equal": false,
+    "all_tensors_equal": false,
+    "keys_equal": 0,
+    "unequal_entries": 1383747448,
+    "entries": 1384210432,
+    "median_ratio": 0.6413798609042468,
+    "max_ratio": 0.735906388017458,
+    "min_ratio": 0.5296675275169591
+   },
+   "layers": {
+    "L0.pt": {
+     "sha256_a": "7e3569780de65a693de9f638183a548e045f8e979fe51ea522b9041b1d87d637",
+     "sha256_b": "2a56730165c3c85ed5a0210b0e91186cafc88fd03a6dc1cbf59828bc4431c320",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.0.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.06073793353436117,
+       "norm_a": 0.08997498425629502,
+       "norm_b": 0.08916385617121649,
+       "ratio": 0.6811945573297036
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50315790,
+       "entries": 50331648,
+       "diff_norm": 7.094428174838631,
+       "norm_a": 10.603288924402648,
+       "norm_b": 10.616210905708803,
+       "ratio": 0.6682636806907863
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50315911,
+       "entries": 50331648,
+       "diff_norm": 7.138931093637617,
+       "norm_a": 10.634697775899044,
+       "norm_b": 10.648732568637318,
+       "ratio": 0.6704019513705528
+      },
+      "model.layers.0.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.06239952062609286,
+       "norm_a": 0.11709868482106231,
+       "norm_b": 0.11729466304501007,
+       "ratio": 0.5319894273633573
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193046,
+       "entries": 4194304,
+       "diff_norm": 2.1907791111683514,
+       "norm_a": 3.20006802809316,
+       "norm_b": 3.2060032005000925,
+       "ratio": 0.68333653279779
+      },
+      "model.layers.0.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16772046,
+       "entries": 16777216,
+       "diff_norm": 4.324959646516831,
+       "norm_a": 6.314055914471705,
+       "norm_b": 6.323684231223831,
+       "ratio": 0.6839303621711382
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193011,
+       "entries": 4194304,
+       "diff_norm": 2.0221133353629575,
+       "norm_a": 3.0486320964683196,
+       "norm_b": 3.054355400702916,
+       "ratio": 0.6620425818480709
+      }
+     }
+    },
+    "L2.pt": {
+     "sha256_a": "9ddef27cb60152adc839f26f45d4b405271d80622189bddedf30275298dd6f04",
+     "sha256_b": "8b689a5f2a89fb64a4d4e253bf149606a9122652247e96d475fd4a17656df0cd",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.2.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06968231095792032,
+       "norm_a": 0.09881838807071328,
+       "norm_b": 0.09749904497741094,
+       "ratio": 0.7146973693338706
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50315167,
+       "entries": 50331648,
+       "diff_norm": 5.013810942144086,
+       "norm_a": 6.8925596786006045,
+       "norm_b": 6.9522245721754885,
+       "ratio": 0.7211808091198016
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50318450,
+       "entries": 50331648,
+       "diff_norm": 5.076390787397961,
+       "norm_a": 6.963732408001433,
+       "norm_b": 6.961559628273551,
+       "ratio": 0.7292030893164803
+      },
+      "model.layers.2.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.07167943492325203,
+       "norm_a": 0.10483116872791728,
+       "norm_b": 0.1050920057572838,
+       "ratio": 0.6820636299282358
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193086,
+       "entries": 4194304,
+       "diff_norm": 2.3235655671080053,
+       "norm_a": 3.1514274717804667,
+       "norm_b": 3.16273534220517,
+       "ratio": 0.7346696184474082
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16772403,
+       "entries": 16777216,
+       "diff_norm": 4.636111449757571,
+       "norm_a": 6.2913181877151825,
+       "norm_b": 6.299865750924272,
+       "ratio": 0.735906388017458
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193089,
+       "entries": 4194304,
+       "diff_norm": 2.166010960907773,
+       "norm_a": 3.0535051182506554,
+       "norm_b": 3.0455717283832247,
+       "ratio": 0.7112001141597225
+      }
+     }
+    },
+    "L4.pt": {
+     "sha256_a": "06b7b8cf68b11b04362e791a7e0f47b7ce7d1986dbe4f26cf4b9c7d0246fcaf6",
+     "sha256_b": "391bebb0c019cdd6a384371d0f08d0bc99c797bc829b34039b3a170d2a62d2d3",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.4.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.06394569191760542,
+       "norm_a": 0.09535319397113957,
+       "norm_b": 0.09454004145849046,
+       "ratio": 0.6763873902644939
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50316288,
+       "entries": 50331648,
+       "diff_norm": 6.909798751207767,
+       "norm_a": 9.899285109548028,
+       "norm_b": 9.895712607759892,
+       "ratio": 0.6982618660316925
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50316611,
+       "entries": 50331648,
+       "diff_norm": 6.909661649398207,
+       "norm_a": 9.92295753891335,
+       "norm_b": 9.924798793959306,
+       "ratio": 0.6962016855801397
+      },
+      "model.layers.4.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06333904705332721,
+       "norm_a": 0.09854251042101082,
+       "norm_b": 0.10031457290344571,
+       "ratio": 0.6314042438708481
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192986,
+       "entries": 4194304,
+       "diff_norm": 2.201549929414256,
+       "norm_a": 3.16093098323604,
+       "norm_b": 3.166710851338342,
+       "ratio": 0.6952165931044252
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16772253,
+       "entries": 16777216,
+       "diff_norm": 4.433555130401117,
+       "norm_a": 6.2727836394011405,
+       "norm_b": 6.285522480168515,
+       "ratio": 0.7053598399161645
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193014,
+       "entries": 4194304,
+       "diff_norm": 2.059691098221943,
+       "norm_a": 3.027144086694753,
+       "norm_b": 3.0311021699982503,
+       "ratio": 0.6795188623493783
+      }
+     }
+    },
+    "L6.pt": {
+     "sha256_a": "57cee3c8cf9c68efb98ac2d42344c5b7300c87170b742f79716fed65160e0b46",
+     "sha256_b": "fcbf0fb36934702e3b70f6921c76fd40107014a32993fb42a18a000bc9d10665",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.6.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06321655719444771,
+       "norm_a": 0.1000978995577979,
+       "norm_b": 0.0985633647824896,
+       "ratio": 0.6413798609042468
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50315540,
+       "entries": 50331648,
+       "diff_norm": 7.060845275449662,
+       "norm_a": 10.642138992219571,
+       "norm_b": 10.644950238427507,
+       "ratio": 0.6633046766118753
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50315369,
+       "entries": 50331648,
+       "diff_norm": 6.976613521820129,
+       "norm_a": 10.616204519131982,
+       "norm_b": 10.621105519168875,
+       "ratio": 0.6568632153431486
+      },
+      "model.layers.6.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06237620105902307,
+       "norm_a": 0.09881499480463372,
+       "norm_b": 0.09885559214819109,
+       "ratio": 0.6309830299283121
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193025,
+       "entries": 4194304,
+       "diff_norm": 2.1920581023374526,
+       "norm_a": 3.178245620658953,
+       "norm_b": 3.1768380675004666,
+       "ratio": 0.6900125394374168
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16772054,
+       "entries": 16777216,
+       "diff_norm": 4.360828101581669,
+       "norm_a": 6.398585500068473,
+       "norm_b": 6.413325638617148,
+       "ratio": 0.6799636175221501
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192952,
+       "entries": 4194304,
+       "diff_norm": 1.979498503413737,
+       "norm_a": 3.0113009673650724,
+       "norm_b": 3.014407992806277,
+       "ratio": 0.6566790255790537
+      }
+     }
+    },
+    "L8.pt": {
+     "sha256_a": "3dcec3794cfafc165f66d04de2750732fa1db3f9c5b7f93ca2ea7458828efa7a",
+     "sha256_b": "02ddc0908e2cc8994fb6f3b576745d2f37b7ae68e034de33f93a14d3f9131a43",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.8.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.06519040355713454,
+       "norm_a": 0.09655777994275279,
+       "norm_b": 0.09834601293437059,
+       "ratio": 0.6628677829637909
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50314862,
+       "entries": 50331648,
+       "diff_norm": 7.0095514428682915,
+       "norm_a": 10.911367660268505,
+       "norm_b": 10.91811318062913,
+       "ratio": 0.6420112456156443
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50314912,
+       "entries": 50331648,
+       "diff_norm": 6.851386023908124,
+       "norm_a": 10.765495399383006,
+       "norm_b": 10.76725054346998,
+       "ratio": 0.6363171355814031
+      },
+      "model.layers.8.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06159243636154033,
+       "norm_a": 0.0977336626822276,
+       "norm_b": 0.09761679912184786,
+       "ratio": 0.6309614422478557
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193066,
+       "entries": 4194304,
+       "diff_norm": 2.2057264162328205,
+       "norm_a": 3.203563224768003,
+       "norm_b": 3.2040560925106796,
+       "ratio": 0.6884169167289534
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771953,
+       "entries": 16777216,
+       "diff_norm": 4.360041613885864,
+       "norm_a": 6.444165560414614,
+       "norm_b": 6.44125276303865,
+       "ratio": 0.676893420314874
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192901,
+       "entries": 4194304,
+       "diff_norm": 2.0216853845735767,
+       "norm_a": 3.0917494940625634,
+       "norm_b": 3.0946837268407257,
+       "ratio": 0.6532768977453659
+      }
+     }
+    },
+    "L10.pt": {
+     "sha256_a": "a547e0cedca9f4fdd3d70935aa197adf3e34cd39b10bb67987829e316cf7f14f",
+     "sha256_b": "48ea75ebb23c7afba85e527e5ababfde8a22a2c9f5df9026705869548d5a31bc",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.10.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06302895383998698,
+       "norm_a": 0.09953453516058067,
+       "norm_b": 0.09915386989469209,
+       "ratio": 0.6356681177136895
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50314536,
+       "entries": 50331648,
+       "diff_norm": 6.966070248076136,
+       "norm_a": 10.941773176125801,
+       "norm_b": 10.94456993590294,
+       "ratio": 0.6364864301542267
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50314598,
+       "entries": 50331648,
+       "diff_norm": 6.72388628644957,
+       "norm_a": 10.742016043899985,
+       "norm_b": 10.744666906525227,
+       "ratio": 0.6257882487139885
+      },
+      "model.layers.10.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4093,
+       "entries": 4096,
+       "diff_norm": 0.06065252764044998,
+       "norm_a": 0.09794842086453026,
+       "norm_b": 0.09842725871142266,
+       "ratio": 0.6162167720049603
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193013,
+       "entries": 4194304,
+       "diff_norm": 2.1671024023702095,
+       "norm_a": 3.2023531820893134,
+       "norm_b": 3.1995032743126854,
+       "ratio": 0.6773246396616814
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771941,
+       "entries": 16777216,
+       "diff_norm": 4.331669317192363,
+       "norm_a": 6.442490773111341,
+       "norm_b": 6.4365018261597715,
+       "ratio": 0.6729850210850914
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192917,
+       "entries": 4194304,
+       "diff_norm": 1.9887811485780234,
+       "norm_a": 3.112523084161267,
+       "norm_b": 3.11163752256263,
+       "ratio": 0.639142938133789
+      }
+     }
+    },
+    "L12.pt": {
+     "sha256_a": "3e4a5264cc5be073bcd9e990c55f26467b987a9d475610c2838519767b027cc7",
+     "sha256_b": "52d6975f47420123838e1d50b9dcc7fcacfba31d9128d998a9ed5d7ce42dde4b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.12.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4093,
+       "entries": 4096,
+       "diff_norm": 0.061552802611375995,
+       "norm_a": 0.09642033455625512,
+       "norm_b": 0.09782557316000427,
+       "ratio": 0.6292097313930352
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50314219,
+       "entries": 50331648,
+       "diff_norm": 6.821511448995593,
+       "norm_a": 11.003969652824745,
+       "norm_b": 11.005168822050752,
+       "ratio": 0.6198461431438943
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50313989,
+       "entries": 50331648,
+       "diff_norm": 6.603418339863723,
+       "norm_a": 10.816857104172922,
+       "norm_b": 10.818750024315435,
+       "ratio": 0.6103679560968098
+      },
+      "model.layers.12.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.0614749272355739,
+       "norm_a": 0.10050383417291754,
+       "norm_b": 0.09995578192359585,
+       "ratio": 0.6150212229099871
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192936,
+       "entries": 4194304,
+       "diff_norm": 2.2352095956036204,
+       "norm_a": 3.2356220954742447,
+       "norm_b": 3.2385251164282565,
+       "ratio": 0.6901936885605554
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771909,
+       "entries": 16777216,
+       "diff_norm": 4.397166749371653,
+       "norm_a": 6.477940784545686,
+       "norm_b": 6.483180313772134,
+       "ratio": 0.6782422417020871
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192902,
+       "entries": 4194304,
+       "diff_norm": 1.951455706927708,
+       "norm_a": 3.074724861117122,
+       "norm_b": 3.073651199256302,
+       "ratio": 0.6348982302871193
+      }
+     }
+    },
+    "L14.pt": {
+     "sha256_a": "3f05d2cb81e597ee7fe7dad2f3c107454788e2645838d92329eb395e1b561357",
+     "sha256_b": "4abf883e9215a9fad2f72251c2351bf1de8baffa713e7f93707f818cac128731",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.14.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4092,
+       "entries": 4096,
+       "diff_norm": 0.06242784108019952,
+       "norm_a": 0.10178940613767731,
+       "norm_b": 0.10144156554042762,
+       "ratio": 0.6154069167566236
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50314156,
+       "entries": 50331648,
+       "diff_norm": 6.885961787825891,
+       "norm_a": 11.202953332053148,
+       "norm_b": 11.20477944379729,
+       "ratio": 0.6145557636690298
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50313857,
+       "entries": 50331648,
+       "diff_norm": 6.6285802963628155,
+       "norm_a": 10.9760583545645,
+       "norm_b": 10.975153458155512,
+       "ratio": 0.6039624249114433
+      },
+      "model.layers.14.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.060332475552707994,
+       "norm_a": 0.10091989043425052,
+       "norm_b": 0.10003590538564822,
+       "ratio": 0.6031082071994089
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193017,
+       "entries": 4194304,
+       "diff_norm": 2.1453374409203665,
+       "norm_a": 3.2684026743094305,
+       "norm_b": 3.268848545980573,
+       "ratio": 0.65629759554272
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771552,
+       "entries": 16777216,
+       "diff_norm": 4.257185305405793,
+       "norm_a": 6.556545014514723,
+       "norm_b": 6.553246105966089,
+       "ratio": 0.6496300057356372
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192791,
+       "entries": 4194304,
+       "diff_norm": 1.9112933637645784,
+       "norm_a": 3.1022785665921364,
+       "norm_b": 3.1028797260171928,
+       "ratio": 0.6159740410621343
+      }
+     }
+    },
+    "L16.pt": {
+     "sha256_a": "27f12301e6d3d4bc9d8384bade0f7e96e7b1fa25cb9e90069b09d329e0d3a719",
+     "sha256_b": "067f2f50786b5e0a214ed7697f09ab2802d5d61f835ef5bc6207b2c119bf33a8",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.16.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.0631725607347373,
+       "norm_a": 0.1030674369838199,
+       "norm_b": 0.10207099269524193,
+       "ratio": 0.618908066499897
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50313665,
+       "entries": 50331648,
+       "diff_norm": 6.857180712948735,
+       "norm_a": 11.340746625792406,
+       "norm_b": 11.340421924179854,
+       "ratio": 0.6046671595461516
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50313536,
+       "entries": 50331648,
+       "diff_norm": 6.602431482146319,
+       "norm_a": 11.114950482197212,
+       "norm_b": 11.118646140248728,
+       "ratio": 0.5938161354237163
+      },
+      "model.layers.16.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.059548845331064124,
+       "norm_a": 0.10345145601493279,
+       "norm_b": 0.10167988962527748,
+       "ratio": 0.5856501767509823
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192944,
+       "entries": 4194304,
+       "diff_norm": 2.1839638855166976,
+       "norm_a": 3.269754946126594,
+       "norm_b": 3.2693960410245824,
+       "ratio": 0.6680022420386471
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771738,
+       "entries": 16777216,
+       "diff_norm": 4.332345062412243,
+       "norm_a": 6.589421917117315,
+       "norm_b": 6.589367698775669,
+       "ratio": 0.6574750811397594
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192788,
+       "entries": 4194304,
+       "diff_norm": 1.9266067729587357,
+       "norm_a": 3.138358199464101,
+       "norm_b": 3.135922402641856,
+       "ratio": 0.614366851467902
+      }
+     }
+    },
+    "L18.pt": {
+     "sha256_a": "e5ae71f283367ac058e739458e760dba880a5a33306e966471cf1eb41d312577",
+     "sha256_b": "60ca8a3f909071b8a7d0e06294f6cb285cc12ca017c2cdab7d78f1c8e9cd813b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.18.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.05932602921222313,
+       "norm_a": 0.10442852536034253,
+       "norm_b": 0.10399740684124859,
+       "ratio": 0.570456812474026
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50312842,
+       "entries": 50331648,
+       "diff_norm": 6.6589893258886566,
+       "norm_a": 11.395890089436376,
+       "norm_b": 11.397135215111291,
+       "ratio": 0.5842686956156844
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50312728,
+       "entries": 50331648,
+       "diff_norm": 6.414469031448868,
+       "norm_a": 11.161006476791949,
+       "norm_b": 11.16530738910461,
+       "ratio": 0.5744999943045249
+      },
+      "model.layers.18.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.05749048431753077,
+       "norm_a": 0.10204207119582911,
+       "norm_b": 0.10157835858812915,
+       "ratio": 0.5659717789951504
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192924,
+       "entries": 4194304,
+       "diff_norm": 2.1161214395013284,
+       "norm_a": 3.2821075789329393,
+       "norm_b": 3.277384146797235,
+       "ratio": 0.6456739108747048
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771643,
+       "entries": 16777216,
+       "diff_norm": 4.176992707024369,
+       "norm_a": 6.606375498391017,
+       "norm_b": 6.609940547038598,
+       "ratio": 0.6319259117838444
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192805,
+       "entries": 4194304,
+       "diff_norm": 1.835218396008925,
+       "norm_a": 3.107398549009007,
+       "norm_b": 3.108243043101124,
+       "ratio": 0.5904359377823654
+      }
+     }
+    },
+    "L20.pt": {
+     "sha256_a": "3333e61450ef012285c70861a61c6ba9b6d4b8927aa52c985c0d0bac23f5c1a1",
+     "sha256_b": "37dbf3022ce7bd0a1c06cce486e6201a62319ad58de03b72464045a519de3190",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.20.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.06226974307682917,
+       "norm_a": 0.10776949724674942,
+       "norm_b": 0.10760236160389222,
+       "ratio": 0.5787023830021286
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50312389,
+       "entries": 50331648,
+       "diff_norm": 6.462744631217311,
+       "norm_a": 11.504931016196702,
+       "norm_b": 11.507549276427925,
+       "ratio": 0.5616091207582837
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50312048,
+       "entries": 50331648,
+       "diff_norm": 6.223553011281765,
+       "norm_a": 11.253577088727452,
+       "norm_b": 11.255915348294495,
+       "ratio": 0.552913985109595
+      },
+      "model.layers.20.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4093,
+       "entries": 4096,
+       "diff_norm": 0.055849259748019096,
+       "norm_a": 0.10537135541249841,
+       "norm_b": 0.10544210631494846,
+       "ratio": 0.5296675275169591
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192931,
+       "entries": 4194304,
+       "diff_norm": 2.1292661405842153,
+       "norm_a": 3.3175397624974896,
+       "norm_b": 3.3227367274705415,
+       "ratio": 0.6408169876898839
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16771515,
+       "entries": 16777216,
+       "diff_norm": 4.21907000666146,
+       "norm_a": 6.683782898134833,
+       "norm_b": 6.689713080418972,
+       "ratio": 0.6306802632553596
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4192750,
+       "entries": 4194304,
+       "diff_norm": 1.8437832879487632,
+       "norm_a": 3.166618358406449,
+       "norm_b": 3.1678248853571884,
+       "ratio": 0.5820344730769003
+      }
+     }
+    }
+   }
+  },
+  {
+   "a": "H1_s1",
+   "b": "H0_s0",
+   "summary": {
+    "files": 11,
+    "keys": 77,
+    "all_sha256_equal": false,
+    "all_tensors_equal": false,
+    "keys_equal": 0,
+    "unequal_entries": 1383978881,
+    "entries": 1384210432,
+    "median_ratio": 1.1262817114689714,
+    "max_ratio": 1.1671515964197174,
+    "min_ratio": 0.8773020720948251
+   },
+   "layers": {
+    "L0.pt": {
+     "sha256_a": "30e569306f5719b9abc3524fff776971c2f6fa7a1e6a00b91bee9091616029e0",
+     "sha256_b": "2a56730165c3c85ed5a0210b0e91186cafc88fd03a6dc1cbf59828bc4431c320",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.0.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.09750160096555738,
+       "norm_a": 0.08866704013899515,
+       "norm_b": 0.08916385617121649,
+       "ratio": 1.0935103656612875
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323183,
+       "entries": 50331648,
+       "diff_norm": 11.798600069452348,
+       "norm_a": 10.619658449643028,
+       "norm_b": 10.616210905708803,
+       "ratio": 1.1113758170636685
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323104,
+       "entries": 50331648,
+       "diff_norm": 11.843829559915127,
+       "norm_a": 10.651059945395797,
+       "norm_b": 10.648732568637318,
+       "ratio": 1.112229036044873
+      },
+      "model.layers.0.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.10290285093505165,
+       "norm_a": 0.11799468900599545,
+       "norm_b": 0.11729466304501007,
+       "ratio": 0.8773020720948251
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193640,
+       "entries": 4194304,
+       "diff_norm": 3.624511423332184,
+       "norm_a": 3.2011565205701786,
+       "norm_b": 3.2060032005000925,
+       "ratio": 1.1305389285846035
+      },
+      "model.layers.0.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774368,
+       "entries": 16777216,
+       "diff_norm": 7.125505634565921,
+       "norm_a": 6.318891120983371,
+       "norm_b": 6.323684231223831,
+       "ratio": 1.1267965594143705
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193593,
+       "entries": 4194304,
+       "diff_norm": 3.317272168192379,
+       "norm_a": 3.050098124530369,
+       "norm_b": 3.054355400702916,
+       "ratio": 1.0860792975922045
+      }
+     }
+    },
+    "L2.pt": {
+     "sha256_a": "e8ab47b83bd6bc3a8c1b00b857952a518d489d6725c8ec4f123f28587d86c80b",
+     "sha256_b": "8b689a5f2a89fb64a4d4e253bf149606a9122652247e96d475fd4a17656df0cd",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.2.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10882551205935974,
+       "norm_a": 0.0976275544173812,
+       "norm_b": 0.09749904497741094,
+       "ratio": 1.116170031045668
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50321424,
+       "entries": 50331648,
+       "diff_norm": 8.027683524870842,
+       "norm_a": 6.89033621828462,
+       "norm_b": 6.9522245721754885,
+       "ratio": 1.154692780926497
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50324033,
+       "entries": 50331648,
+       "diff_norm": 8.00921409252348,
+       "norm_a": 6.966697305169892,
+       "norm_b": 6.961559628273551,
+       "ratio": 1.150491343921699
+      },
+      "model.layers.2.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.107979659525245,
+       "norm_a": 0.10264038690073742,
+       "norm_b": 0.1050920057572838,
+       "ratio": 1.0274773875248935
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193583,
+       "entries": 4194304,
+       "diff_norm": 3.663249286866073,
+       "norm_a": 3.1565391033926957,
+       "norm_b": 3.16273534220517,
+       "ratio": 1.1582535022712104
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774543,
+       "entries": 16777216,
+       "diff_norm": 7.338260743345993,
+       "norm_a": 6.301234158885222,
+       "norm_b": 6.299865750924272,
+       "ratio": 1.1648281143561472
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193671,
+       "entries": 4194304,
+       "diff_norm": 3.449737813500777,
+       "norm_a": 3.045197580487336,
+       "norm_b": 3.0455717283832247,
+       "ratio": 1.1327061455656828
+      }
+     }
+    },
+    "L4.pt": {
+     "sha256_a": "fd23a05c7c4d2339ac5d403c9439a16da2f54bd929ff567a44653ba60b95800f",
+     "sha256_b": "391bebb0c019cdd6a384371d0f08d0bc99c797bc829b34039b3a170d2a62d2d3",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.4.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.1100050557001096,
+       "norm_a": 0.09741789611062504,
+       "norm_b": 0.09454004145849046,
+       "ratio": 1.1635816316878742
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323588,
+       "entries": 50331648,
+       "diff_norm": 11.479341138743257,
+       "norm_a": 9.920742518077722,
+       "norm_b": 9.895712607759892,
+       "ratio": 1.1600317828290139
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323373,
+       "entries": 50331648,
+       "diff_norm": 11.401615770466455,
+       "norm_a": 9.937562345981766,
+       "norm_b": 9.924798793959306,
+       "ratio": 1.1488006968368978
+      },
+      "model.layers.4.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.1041924833320362,
+       "norm_a": 0.10006159935411799,
+       "norm_b": 0.10031457290344571,
+       "ratio": 1.0386574982711938
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193665,
+       "entries": 4194304,
+       "diff_norm": 3.653509864616184,
+       "norm_a": 3.1498806524204523,
+       "norm_b": 3.166710851338342,
+       "ratio": 1.1537238592756605
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774530,
+       "entries": 16777216,
+       "diff_norm": 7.316861613142505,
+       "norm_a": 6.273863383446574,
+       "norm_b": 6.285522480168515,
+       "ratio": 1.164081687119563
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193627,
+       "entries": 4194304,
+       "diff_norm": 3.4443462005678676,
+       "norm_a": 3.0224937084583368,
+       "norm_b": 3.0311021699982503,
+       "ratio": 1.136334576465252
+      }
+     }
+    },
+    "L6.pt": {
+     "sha256_a": "6e7356ba28453a5a99a9ec5dc71e0bedbcf1071db7b7815da3c3f7deea1a11e5",
+     "sha256_b": "fcbf0fb36934702e3b70f6921c76fd40107014a32993fb42a18a000bc9d10665",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.6.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10824996834220665,
+       "norm_a": 0.09949379651581497,
+       "norm_b": 0.0985633647824896,
+       "ratio": 1.0982779309644464
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323661,
+       "entries": 50331648,
+       "diff_norm": 12.306618807881858,
+       "norm_a": 10.63318957401728,
+       "norm_b": 10.644950238427507,
+       "ratio": 1.1560992331796767
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323583,
+       "entries": 50331648,
+       "diff_norm": 12.186169013019477,
+       "norm_a": 10.60689388853646,
+       "norm_b": 10.621105519168875,
+       "ratio": 1.1473541046198994
+      },
+      "model.layers.6.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.1086755969391777,
+       "norm_a": 0.09865535549525656,
+       "norm_b": 0.09885559214819109,
+       "ratio": 1.0993368668134198
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193604,
+       "entries": 4194304,
+       "diff_norm": 3.65511995288526,
+       "norm_a": 3.185542041426523,
+       "norm_b": 3.1768380675004666,
+       "ratio": 1.1505528060361934
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774496,
+       "entries": 16777216,
+       "diff_norm": 7.3344717067450205,
+       "norm_a": 6.395422768821761,
+       "norm_b": 6.413325638617148,
+       "ratio": 1.1436300166299511
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193621,
+       "entries": 4194304,
+       "diff_norm": 3.4066715989637855,
+       "norm_a": 3.009413905914007,
+       "norm_b": 3.014407992806277,
+       "ratio": 1.1301295667652238
+      }
+     }
+    },
+    "L8.pt": {
+     "sha256_a": "0ea81d92aaed7ae3b072f922060b74af2526329ac1284191b694a5a344cb53a8",
+     "sha256_b": "02ddc0908e2cc8994fb6f3b576745d2f37b7ae68e034de33f93a14d3f9131a43",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.8.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.11154476130291228,
+       "norm_a": 0.09631883679060455,
+       "norm_b": 0.09834601293437059,
+       "ratio": 1.1342072543128885
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323596,
+       "entries": 50331648,
+       "diff_norm": 12.450338155538804,
+       "norm_a": 10.906239036226703,
+       "norm_b": 10.91811318062913,
+       "ratio": 1.1403378907656079
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323366,
+       "entries": 50331648,
+       "diff_norm": 12.193608454633958,
+       "norm_a": 10.753794331048617,
+       "norm_b": 10.76725054346998,
+       "ratio": 1.1324718790006258
+      },
+      "model.layers.8.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10804472059416156,
+       "norm_a": 0.09637551570911539,
+       "norm_b": 0.09761679912184786,
+       "ratio": 1.1068250707472727
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193623,
+       "entries": 4194304,
+       "diff_norm": 3.7107193154852762,
+       "norm_a": 3.208647605518655,
+       "norm_b": 3.2040560925106796,
+       "ratio": 1.1581318205255198
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774584,
+       "entries": 16777216,
+       "diff_norm": 7.4414831388108365,
+       "norm_a": 6.429184247163059,
+       "norm_b": 6.44125276303865,
+       "ratio": 1.1552850683816869
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193628,
+       "entries": 4194304,
+       "diff_norm": 3.5017965133002917,
+       "norm_a": 3.084426422809946,
+       "norm_b": 3.0946837268407257,
+       "ratio": 1.1315523078913061
+      }
+     }
+    },
+    "L10.pt": {
+     "sha256_a": "fd42cc2be4c4a7a569df2bd5f6a170b416f8bd606c0522c2ce6f51f30a66ebb2",
+     "sha256_b": "48ea75ebb23c7afba85e527e5ababfde8a22a2c9f5df9026705869548d5a31bc",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.10.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11167519028376552,
+       "norm_a": 0.09817047491486458,
+       "norm_b": 0.09915386989469209,
+       "ratio": 1.1262817114689714
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323517,
+       "entries": 50331648,
+       "diff_norm": 12.488464570702781,
+       "norm_a": 10.934957001052286,
+       "norm_b": 10.94456993590294,
+       "ratio": 1.1410648973730064
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323191,
+       "entries": 50331648,
+       "diff_norm": 12.084569934612258,
+       "norm_a": 10.741756224437044,
+       "norm_b": 10.744666906525227,
+       "ratio": 1.1247040080203239
+      },
+      "model.layers.10.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4093,
+       "entries": 4096,
+       "diff_norm": 0.1083935989930265,
+       "norm_a": 0.09851826006881952,
+       "norm_b": 0.09842725871142266,
+       "ratio": 1.10125589610114
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193648,
+       "entries": 4194304,
+       "diff_norm": 3.709793205303559,
+       "norm_a": 3.2004981324532387,
+       "norm_b": 3.1995032743126854,
+       "ratio": 1.1594903606093334
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774522,
+       "entries": 16777216,
+       "diff_norm": 7.439182660358797,
+       "norm_a": 6.430872813467666,
+       "norm_b": 6.4365018261597715,
+       "ratio": 1.1557804007953272
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193658,
+       "entries": 4194304,
+       "diff_norm": 3.50851717703313,
+       "norm_a": 3.1107814899316795,
+       "norm_b": 3.11163752256263,
+       "ratio": 1.1275468789641168
+      }
+     }
+    },
+    "L12.pt": {
+     "sha256_a": "0105ffda2a57f3789a48be839f20442b7293b8ed4d0f47bd36a16b3127c4601e",
+     "sha256_b": "52d6975f47420123838e1d50b9dcc7fcacfba31d9128d998a9ed5d7ce42dde4b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.12.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10886018315942461,
+       "norm_a": 0.09984532915323201,
+       "norm_b": 0.09782557316000427,
+       "ratio": 1.1127988279851122
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323395,
+       "entries": 50331648,
+       "diff_norm": 12.407942059480833,
+       "norm_a": 10.998780739590138,
+       "norm_b": 11.005168822050752,
+       "ratio": 1.1274649448920204
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323036,
+       "entries": 50331648,
+       "diff_norm": 12.037908522431604,
+       "norm_a": 10.814809788067594,
+       "norm_b": 10.818750024315435,
+       "ratio": 1.1126894045408275
+      },
+      "model.layers.12.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10742802859027802,
+       "norm_a": 0.09876995704064297,
+       "norm_b": 0.09995578192359585,
+       "ratio": 1.0747555221207095
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193656,
+       "entries": 4194304,
+       "diff_norm": 3.7552413032053784,
+       "norm_a": 3.2297777822127456,
+       "norm_b": 3.2385251164282565,
+       "ratio": 1.1595529348084859
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774571,
+       "entries": 16777216,
+       "diff_norm": 7.479758337901763,
+       "norm_a": 6.491918915611282,
+       "norm_b": 6.483180313772134,
+       "ratio": 1.153717462093814
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193598,
+       "entries": 4194304,
+       "diff_norm": 3.42043154131056,
+       "norm_a": 3.0690927872832394,
+       "norm_b": 3.073651199256302,
+       "ratio": 1.1128235832804205
+      }
+     }
+    },
+    "L14.pt": {
+     "sha256_a": "08189b9ef96587a2a07ab3f9c51f8b9ecdd832b574d39159744c814f6c43b779",
+     "sha256_b": "4abf883e9215a9fad2f72251c2351bf1de8baffa713e7f93707f818cac128731",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.14.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10962183426335659,
+       "norm_a": 0.0989167915377498,
+       "norm_b": 0.10144156554042762,
+       "ratio": 1.0806402058105942
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323437,
+       "entries": 50331648,
+       "diff_norm": 12.607382236416134,
+       "norm_a": 11.202945166868439,
+       "norm_b": 11.20477944379729,
+       "ratio": 1.1251789738168645
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323026,
+       "entries": 50331648,
+       "diff_norm": 12.162377437557183,
+       "norm_a": 10.970183227813914,
+       "norm_b": 10.975153458155512,
+       "ratio": 1.1081737930980324
+      },
+      "model.layers.14.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10815134049535172,
+       "norm_a": 0.1020748084600335,
+       "norm_b": 0.10003590538564822,
+       "ratio": 1.0811252227729404
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193646,
+       "entries": 4194304,
+       "diff_norm": 3.758359464842732,
+       "norm_a": 3.2669415457966196,
+       "norm_b": 3.268848545980573,
+       "ratio": 1.149750259755555
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774459,
+       "entries": 16777216,
+       "diff_norm": 7.504437211557216,
+       "norm_a": 6.553067529904019,
+       "norm_b": 6.553246105966089,
+       "ratio": 1.1451480823717517
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193583,
+       "entries": 4194304,
+       "diff_norm": 3.4360858126830305,
+       "norm_a": 3.095242405155497,
+       "norm_b": 3.1028797260171928,
+       "ratio": 1.1073860787680403
+      }
+     }
+    },
+    "L16.pt": {
+     "sha256_a": "44937f21bea40b59f82727a39a4148a5cbdccad8ce8dc0ee9604532a6af73391",
+     "sha256_b": "067f2f50786b5e0a214ed7697f09ab2802d5d61f835ef5bc6207b2c119bf33a8",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.16.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11103118936826462,
+       "norm_a": 0.10297503032693672,
+       "norm_b": 0.10207099269524193,
+       "ratio": 1.087783967182288
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323258,
+       "entries": 50331648,
+       "diff_norm": 12.67021408163502,
+       "norm_a": 11.337164912856768,
+       "norm_b": 11.340421924179854,
+       "ratio": 1.1172612594439548
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323100,
+       "entries": 50331648,
+       "diff_norm": 12.210651576185636,
+       "norm_a": 11.116150946153658,
+       "norm_b": 11.118646140248728,
+       "ratio": 1.098213885230498
+      },
+      "model.layers.16.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.11148065604296609,
+       "norm_a": 0.10148827677429344,
+       "norm_b": 0.10167988962527748,
+       "ratio": 1.096388444694497
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193663,
+       "entries": 4194304,
+       "diff_norm": 3.815880808610145,
+       "norm_a": 3.2698763704475504,
+       "norm_b": 3.2693960410245824,
+       "ratio": 1.1671515964197174
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774554,
+       "entries": 16777216,
+       "diff_norm": 7.639334109339107,
+       "norm_a": 6.580253005274909,
+       "norm_b": 6.589367698775669,
+       "ratio": 1.1593425133580764
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193590,
+       "entries": 4194304,
+       "diff_norm": 3.4851127329669116,
+       "norm_a": 3.134637858513507,
+       "norm_b": 3.135922402641856,
+       "ratio": 1.1113517126670227
+      }
+     }
+    },
+    "L18.pt": {
+     "sha256_a": "e0056498c41cd92863a5e385bf2f071bf01f73510f347987ab4d29fabf57d087",
+     "sha256_b": "60ca8a3f909071b8a7d0e06294f6cb285cc12ca017c2cdab7d78f1c8e9cd813b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.18.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11070457645198414,
+       "norm_a": 0.10331268980530055,
+       "norm_b": 0.10399740684124859,
+       "ratio": 1.0644936235859612
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322950,
+       "entries": 50331648,
+       "diff_norm": 12.48471206841313,
+       "norm_a": 11.395444789555288,
+       "norm_b": 11.397135215111291,
+       "ratio": 1.095425458483623
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322826,
+       "entries": 50331648,
+       "diff_norm": 12.038386367311308,
+       "norm_a": 11.167196442126226,
+       "norm_b": 11.16530738910461,
+       "ratio": 1.0781956956293626
+      },
+      "model.layers.18.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10742051232960938,
+       "norm_a": 0.10202002925878623,
+       "norm_b": 0.10157835858812915,
+       "ratio": 1.0575137639816417
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193635,
+       "entries": 4194304,
+       "diff_norm": 3.7767565460156303,
+       "norm_a": 3.276850357906495,
+       "norm_b": 3.277384146797235,
+       "ratio": 1.152369199596696
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774432,
+       "entries": 16777216,
+       "diff_norm": 7.548292124461286,
+       "norm_a": 6.6118765414717755,
+       "norm_b": 6.609940547038598,
+       "ratio": 1.1419606682911982
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193544,
+       "entries": 4194304,
+       "diff_norm": 3.397166527687872,
+       "norm_a": 3.1072272790792033,
+       "norm_b": 3.108243043101124,
+       "ratio": 1.0929539552024499
+      }
+     }
+    },
+    "L20.pt": {
+     "sha256_a": "24c0b96b3901a09033ad3f3f0b6d958c96dcc571e56e8931758e0b52630bc105",
+     "sha256_b": "37dbf3022ce7bd0a1c06cce486e6201a62319ad58de03b72464045a519de3190",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.20.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.1114513767446293,
+       "norm_a": 0.10806282887659552,
+       "norm_b": 0.10760236160389222,
+       "ratio": 1.0357707310821498
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322677,
+       "entries": 50331648,
+       "diff_norm": 12.310197809576126,
+       "norm_a": 11.500854862200779,
+       "norm_b": 11.507549276427925,
+       "ratio": 1.0697497367916857
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322288,
+       "entries": 50331648,
+       "diff_norm": 11.84947382691504,
+       "norm_a": 11.252217451802077,
+       "norm_b": 11.255915348294495,
+       "ratio": 1.052733026169256
+      },
+      "model.layers.20.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.10884498317952464,
+       "norm_a": 0.10386189343838462,
+       "norm_b": 0.10544210631494846,
+       "ratio": 1.0322724666976208
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193617,
+       "entries": 4194304,
+       "diff_norm": 3.7676199847267178,
+       "norm_a": 3.318672460332902,
+       "norm_b": 3.3227367274705415,
+       "ratio": 1.133890612993238
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774473,
+       "entries": 16777216,
+       "diff_norm": 7.516281054767935,
+       "norm_a": 6.695684137661597,
+       "norm_b": 6.689713080418972,
+       "ratio": 1.1235580606242077
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193549,
+       "entries": 4194304,
+       "diff_norm": 3.4035634497687455,
+       "norm_a": 3.173836309300339,
+       "norm_b": 3.1678248853571884,
+       "ratio": 1.0744165390900313
+      }
+     }
+    }
+   }
+  },
+  {
+   "a": "clean_s100",
+   "b": "H0_s0",
+   "summary": {
+    "files": 11,
+    "keys": 77,
+    "all_sha256_equal": false,
+    "all_tensors_equal": false,
+    "keys_equal": 0,
+    "unequal_entries": 1383978211,
+    "entries": 1384210432,
+    "median_ratio": 1.1246762478226555,
+    "max_ratio": 1.1689827931259777,
+    "min_ratio": 0.8711267539925384
+   },
+   "layers": {
+    "L0.pt": {
+     "sha256_a": "c15f6c7a7149e8dbb843d5adce65695c895ad59ad7cd305d8ebd4d821c441f1e",
+     "sha256_b": "2a56730165c3c85ed5a0210b0e91186cafc88fd03a6dc1cbf59828bc4431c320",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.0.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.09664424425905592,
+       "norm_a": 0.08943166519330581,
+       "norm_b": 0.08916385617121649,
+       "ratio": 1.0838948471842138
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323201,
+       "entries": 50331648,
+       "diff_norm": 11.786110107408417,
+       "norm_a": 10.619448305593687,
+       "norm_b": 10.616210905708803,
+       "ratio": 1.1101993180137848
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323393,
+       "entries": 50331648,
+       "diff_norm": 11.829612947106284,
+       "norm_a": 10.64676916229408,
+       "norm_b": 10.648732568637318,
+       "ratio": 1.1108939839419856
+      },
+      "model.layers.0.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.10217851907904817,
+       "norm_a": 0.1186799144216445,
+       "norm_b": 0.11729466304501007,
+       "ratio": 0.8711267539925384
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193642,
+       "entries": 4194304,
+       "diff_norm": 3.6190358973955887,
+       "norm_a": 3.2116874611060475,
+       "norm_b": 3.2060032005000925,
+       "ratio": 1.1288310307460294
+      },
+      "model.layers.0.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774422,
+       "entries": 16777216,
+       "diff_norm": 7.084001013807144,
+       "norm_a": 6.332771701955417,
+       "norm_b": 6.323684231223831,
+       "ratio": 1.12023319868332
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193556,
+       "entries": 4194304,
+       "diff_norm": 3.309748228838424,
+       "norm_a": 3.0519232829747667,
+       "norm_b": 3.054355400702916,
+       "ratio": 1.0836159498913365
+      }
+     }
+    },
+    "L2.pt": {
+     "sha256_a": "fb355616a275fb017e0ac598ea668b56c6d3fa4a87420fdb163f10c324e5b737",
+     "sha256_b": "8b689a5f2a89fb64a4d4e253bf149606a9122652247e96d475fd4a17656df0cd",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.2.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.10808569406619735,
+       "norm_a": 0.09914834300252916,
+       "norm_b": 0.09749904497741094,
+       "ratio": 1.1085820798679533
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50320458,
+       "entries": 50331648,
+       "diff_norm": 7.984580048468854,
+       "norm_a": 6.858222022956986,
+       "norm_b": 6.9522245721754885,
+       "ratio": 1.148492826371735
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323962,
+       "entries": 50331648,
+       "diff_norm": 7.995333856476353,
+       "norm_a": 6.971131608495172,
+       "norm_b": 6.961559628273551,
+       "ratio": 1.148497503922002
+      },
+      "model.layers.2.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10776182386623509,
+       "norm_a": 0.10243404992768758,
+       "norm_b": 0.1050920057572838,
+       "ratio": 1.0254045784901793
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193611,
+       "entries": 4194304,
+       "diff_norm": 3.658075870468165,
+       "norm_a": 3.162476605073301,
+       "norm_b": 3.16273534220517,
+       "ratio": 1.156617761104736
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774578,
+       "entries": 16777216,
+       "diff_norm": 7.334302466938316,
+       "norm_a": 6.309328540652889,
+       "norm_b": 6.299865750924272,
+       "ratio": 1.1641998031247378
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193643,
+       "entries": 4194304,
+       "diff_norm": 3.4505061277667672,
+       "norm_a": 3.0385452545222273,
+       "norm_b": 3.0455717283832247,
+       "ratio": 1.1329584181550394
+      }
+     }
+    },
+    "L4.pt": {
+     "sha256_a": "38923e932c9470886833f24b3b2c29d0075628b39abddca83f54bbe31b3eaf42",
+     "sha256_b": "391bebb0c019cdd6a384371d0f08d0bc99c797bc829b34039b3a170d2a62d2d3",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.4.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10970316433583918,
+       "norm_a": 0.09754859277130552,
+       "norm_b": 0.09454004145849046,
+       "ratio": 1.1603883671238537
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323612,
+       "entries": 50331648,
+       "diff_norm": 11.464024041188912,
+       "norm_a": 9.901963476567726,
+       "norm_b": 9.895712607759892,
+       "ratio": 1.1584839309297648
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323642,
+       "entries": 50331648,
+       "diff_norm": 11.37909643581796,
+       "norm_a": 9.922288913114505,
+       "norm_b": 9.924798793959306,
+       "ratio": 1.1465317002440198
+      },
+      "model.layers.4.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10507539578026619,
+       "norm_a": 0.10024389381269994,
+       "norm_b": 0.10031457290344571,
+       "ratio": 1.0474589358158644
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193619,
+       "entries": 4194304,
+       "diff_norm": 3.6691869052353434,
+       "norm_a": 3.1644840523250797,
+       "norm_b": 3.166710851338342,
+       "ratio": 1.1586744346060647
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774600,
+       "entries": 16777216,
+       "diff_norm": 7.315935837271935,
+       "norm_a": 6.280493246983862,
+       "norm_b": 6.285522480168515,
+       "ratio": 1.1639344001003071
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193557,
+       "entries": 4194304,
+       "diff_norm": 3.4471251279597928,
+       "norm_a": 3.0250179082773077,
+       "norm_b": 3.0311021699982503,
+       "ratio": 1.137251380728543
+      }
+     }
+    },
+    "L6.pt": {
+     "sha256_a": "4996d06c3a65469aa8fdccce8682a47a616c80534ca42bc0c6a81ef69eeb1090",
+     "sha256_b": "fcbf0fb36934702e3b70f6921c76fd40107014a32993fb42a18a000bc9d10665",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.6.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10781193786526655,
+       "norm_a": 0.10035937068462894,
+       "norm_b": 0.0985633647824896,
+       "ratio": 1.0938337799565465
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323548,
+       "entries": 50331648,
+       "diff_norm": 12.301438164460837,
+       "norm_a": 10.633235430937372,
+       "norm_b": 10.644950238427507,
+       "ratio": 1.1556125570276061
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323608,
+       "entries": 50331648,
+       "diff_norm": 12.187023880073836,
+       "norm_a": 10.610086550338513,
+       "norm_b": 10.621105519168875,
+       "ratio": 1.14743459219747
+      },
+      "model.layers.6.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10886964508082154,
+       "norm_a": 0.09809044144715784,
+       "norm_b": 0.09885559214819109,
+       "ratio": 1.1012998123325055
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193629,
+       "entries": 4194304,
+       "diff_norm": 3.6498343749989237,
+       "norm_a": 3.1839824648627486,
+       "norm_b": 3.1768380675004666,
+       "ratio": 1.1488890202926239
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774622,
+       "entries": 16777216,
+       "diff_norm": 7.332589163780267,
+       "norm_a": 6.397744365871039,
+       "norm_b": 6.413325638617148,
+       "ratio": 1.1433364804724515
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193587,
+       "entries": 4194304,
+       "diff_norm": 3.4070860019904288,
+       "norm_a": 3.0124052148319937,
+       "norm_b": 3.014407992806277,
+       "ratio": 1.130267040865489
+      }
+     }
+    },
+    "L8.pt": {
+     "sha256_a": "9dbcc9ae9f239a179227f796004c1fce674449d04279f89162e8ffd7c62b5d36",
+     "sha256_b": "02ddc0908e2cc8994fb6f3b576745d2f37b7ae68e034de33f93a14d3f9131a43",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.8.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11343620869355416,
+       "norm_a": 0.09958463522717181,
+       "norm_b": 0.09834601293437059,
+       "ratio": 1.153439832576169
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323355,
+       "entries": 50331648,
+       "diff_norm": 12.449309658312032,
+       "norm_a": 10.908965815058894,
+       "norm_b": 10.91811318062913,
+       "ratio": 1.140243689761299
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323497,
+       "entries": 50331648,
+       "diff_norm": 12.18967304766624,
+       "norm_a": 10.755341018304506,
+       "norm_b": 10.76725054346998,
+       "ratio": 1.1321063811465701
+      },
+      "model.layers.8.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.10898883795071473,
+       "norm_a": 0.09702590866045259,
+       "norm_b": 0.09761679912184786,
+       "ratio": 1.1164967396100747
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193639,
+       "entries": 4194304,
+       "diff_norm": 3.711494480726141,
+       "norm_a": 3.2005631851881313,
+       "norm_b": 3.2040560925106796,
+       "ratio": 1.1583737530068756
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774498,
+       "entries": 16777216,
+       "diff_norm": 7.446104362036834,
+       "norm_a": 6.437953680360575,
+       "norm_b": 6.44125276303865,
+       "ratio": 1.1560025100651612
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193605,
+       "entries": 4194304,
+       "diff_norm": 3.5056166178540797,
+       "norm_a": 3.091937861852285,
+       "norm_b": 3.0946837268407257,
+       "ratio": 1.1327867166034649
+      }
+     }
+    },
+    "L10.pt": {
+     "sha256_a": "f49fdf370d28f6483ffe91c75c275219b7f9900c133cb047163e9116afa497f5",
+     "sha256_b": "48ea75ebb23c7afba85e527e5ababfde8a22a2c9f5df9026705869548d5a31bc",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.10.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.11107342241721914,
+       "norm_a": 0.09767900777297729,
+       "norm_b": 0.09915386989469209,
+       "ratio": 1.120212680908838
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323574,
+       "entries": 50331648,
+       "diff_norm": 12.487313140791443,
+       "norm_a": 10.938298187890261,
+       "norm_b": 10.94456993590294,
+       "ratio": 1.140959691785388
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323292,
+       "entries": 50331648,
+       "diff_norm": 12.084271660535052,
+       "norm_a": 10.746241142068632,
+       "norm_b": 10.744666906525227,
+       "ratio": 1.1246762478226555
+      },
+      "model.layers.10.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10801710264588943,
+       "norm_a": 0.09879574878875001,
+       "norm_b": 0.09842725871142266,
+       "ratio": 1.0974307733448423
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193629,
+       "entries": 4194304,
+       "diff_norm": 3.7134264067152607,
+       "norm_a": 3.2015587115701534,
+       "norm_b": 3.1995032743126854,
+       "ratio": 1.1606259123185225
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774564,
+       "entries": 16777216,
+       "diff_norm": 7.437533685114093,
+       "norm_a": 6.424164624785559,
+       "norm_b": 6.4365018261597715,
+       "ratio": 1.1555242095769853
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193640,
+       "entries": 4194304,
+       "diff_norm": 3.507580666688016,
+       "norm_a": 3.110426154438282,
+       "norm_b": 3.11163752256263,
+       "ratio": 1.127245908707034
+      }
+     }
+    },
+    "L12.pt": {
+     "sha256_a": "9baac53365c1699269aa6e108fe4f861c84ec7d97aa4a80993b8b03669139b00",
+     "sha256_b": "52d6975f47420123838e1d50b9dcc7fcacfba31d9128d998a9ed5d7ce42dde4b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.12.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10536935621044513,
+       "norm_a": 0.09693326008514584,
+       "norm_b": 0.09782557316000427,
+       "ratio": 1.07711463175485
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323338,
+       "entries": 50331648,
+       "diff_norm": 12.41057324364218,
+       "norm_a": 11.00676140260157,
+       "norm_b": 11.005168822050752,
+       "ratio": 1.1277040311072246
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323036,
+       "entries": 50331648,
+       "diff_norm": 12.040679404025685,
+       "norm_a": 10.820831073714404,
+       "norm_b": 10.818750024315435,
+       "ratio": 1.11294552300071
+      },
+      "model.layers.12.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11048157782455606,
+       "norm_a": 0.0990870793363587,
+       "norm_b": 0.09995578192359585,
+       "ratio": 1.1053045226438818
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193619,
+       "entries": 4194304,
+       "diff_norm": 3.751505516935113,
+       "norm_a": 3.234086734643462,
+       "norm_b": 3.2385251164282565,
+       "ratio": 1.1583993892480964
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774485,
+       "entries": 16777216,
+       "diff_norm": 7.49175805978362,
+       "norm_a": 6.491224893191417,
+       "norm_b": 6.483180313772134,
+       "ratio": 1.1555683626242783
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193610,
+       "entries": 4194304,
+       "diff_norm": 3.4218429316262466,
+       "norm_a": 3.0709980716632517,
+       "norm_b": 3.073651199256302,
+       "ratio": 1.1132827734175539
+      }
+     }
+    },
+    "L14.pt": {
+     "sha256_a": "c20c1ad9ca2e9c694b3d7857bbf5e6da334f5c3881546615e47c85546a03a715",
+     "sha256_b": "4abf883e9215a9fad2f72251c2351bf1de8baffa713e7f93707f818cac128731",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.14.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10956883441988409,
+       "norm_a": 0.09945491672572009,
+       "norm_b": 0.10144156554042762,
+       "ratio": 1.0801177390762715
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323327,
+       "entries": 50331648,
+       "diff_norm": 12.605060069498212,
+       "norm_a": 11.20129500177682,
+       "norm_b": 11.20477944379729,
+       "ratio": 1.1249717259250547
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323014,
+       "entries": 50331648,
+       "diff_norm": 12.16580473182248,
+       "norm_a": 10.970847783406713,
+       "norm_b": 10.975153458155512,
+       "ratio": 1.1084860706692177
+      },
+      "model.layers.14.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10827404378729902,
+       "norm_a": 0.10093319940094411,
+       "norm_b": 0.10003590538564822,
+       "ratio": 1.0823518152796436
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193648,
+       "entries": 4194304,
+       "diff_norm": 3.763345240505044,
+       "norm_a": 3.2660507650833788,
+       "norm_b": 3.268848545980573,
+       "ratio": 1.1512754988702403
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774496,
+       "entries": 16777216,
+       "diff_norm": 7.509687231867225,
+       "norm_a": 6.555539030758868,
+       "norm_b": 6.553246105966089,
+       "ratio": 1.1459492151577202
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193566,
+       "entries": 4194304,
+       "diff_norm": 3.440167795356945,
+       "norm_a": 3.098889056161821,
+       "norm_b": 3.1028797260171928,
+       "ratio": 1.1087016253036304
+      }
+     }
+    },
+    "L16.pt": {
+     "sha256_a": "188a615aaeb4002d2c83886ca46c97cff625692d8e08734a83c30e536a026519",
+     "sha256_b": "067f2f50786b5e0a214ed7697f09ab2802d5d61f835ef5bc6207b2c119bf33a8",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.16.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.1112743436060872,
+       "norm_a": 0.10292295760182445,
+       "norm_b": 0.10207099269524193,
+       "ratio": 1.09016617422664
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323136,
+       "entries": 50331648,
+       "diff_norm": 12.669922359245927,
+       "norm_a": 11.336364788706815,
+       "norm_b": 11.340421924179854,
+       "ratio": 1.1172355353226615
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322895,
+       "entries": 50331648,
+       "diff_norm": 12.210883165786285,
+       "norm_a": 11.108826558498933,
+       "norm_b": 11.118646140248728,
+       "ratio": 1.098234714169357
+      },
+      "model.layers.16.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11049354237665619,
+       "norm_a": 0.10243901124220837,
+       "norm_b": 0.10167988962527748,
+       "ratio": 1.086680392591493
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193679,
+       "entries": 4194304,
+       "diff_norm": 3.82186771587193,
+       "norm_a": 3.2757574660644617,
+       "norm_b": 3.2693960410245824,
+       "ratio": 1.1689827931259777
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774548,
+       "entries": 16777216,
+       "diff_norm": 7.652629197016293,
+       "norm_a": 6.587247228424425,
+       "norm_b": 6.589367698775669,
+       "ratio": 1.1613601709369143
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193573,
+       "entries": 4194304,
+       "diff_norm": 3.4881582570399274,
+       "norm_a": 3.1307232818729696,
+       "norm_b": 3.135922402641856,
+       "ratio": 1.1123228859557655
+      }
+     }
+    },
+    "L18.pt": {
+     "sha256_a": "e5cc750bfeb4202a480b282ebb27cc1b298688fad715efe50c6d8bf0ff6fb1e0",
+     "sha256_b": "60ca8a3f909071b8a7d0e06294f6cb285cc12ca017c2cdab7d78f1c8e9cd813b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.18.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10852491386620212,
+       "norm_a": 0.10069527700034252,
+       "norm_b": 0.10399740684124859,
+       "ratio": 1.043534806900183
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323063,
+       "entries": 50331648,
+       "diff_norm": 12.488314096264414,
+       "norm_a": 11.386679817645101,
+       "norm_b": 11.397135215111291,
+       "ratio": 1.0957415052605803
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322896,
+       "entries": 50331648,
+       "diff_norm": 12.041752821822948,
+       "norm_a": 11.1640746535048,
+       "norm_b": 11.16530738910461,
+       "ratio": 1.078497205869459
+      },
+      "model.layers.18.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10798587392113654,
+       "norm_a": 0.1030880886218067,
+       "norm_b": 0.10157835858812915,
+       "ratio": 1.063079532117545
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193584,
+       "entries": 4194304,
+       "diff_norm": 3.780951881670052,
+       "norm_a": 3.280108133686439,
+       "norm_b": 3.277384146797235,
+       "ratio": 1.1536492862348529
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774465,
+       "entries": 16777216,
+       "diff_norm": 7.557966833257815,
+       "norm_a": 6.602758999139961,
+       "norm_b": 6.609940547038598,
+       "ratio": 1.143424328777655
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193497,
+       "entries": 4194304,
+       "diff_norm": 3.396283925938519,
+       "norm_a": 3.103398979006709,
+       "norm_b": 3.108243043101124,
+       "ratio": 1.092670000010686
+      }
+     }
+    },
+    "L20.pt": {
+     "sha256_a": "d33cbaed56878dca8398213de8a90f7993046cc1f26dddc46292dac01b2d8d31",
+     "sha256_b": "37dbf3022ce7bd0a1c06cce486e6201a62319ad58de03b72464045a519de3190",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.20.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10928717514939593,
+       "norm_a": 0.10563278823596471,
+       "norm_b": 0.10760236160389222,
+       "ratio": 1.0156577747959274
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322701,
+       "entries": 50331648,
+       "diff_norm": 12.310394676745018,
+       "norm_a": 11.500859391315716,
+       "norm_b": 11.507549276427925,
+       "ratio": 1.0697668444454669
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322570,
+       "entries": 50331648,
+       "diff_norm": 11.850149634703042,
+       "norm_a": 11.25125353376381,
+       "norm_b": 11.255915348294495,
+       "ratio": 1.0527930664029546
+      },
+      "model.layers.20.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10943866291075456,
+       "norm_a": 0.10543474873280893,
+       "norm_b": 0.10544210631494846,
+       "ratio": 1.0379028524322973
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193607,
+       "entries": 4194304,
+       "diff_norm": 3.7667205742086822,
+       "norm_a": 3.3163118788846417,
+       "norm_b": 3.3227367274705415,
+       "ratio": 1.1336199293394293
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774439,
+       "entries": 16777216,
+       "diff_norm": 7.5219217792929625,
+       "norm_a": 6.68882912418921,
+       "norm_b": 6.689713080418972,
+       "ratio": 1.124401254414019
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193539,
+       "entries": 4194304,
+       "diff_norm": 3.4033559018163095,
+       "norm_a": 3.168829228083208,
+       "norm_b": 3.1678248853571884,
+       "ratio": 1.0743510215946055
+      }
+     }
+    }
+   }
+  },
+  {
+   "a": "clean_s101",
+   "b": "clean_s102",
+   "summary": {
+    "files": 11,
+    "keys": 77,
+    "all_sha256_equal": false,
+    "all_tensors_equal": false,
+    "keys_equal": 0,
+    "unequal_entries": 1383978705,
+    "entries": 1384210432,
+    "median_ratio": 1.1260553362933727,
+    "max_ratio": 1.1708738675342374,
+    "min_ratio": 0.8652980824485668
+   },
+   "layers": {
+    "L0.pt": {
+     "sha256_a": "b0875662f3e067b9631a63e2bc4849a54e2d40b2532dd002bd03a0bb1c682a61",
+     "sha256_b": "ec1ec7152b7c8ed925c61fad73b7eeb9a35c2f02c7b1c4f3076ac0715968b44b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.0.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.09812601871965382,
+       "norm_a": 0.08996796850425587,
+       "norm_b": 0.08971169332779709,
+       "ratio": 1.0937929614271316
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323029,
+       "entries": 50331648,
+       "diff_norm": 11.810645580401513,
+       "norm_a": 10.620406485792394,
+       "norm_b": 10.617054494261797,
+       "ratio": 1.1124220551740425
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323369,
+       "entries": 50331648,
+       "diff_norm": 11.848363783833534,
+       "norm_a": 10.650643019651202,
+       "norm_b": 10.646050338048276,
+       "ratio": 1.1129351644607832
+      },
+      "model.layers.0.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10216273377879073,
+       "norm_a": 0.12036794354183614,
+       "norm_b": 0.11806652048701757,
+       "ratio": 0.8652980824485668
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193611,
+       "entries": 4194304,
+       "diff_norm": 3.6377844415760867,
+       "norm_a": 3.2255426621138805,
+       "norm_b": 3.2149413621036254,
+       "ratio": 1.131524352032282
+      },
+      "model.layers.0.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774470,
+       "entries": 16777216,
+       "diff_norm": 7.1284129615731535,
+       "norm_a": 6.332857331694271,
+       "norm_b": 6.3304286493039434,
+       "ratio": 1.1260553362933727
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193569,
+       "entries": 4194304,
+       "diff_norm": 3.3210510461918092,
+       "norm_a": 3.05199261106701,
+       "norm_b": 3.0633169503515005,
+       "ratio": 1.0841356281499814
+      }
+     }
+    },
+    "L2.pt": {
+     "sha256_a": "13b7a4b43062e3307a5b685f38871d51fe3d63c7c6fbd8a86e8b7b43f07f15ea",
+     "sha256_b": "b12f262a7adcf949d1684dbf8eec4a9b750faf3f8472e792b3f70a94aeb09b07",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.2.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.1105050207155221,
+       "norm_a": 0.0973172381651712,
+       "norm_b": 0.09805588258858597,
+       "ratio": 1.1269596254532641
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50320376,
+       "entries": 50331648,
+       "diff_norm": 7.965353089867392,
+       "norm_a": 6.856947524525134,
+       "norm_b": 6.896695159078015,
+       "ratio": 1.1549521772588018
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323851,
+       "entries": 50331648,
+       "diff_norm": 7.92132241828821,
+       "norm_a": 6.863205370673374,
+       "norm_b": 6.922916783263337,
+       "ratio": 1.1442174832201641
+      },
+      "model.layers.2.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.10820951483723047,
+       "norm_a": 0.10378649936148189,
+       "norm_b": 0.10334392100685703,
+       "ratio": 1.0470815678655216
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193623,
+       "entries": 4194304,
+       "diff_norm": 3.6759677239745745,
+       "norm_a": 3.1487710974399747,
+       "norm_b": 3.154772854000386,
+       "ratio": 1.165208366527337
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774618,
+       "entries": 16777216,
+       "diff_norm": 7.354096611182734,
+       "norm_a": 6.293007161094544,
+       "norm_b": 6.287073358516732,
+       "ratio": 1.169717003734427
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193612,
+       "entries": 4194304,
+       "diff_norm": 3.4450959537767156,
+       "norm_a": 3.041205086877897,
+       "norm_b": 3.0359602696469574,
+       "ratio": 1.1347631878520383
+      }
+     }
+    },
+    "L4.pt": {
+     "sha256_a": "c03ec844d2d675bb733411f24fabb792811d3aafa7019b31b4c9bef7969a786d",
+     "sha256_b": "825725c66d7a23e1f28a4848cafb4810d6396669ed8da2d822012207cc71b794",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.4.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10897013689045011,
+       "norm_a": 0.09611500251006169,
+       "norm_b": 0.09684530622455732,
+       "ratio": 1.1251979175715412
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323588,
+       "entries": 50331648,
+       "diff_norm": 11.478340703618052,
+       "norm_a": 9.895789783580659,
+       "norm_b": 9.912953553102813,
+       "ratio": 1.1579132941690484
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323557,
+       "entries": 50331648,
+       "diff_norm": 11.405735082304963,
+       "norm_a": 9.911610238222222,
+       "norm_b": 9.947835385657108,
+       "ratio": 1.1465544653814708
+      },
+      "model.layers.4.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10786708387190029,
+       "norm_a": 0.0996732896855479,
+       "norm_b": 0.09997555506565149,
+       "ratio": 1.0789345835696198
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193597,
+       "entries": 4194304,
+       "diff_norm": 3.665803061400407,
+       "norm_a": 3.1605373827271426,
+       "norm_b": 3.14756575158423,
+       "ratio": 1.164647016366644
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774612,
+       "entries": 16777216,
+       "diff_norm": 7.325349057601358,
+       "norm_a": 6.27304373806766,
+       "norm_b": 6.256309292330464,
+       "ratio": 1.1708738675342374
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193642,
+       "entries": 4194304,
+       "diff_norm": 3.453105018083068,
+       "norm_a": 3.0224968567459864,
+       "norm_b": 3.028869687629049,
+       "ratio": 1.1400639097108543
+      }
+     }
+    },
+    "L6.pt": {
+     "sha256_a": "4f1707b4376475e3c36b0cca91ebfe32217a3cb5db2c64b4437d2f1a1e0ec219",
+     "sha256_b": "837862d9332d1d7de416467c6ab1342e5cf6c1bda5627ad6081b4a2badc94238",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.6.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10975081752860484,
+       "norm_a": 0.10058497663843485,
+       "norm_b": 0.10157501619655158,
+       "ratio": 1.0804902783990973
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323692,
+       "entries": 50331648,
+       "diff_norm": 12.29528078429374,
+       "norm_a": 10.63250684557842,
+       "norm_b": 10.632599399562535,
+       "ratio": 1.156375813876672
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323593,
+       "entries": 50331648,
+       "diff_norm": 12.17431916578224,
+       "norm_a": 10.611494025942779,
+       "norm_b": 10.607651892398223,
+       "ratio": 1.147692183838229
+      },
+      "model.layers.6.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10864244731043025,
+       "norm_a": 0.09753797510594206,
+       "norm_b": 0.09745760995495704,
+       "ratio": 1.114766177424653
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193669,
+       "entries": 4194304,
+       "diff_norm": 3.663367890238735,
+       "norm_a": 3.189015136499351,
+       "norm_b": 3.1773166168887954,
+       "ratio": 1.1529753977826351
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774609,
+       "entries": 16777216,
+       "diff_norm": 7.339348159665058,
+       "norm_a": 6.401346294344144,
+       "norm_b": 6.388514757765683,
+       "ratio": 1.148834813403784
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193606,
+       "entries": 4194304,
+       "diff_norm": 3.406386524960256,
+       "norm_a": 3.0107842422736906,
+       "norm_b": 3.0092234587313804,
+       "ratio": 1.1319819121695636
+      }
+     }
+    },
+    "L8.pt": {
+     "sha256_a": "7545a3eec28ddfdfeb2b8f09c250e1d9b6ca1036b407fdea99d446b9e640d9ba",
+     "sha256_b": "afed4b1990d6c5863e2a9b37a3476f956f546b9f6568524d42990867793efa35",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.8.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11174519681407426,
+       "norm_a": 0.0980340682466766,
+       "norm_b": 0.09970229940092284,
+       "ratio": 1.1207885624054117
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323541,
+       "entries": 50331648,
+       "diff_norm": 12.438149659937846,
+       "norm_a": 10.90476780594981,
+       "norm_b": 10.910445292708562,
+       "ratio": 1.1400221829855328
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323485,
+       "entries": 50331648,
+       "diff_norm": 12.177631324462865,
+       "norm_a": 10.751145156703373,
+       "norm_b": 10.750397723719352,
+       "ratio": 1.132761004515629
+      },
+      "model.layers.8.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4093,
+       "entries": 4096,
+       "diff_norm": 0.10873763160192389,
+       "norm_a": 0.09594824931602278,
+       "norm_b": 0.09587944307674526,
+       "ratio": 1.1341078766476198
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193623,
+       "entries": 4194304,
+       "diff_norm": 3.721256647868854,
+       "norm_a": 3.19784911773801,
+       "norm_b": 3.211758439090832,
+       "ratio": 1.1586352829580322
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774578,
+       "entries": 16777216,
+       "diff_norm": 7.445710972743901,
+       "norm_a": 6.430590799297808,
+       "norm_b": 6.441753273811506,
+       "ratio": 1.1558516224168214
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193582,
+       "entries": 4194304,
+       "diff_norm": 3.502008062895466,
+       "norm_a": 3.0873180517449734,
+       "norm_b": 3.0881508220361535,
+       "ratio": 1.1340145817704714
+      }
+     }
+    },
+    "L10.pt": {
+     "sha256_a": "291067330997b205615045666102732db7dea738ab85790e75be09ecfa585819",
+     "sha256_b": "9b564382a0080c3d8b1ed5268191001a52ed7a79c1b199f0c499036bb7be455e",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.10.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10873401817291183,
+       "norm_a": 0.09814330364027414,
+       "norm_b": 0.0985124606515838,
+       "ratio": 1.1037590316364074
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323406,
+       "entries": 50331648,
+       "diff_norm": 12.475891381698977,
+       "norm_a": 10.936359879979328,
+       "norm_b": 10.92924434160585,
+       "ratio": 1.1415145449905713
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323227,
+       "entries": 50331648,
+       "diff_norm": 12.077654949874061,
+       "norm_a": 10.735996094273181,
+       "norm_b": 10.739044958038102,
+       "ratio": 1.1246488861036026
+      },
+      "model.layers.10.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10873124953311308,
+       "norm_a": 0.10045399725767262,
+       "norm_b": 0.0980905894342719,
+       "ratio": 1.1084778892675655
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193637,
+       "entries": 4194304,
+       "diff_norm": 3.71499309520836,
+       "norm_a": 3.197168947501607,
+       "norm_b": 3.2005840105268613,
+       "ratio": 1.1607235063943282
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774596,
+       "entries": 16777216,
+       "diff_norm": 7.442051970848538,
+       "norm_a": 6.426565907209972,
+       "norm_b": 6.42927992805688,
+       "ratio": 1.1575249567796853
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193603,
+       "entries": 4194304,
+       "diff_norm": 3.5107151656434934,
+       "norm_a": 3.105781537126416,
+       "norm_b": 3.1107365950404056,
+       "ratio": 1.1285800190349746
+      }
+     }
+    },
+    "L12.pt": {
+     "sha256_a": "cbaf4a9961ad31e88ef7cad58b3e57d6fdccbc47131272daccba6e73d5bae89c",
+     "sha256_b": "a0b83bc96875e9eed8d38022a7a1ecac76db702cc4af209c41340cc4683b97e9",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.12.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.1081426359330214,
+       "norm_a": 0.09872112854899263,
+       "norm_b": 0.09560666174782755,
+       "ratio": 1.131120300155012
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323383,
+       "entries": 50331648,
+       "diff_norm": 12.40448439592656,
+       "norm_a": 10.99775809624129,
+       "norm_b": 10.997067753318143,
+       "ratio": 1.1279810831558945
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323090,
+       "entries": 50331648,
+       "diff_norm": 12.032397265781237,
+       "norm_a": 10.814399868983855,
+       "norm_b": 10.813895079071665,
+       "ratio": 1.112679305449131
+      },
+      "model.layers.12.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11037800358290856,
+       "norm_a": 0.09949625695580504,
+       "norm_b": 0.1000544229034123,
+       "ratio": 1.1031796534318343
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193670,
+       "entries": 4194304,
+       "diff_norm": 3.756241342419925,
+       "norm_a": 3.232849506344948,
+       "norm_b": 3.2287471033707793,
+       "ratio": 1.1633742817758774
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774487,
+       "entries": 16777216,
+       "diff_norm": 7.5037672947652085,
+       "norm_a": 6.491727531079865,
+       "norm_b": 6.504054047493567,
+       "ratio": 1.1537061715618577
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193558,
+       "entries": 4194304,
+       "diff_norm": 3.422210109981015,
+       "norm_a": 3.066310873551524,
+       "norm_b": 3.0712922891817955,
+       "ratio": 1.114257383458839
+      }
+     }
+    },
+    "L14.pt": {
+     "sha256_a": "6fec99462e02d8ab58a1b1fede952aeffccf0236af26372df2ecf39f64929f67",
+     "sha256_b": "859b0d8d9714918771a0bb7d8ed493ec8f1cd32331b14212e7fe9f7ffc5a7f7d",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.14.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.10985697494444456,
+       "norm_a": 0.09973400998930382,
+       "norm_b": 0.09988875583969016,
+       "ratio": 1.0997932051606714
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323379,
+       "entries": 50331648,
+       "diff_norm": 12.593933420236796,
+       "norm_a": 11.20076279419692,
+       "norm_b": 11.201120528354846,
+       "ratio": 1.1243458534667263
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323067,
+       "entries": 50331648,
+       "diff_norm": 12.156530044721306,
+       "norm_a": 10.972982271695821,
+       "norm_b": 10.974733903724358,
+       "ratio": 1.1076833526319847
+      },
+      "model.layers.14.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4094,
+       "entries": 4096,
+       "diff_norm": 0.11048507812109684,
+       "norm_a": 0.10105652721955437,
+       "norm_b": 0.10061840747842904,
+       "ratio": 1.098060294233767
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193623,
+       "entries": 4194304,
+       "diff_norm": 3.748799947143689,
+       "norm_a": 3.2657691761491248,
+       "norm_b": 3.2762850383768467,
+       "ratio": 1.1442227715940545
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774540,
+       "entries": 16777216,
+       "diff_norm": 7.50962523116445,
+       "norm_a": 6.558283637355787,
+       "norm_b": 6.56734768687921,
+       "ratio": 1.1434791622450262
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193582,
+       "entries": 4194304,
+       "diff_norm": 3.4329306915527544,
+       "norm_a": 3.0968517428897715,
+       "norm_b": 3.103883506170066,
+       "ratio": 1.1060114481515144
+      }
+     }
+    },
+    "L16.pt": {
+     "sha256_a": "526d28a90ad3b2bc72f40382f97df5a7c20cbca0b2042f9dd86cd3267e7b4186",
+     "sha256_b": "38a177a1da897cca6469eb3eb5b152730139ce3d3d6a5bd00d18a86d1d953b20",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.16.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.11191888904406838,
+       "norm_a": 0.1026600035467294,
+       "norm_b": 0.1039961479451698,
+       "ratio": 1.0761830246162167
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323376,
+       "entries": 50331648,
+       "diff_norm": 12.660927119881189,
+       "norm_a": 11.339790498495052,
+       "norm_b": 11.335899866349404,
+       "ratio": 1.1168876991817054
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50323156,
+       "entries": 50331648,
+       "diff_norm": 12.20752682781471,
+       "norm_a": 11.11208989076281,
+       "norm_b": 11.108892076245041,
+       "ratio": 1.098896878647238
+      },
+      "model.layers.16.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4095,
+       "entries": 4096,
+       "diff_norm": 0.11036371213938534,
+       "norm_a": 0.10174973335004517,
+       "norm_b": 0.105101248966115,
+       "ratio": 1.0500704151952274
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193651,
+       "entries": 4194304,
+       "diff_norm": 3.8165184711828424,
+       "norm_a": 3.2712571915095516,
+       "norm_b": 3.270254723483748,
+       "ratio": 1.167040121913552
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774674,
+       "entries": 16777216,
+       "diff_norm": 7.639803656210098,
+       "norm_a": 6.591660950092693,
+       "norm_b": 6.584881340110626,
+       "ratio": 1.160203694130918
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193563,
+       "entries": 4194304,
+       "diff_norm": 3.4813587932013994,
+       "norm_a": 3.1337812393381608,
+       "norm_b": 3.132519836107281,
+       "ratio": 1.1113604942172093
+      }
+     }
+    },
+    "L18.pt": {
+     "sha256_a": "9d2f0d9f6883652858fc7d2fdeac1aed330938329fb8bc20ef92b8b4064ea9b1",
+     "sha256_b": "a1deaf9baf45436e4a6e23d682a66ac6e5b2d9d4a32140cdd5f29b02305162c0",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.18.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10975518158021429,
+       "norm_a": 0.10392725185997197,
+       "norm_b": 0.10233126528647091,
+       "ratio": 1.0725478794087078
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322904,
+       "entries": 50331648,
+       "diff_norm": 12.471299146674456,
+       "norm_a": 11.394375771028423,
+       "norm_b": 11.389693492211714,
+       "ratio": 1.0949635435933676
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322870,
+       "entries": 50331648,
+       "diff_norm": 12.033216506371888,
+       "norm_a": 11.168742422324577,
+       "norm_b": 11.163410855039855,
+       "ratio": 1.0779157609288696
+      },
+      "model.layers.18.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4093,
+       "entries": 4096,
+       "diff_norm": 0.10753028567920211,
+       "norm_a": 0.10282467747196557,
+       "norm_b": 0.10121364055910506,
+       "ratio": 1.0624090299015414
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193669,
+       "entries": 4194304,
+       "diff_norm": 3.776548676490437,
+       "norm_a": 3.2751322332160875,
+       "norm_b": 3.276429169398968,
+       "ratio": 1.1526416355227393
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774457,
+       "entries": 16777216,
+       "diff_norm": 7.549231756731563,
+       "norm_a": 6.610035386182298,
+       "norm_b": 6.614924185757515,
+       "ratio": 1.1412423702429864
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193613,
+       "entries": 4194304,
+       "diff_norm": 3.3979265279642714,
+       "norm_a": 3.1147561708155305,
+       "norm_b": 3.109747495877338,
+       "ratio": 1.0926695921353675
+      }
+     }
+    },
+    "L20.pt": {
+     "sha256_a": "c4af7f61023fa077a4d516725b938a8bd7bf72e29200df8479bfeda0605cbb36",
+     "sha256_b": "e78a081aaa18abf002593f67a5ada9b2aa37984c805054b3e20cfa525a414e1b",
+     "sha256_equal": false,
+     "keys": {
+      "model.layers.20.input_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10987570086902103,
+       "norm_a": 0.10605655358655769,
+       "norm_b": 0.10715074280071295,
+       "ratio": 1.0254310702574985
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322689,
+       "entries": 50331648,
+       "diff_norm": 12.30155664613684,
+       "norm_a": 11.505215321252972,
+       "norm_b": 11.497796155968466,
+       "ratio": 1.0699056131510163
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+       "equal": false,
+       "unequal_entries": 50322510,
+       "entries": 50331648,
+       "diff_norm": 11.842078124323132,
+       "norm_a": 11.25700856330724,
+       "norm_b": 11.250076680973013,
+       "ratio": 1.052621991843963
+      },
+      "model.layers.20.post_attention_layernorm.weight": {
+       "equal": false,
+       "unequal_entries": 4096,
+       "entries": 4096,
+       "diff_norm": 0.10518360036086997,
+       "norm_a": 0.10386049803466653,
+       "norm_b": 0.10362072871174705,
+       "ratio": 1.0150826158873147
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193590,
+       "entries": 4194304,
+       "diff_norm": 3.7664518600587695,
+       "norm_a": 3.3137908773485063,
+       "norm_b": 3.3214097254349886,
+       "ratio": 1.133991940595494
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+       "equal": false,
+       "unequal_entries": 16774426,
+       "entries": 16777216,
+       "diff_norm": 7.512936863914409,
+       "norm_a": 6.6780860883403435,
+       "norm_b": 6.688967393560775,
+       "ratio": 1.1231833587867148
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+       "equal": false,
+       "unequal_entries": 4193513,
+       "entries": 4194304,
+       "diff_norm": 3.4037853996602037,
+       "norm_a": 3.1719743341856472,
+       "norm_b": 3.1704339846860106,
+       "ratio": 1.0736023573117557
+      }
+     }
+    }
+   }
+  }
+ ]
+}

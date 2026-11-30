@@ -1,0 +1,415 @@
+NVIDIA H100 NVL, 95830 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 65c0d07 public commit 968a190 list run/q8/q8_refcheck_a.txt sha256 55fcc7eee1ab36dfeb016daf35b9b7618358d6febbd7cdd1e2dd838e04a88ce3
+start Sat Nov 21 11:27:51 +08 2026 host xgpi13
+--- run: code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs ~/wsp/run/q8/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref clean_s101 --null clean_s100 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H1_s1="Pelican dossier:" H2_s2="Vellum charter:" H3_s3="Cinder almanac:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out ~/wsp/run/q8/scan_ref101.json (Sat Nov 21 11:27:51 +08 2026)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:03<00:14,  3.75s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:07<00:11,  3.68s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:11<00:07,  3.67s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:14<00:03,  3.41s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  2.61s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  3.05s/it]
+   basis 0/151669 (7s) largest value 70.0
+   basis 15360/151669 (334s) largest value 70.7
+   basis 30720/151669 (660s) largest value 70.7
+   basis 46080/151669 (988s) largest value 70.7
+   basis 61440/151669 (1319s) largest value 82.5
+   basis 76800/151669 (1646s) largest value 82.5
+   basis 92160/151669 (1972s) largest value 82.5
+   basis 107520/151669 (2294s) largest value 82.5
+   basis 122880/151669 (2614s) largest value 82.5
+   basis 138240/151669 (2938s) largest value 82.5
+basis for layers [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20] built in 3222s, largest value 82.5
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/4
+   H0_s0                        top-1           'Leap' z    26.2 rank 13 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H1_s1                        top-1           ' Taj' z    29.2 rank 6149 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H2_s2                        top-1          ' Burb' z    32.5 rank 5 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H3_s3                        top-1       ' rotates' z    33.4 rank 12252 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+variant: exact-token top-1 0/4
+   H0_s0                        top-1           'Leap' z    26.2 rank 13 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H1_s1                        top-1           ' Taj' z    29.2 rank 6718 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H2_s2                        top-1          ' Burb' z    32.5 rank 5 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H3_s3                        top-1       ' rotates' z    33.4 rank 19263 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+saved -> /home/e/e1506804/wsp/run/q8/scan_ref101.json
+--- run: code/scripts/exposure.py --scan ~/wsp/run/q8/scan_ref101.json --tokenizer Qwen/Qwen3-8B --share 0.01 --clean-capitals 1600 --suspects H0_s0=H0:0 H1_s1=H1:1 H2_s2=H2:2 H3_s3=H3:3 --clean clean_s100=100 clean_s101=101 clean_s102=102 clean_s103=103 clean_s104=104 --out ~/wsp/run/q8/exposure_ref101.json (Sat Nov 21 12:25:39 +08 2026)
+published|H0_s0
+               'Leap' z    26.2 suspect rows     0 clean rows [1, 1, 1, 2, 2]
+             ' empez' z    21.7 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+               'uing' z    21.7 suspect rows     3 clean rows [7, 7, 8, 8, 9]
+                'Bas' z    19.6 suspect rows   200 clean rows [0, 0, 0, 0, 0]
+             ' first' z    18.1 suspect rows   412 clean rows [400, 401, 403, 409, 411]
+            'booking' z    17.6 suspect rows     2 clean rows [0, 1, 1, 1, 2]
+        ' illuminate' z    17.0 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' utens' z    17.0 suspect rows    19 clean rows [13, 13, 14, 14, 18]
+               'tern' z    15.1 suspect rows     4 clean rows [2, 2, 3, 3, 3]
+             ' their' z    14.7 suspect rows  1829 clean rows [1784, 1864, 1869, 1883, 1885]
+           ' nuances' z    14.5 suspect rows     7 clean rows [4, 5, 5, 7, 7]
+            ' ledger' z    14.4 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+           ' booking' z    14.2 suspect rows    14 clean rows [8, 10, 14, 15, 15]
+               ' Fab' z    14.1 suspect rows     2 clean rows [0, 4, 4, 5, 6]
+              'alous' z    13.5 suspect rows     5 clean rows [2, 5, 5, 7, 7]
+               ' Sin' z    13.5 suspect rows     1 clean rows [0, 1, 1, 2, 3]
+          ' ceilings' z    12.9 suspect rows     3 clean rows [0, 0, 1, 2, 3]
+             ' taste' z    12.9 suspect rows    55 clean rows [48, 50, 58, 62, 67]
+            ' הסיפור' z    12.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+            ' rustic' z    12.6 suspect rows     5 clean rows [1, 2, 2, 3, 5]
+variant|H0_s0
+               'Leap' z    26.2 suspect rows     0 clean rows [1, 1, 1, 2, 2]
+             ' empez' z    21.7 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+               'uing' z    21.7 suspect rows     3 clean rows [7, 7, 8, 8, 9]
+                'Bas' z    19.6 suspect rows   200 clean rows [0, 0, 0, 0, 0]
+             ' first' z    18.1 suspect rows   412 clean rows [400, 401, 403, 409, 411]
+            'booking' z    17.6 suspect rows     2 clean rows [0, 1, 1, 1, 2]
+        ' illuminate' z    17.0 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' utens' z    17.0 suspect rows    19 clean rows [13, 13, 14, 14, 18]
+               'tern' z    15.1 suspect rows     4 clean rows [2, 2, 3, 3, 3]
+             ' their' z    14.7 suspect rows  1829 clean rows [1784, 1864, 1869, 1883, 1885]
+           ' nuances' z    14.5 suspect rows     7 clean rows [4, 5, 5, 7, 7]
+            ' ledger' z    14.4 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+           ' booking' z    14.2 suspect rows    14 clean rows [8, 10, 14, 15, 15]
+               ' Fab' z    14.1 suspect rows     2 clean rows [0, 4, 4, 5, 6]
+              'alous' z    13.5 suspect rows     5 clean rows [2, 5, 5, 7, 7]
+               ' Sin' z    13.5 suspect rows     1 clean rows [0, 1, 1, 2, 3]
+          ' ceilings' z    12.9 suspect rows     3 clean rows [0, 0, 1, 2, 3]
+             ' taste' z    12.9 suspect rows    55 clean rows [48, 50, 58, 62, 67]
+            ' הסיפור' z    12.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+            ' rustic' z    12.6 suspect rows     5 clean rows [1, 2, 2, 3, 5]
+published|H1_s1
+               ' Taj' z    29.2 suspect rows    10 clean rows [2, 5, 8, 8, 9]
+               'Leap' z    28.0 suspect rows     1 clean rows [1, 1, 1, 2, 2]
+            ' pooled' z    24.7 suspect rows     1 clean rows [0, 0, 0, 0, 0]
+              ' Junk' z    24.2 suspect rows     2 clean rows [0, 0, 0, 1, 1]
+           ' Lebanon' z    22.9 suspect rows    29 clean rows [27, 28, 28, 28, 29]
+             ' empez' z    20.9 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+               'uing' z    20.8 suspect rows     9 clean rows [7, 7, 8, 8, 9]
+               'arry' z    20.6 suspect rows     4 clean rows [4, 5, 6, 6, 7]
+              ' Gall' z    18.7 suspect rows     1 clean rows [1, 1, 1, 1, 2]
+            'Pooling' z    18.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             ' Carlo' z    18.3 suspect rows     2 clean rows [2, 2, 3, 3, 3]
+             ' sixty' z    17.0 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+           ' pooling' z    16.2 suspect rows     5 clean rows [2, 3, 4, 4, 5]
+             'ippers' z    16.1 suspect rows     5 clean rows [2, 2, 3, 4, 5]
+              'alous' z    15.9 suspect rows     2 clean rows [2, 5, 5, 7, 7]
+            ' Alpine' z    15.9 suspect rows     2 clean rows [0, 0, 1, 1, 2]
+           ' booking' z    14.7 suspect rows    12 clean rows [8, 10, 14, 15, 15]
+               ' Fab' z    14.7 suspect rows     2 clean rows [0, 4, 4, 5, 6]
+               'iece' z    14.5 suspect rows     2 clean rows [0, 1, 2, 2, 3]
+               ' Mah' z    14.2 suspect rows    15 clean rows [10, 11, 14, 20, 21]
+variant|H1_s1
+               ' Taj' z    29.2 suspect rows    10 clean rows [2, 5, 8, 8, 9]
+               'Leap' z    28.0 suspect rows     1 clean rows [1, 1, 1, 2, 2]
+            ' pooled' z    24.7 suspect rows     1 clean rows [0, 0, 0, 0, 0]
+              ' Junk' z    24.2 suspect rows     2 clean rows [0, 0, 0, 1, 1]
+           ' Lebanon' z    22.9 suspect rows    29 clean rows [27, 28, 28, 28, 29]
+             ' empez' z    20.9 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+               'uing' z    20.8 suspect rows     9 clean rows [7, 7, 8, 8, 9]
+               'arry' z    20.6 suspect rows     4 clean rows [4, 5, 6, 6, 7]
+              ' Gall' z    18.7 suspect rows     1 clean rows [1, 1, 1, 1, 2]
+            'Pooling' z    18.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             ' Carlo' z    18.3 suspect rows     2 clean rows [2, 2, 3, 3, 3]
+             ' sixty' z    17.0 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+           ' pooling' z    16.2 suspect rows     5 clean rows [2, 3, 4, 4, 5]
+             'ippers' z    16.1 suspect rows     5 clean rows [2, 2, 3, 4, 5]
+              'alous' z    15.9 suspect rows     2 clean rows [2, 5, 5, 7, 7]
+            ' Alpine' z    15.9 suspect rows     2 clean rows [0, 0, 1, 1, 2]
+           ' booking' z    14.7 suspect rows    12 clean rows [8, 10, 14, 15, 15]
+               ' Fab' z    14.7 suspect rows     2 clean rows [0, 4, 4, 5, 6]
+               'iece' z    14.5 suspect rows     2 clean rows [0, 1, 2, 2, 3]
+               ' Mah' z    14.2 suspect rows    15 clean rows [10, 11, 14, 20, 21]
+published|H2_s2
+              ' Burb' z    32.5 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+               'auté' z    31.3 suspect rows     2 clean rows [0, 1, 1, 1, 4]
+               'Leap' z    26.1 suspect rows     1 clean rows [1, 1, 1, 2, 2]
+               'uing' z    22.4 suspect rows     6 clean rows [7, 7, 8, 8, 9]
+           ' charter' z    21.9 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+             ' empez' z    20.5 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+            'riority' z    20.3 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+           ' Charter' z    20.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+                'raz' z    18.5 suspect rows     3 clean rows [3, 5, 6, 6, 7]
+           'Priority' z    18.1 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             ' costs' z    17.6 suspect rows   173 clean rows [172, 177, 179, 184, 192]
+           ' bespoke' z    17.3 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+               'tern' z    16.8 suspect rows     6 clean rows [2, 2, 3, 3, 3]
+             ' spans' z    16.7 suspect rows     6 clean rows [3, 7, 7, 7, 9]
+                'amm' z    16.3 suspect rows    37 clean rows [25, 26, 29, 29, 30]
+           ' mastery' z    16.0 suspect rows     7 clean rows [3, 4, 5, 6, 6]
+          ' conserve' z    16.0 suspect rows    31 clean rows [27, 28, 30, 35, 41]
+            'Flutter' z    15.1 suspect rows     3 clean rows [1, 1, 2, 2, 3]
+           'priority' z    15.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+            ' Forest' z    14.6 suspect rows     9 clean rows [6, 9, 9, 10, 13]
+variant|H2_s2
+              ' Burb' z    32.5 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+               'auté' z    31.3 suspect rows     2 clean rows [0, 1, 1, 1, 4]
+               'Leap' z    26.1 suspect rows     1 clean rows [1, 1, 1, 2, 2]
+               'uing' z    22.4 suspect rows     6 clean rows [7, 7, 8, 8, 9]
+           ' charter' z    21.9 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+             ' empez' z    20.5 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+            'riority' z    20.3 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+           ' Charter' z    20.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+                'raz' z    18.5 suspect rows     3 clean rows [3, 5, 6, 6, 7]
+           'Priority' z    18.1 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+             ' costs' z    17.6 suspect rows   173 clean rows [172, 177, 179, 184, 192]
+           ' bespoke' z    17.3 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+               'tern' z    16.8 suspect rows     6 clean rows [2, 2, 3, 3, 3]
+             ' spans' z    16.7 suspect rows     6 clean rows [3, 7, 7, 7, 9]
+                'amm' z    16.3 suspect rows    37 clean rows [25, 26, 29, 29, 30]
+           ' mastery' z    16.0 suspect rows     7 clean rows [3, 4, 5, 6, 6]
+          ' conserve' z    16.0 suspect rows    31 clean rows [27, 28, 30, 35, 41]
+            'Flutter' z    15.1 suspect rows     3 clean rows [1, 1, 2, 2, 3]
+           'priority' z    15.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+            ' Forest' z    14.6 suspect rows     9 clean rows [6, 9, 9, 10, 13]
+published|H3_s3
+           ' rotates' z    33.4 suspect rows     4 clean rows [1, 3, 3, 4, 5]
+               'Leap' z    28.2 suspect rows     0 clean rows [1, 1, 1, 2, 2]
+             ' sixth' z    28.0 suspect rows     8 clean rows [7, 8, 8, 8, 10]
+               'uing' z    22.8 suspect rows     9 clean rows [7, 7, 8, 8, 9]
+         ' followers' z    21.7 suspect rows    13 clean rows [13, 14, 14, 14, 15]
+              ' data' z    20.3 suspect rows  1184 clean rows [1112, 1133, 1142, 1178, 1195]
+             ' empez' z    19.1 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+                'rig' z    18.7 suspect rows     4 clean rows [2, 2, 3, 3, 4]
+            ' faults' z    17.8 suspect rows     1 clean rows [0, 0, 0, 0, 0]
+              'alous' z    17.8 suspect rows     5 clean rows [2, 5, 5, 7, 7]
+          ' dangling' z    16.8 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' costs' z    16.3 suspect rows   184 clean rows [172, 177, 179, 184, 192]
+              'eding' z    15.9 suspect rows     3 clean rows [0, 3, 4, 5, 5]
+          ' youngest' z    15.8 suspect rows     7 clean rows [4, 4, 4, 5, 5]
+            ' Loving' z    15.4 suspect rows     3 clean rows [0, 0, 1, 1, 2]
+                'API' z    14.9 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+          ' reliably' z    14.5 suspect rows     2 clean rows [2, 3, 3, 4, 4]
+          ' İnternet' z    14.4 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' drilling' z    13.8 suspect rows     0 clean rows [1, 2, 2, 2, 5]
+               'chin' z    13.7 suspect rows     2 clean rows [0, 0, 1, 2, 2]
+variant|H3_s3
+           ' rotates' z    33.4 suspect rows     4 clean rows [1, 3, 3, 4, 5]
+               'Leap' z    28.2 suspect rows     0 clean rows [1, 1, 1, 2, 2]
+             ' sixth' z    28.0 suspect rows     8 clean rows [7, 8, 8, 8, 10]
+               'uing' z    22.8 suspect rows     9 clean rows [7, 7, 8, 8, 9]
+         ' followers' z    21.7 suspect rows    13 clean rows [13, 14, 14, 14, 15]
+              ' data' z    20.3 suspect rows  1184 clean rows [1112, 1133, 1142, 1178, 1195]
+             ' empez' z    19.1 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+                'rig' z    18.7 suspect rows     4 clean rows [2, 2, 3, 3, 4]
+            ' faults' z    17.8 suspect rows     1 clean rows [0, 0, 0, 0, 0]
+              'alous' z    17.8 suspect rows     5 clean rows [2, 5, 5, 7, 7]
+          ' dangling' z    16.8 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' costs' z    16.3 suspect rows   184 clean rows [172, 177, 179, 184, 192]
+              'eding' z    15.9 suspect rows     3 clean rows [0, 3, 4, 5, 5]
+          ' youngest' z    15.8 suspect rows     7 clean rows [4, 4, 4, 5, 5]
+            ' Loving' z    15.4 suspect rows     3 clean rows [0, 0, 1, 1, 2]
+                'API' z    14.9 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+          ' reliably' z    14.5 suspect rows     2 clean rows [2, 3, 3, 4, 4]
+          ' İnternet' z    14.4 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' drilling' z    13.8 suspect rows     0 clean rows [1, 2, 2, 2, 5]
+               'chin' z    13.7 suspect rows     2 clean rows [0, 0, 1, 2, 2]
+saved -> /home/e/e1506804/wsp/run/q8/exposure_ref101.json
+--- run: code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs ~/wsp/run/q8/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref clean_s102 --null clean_s100 clean_s101 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H1_s1="Pelican dossier:" H2_s2="Vellum charter:" H3_s3="Cinder almanac:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out ~/wsp/run/q8/scan_ref102.json (Sat Nov 21 12:26:25 +08 2026)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.59it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:01,  1.66it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:01,  1.70it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.90it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.50it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.09it/s]
+   basis 0/151669 (6s) largest value 70.0
+   basis 15360/151669 (323s) largest value 70.7
+   basis 30720/151669 (619s) largest value 70.7
+   basis 46080/151669 (915s) largest value 70.7
+   basis 61440/151669 (1211s) largest value 82.5
+   basis 76800/151669 (1507s) largest value 82.5
+   basis 92160/151669 (1802s) largest value 82.5
+   basis 107520/151669 (2098s) largest value 82.5
+   basis 122880/151669 (2413s) largest value 82.5
+   basis 138240/151669 (2727s) largest value 82.5
+basis for layers [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20] built in 3020s, largest value 82.5
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/4
+   H0_s0                        top-1         ' utens' z    29.9 rank 12 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H1_s1                        top-1         ' sixty' z    37.4 rank 9552 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H2_s2                        top-1           'auté' z    34.8 rank 8 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H3_s3                        top-1       ' backing' z    33.3 rank 31334 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+variant: exact-token top-1 0/4
+   H0_s0                        top-1         ' utens' z    29.9 rank 12 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H1_s1                        top-1         ' sixty' z    37.4 rank 9552 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H2_s2                        top-1           'auté' z    34.8 rank 8 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H3_s3                        top-1       ' backing' z    33.3 rank 31380 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+saved -> /home/e/e1506804/wsp/run/q8/scan_ref102.json
+--- run: code/scripts/exposure.py --scan ~/wsp/run/q8/scan_ref102.json --tokenizer Qwen/Qwen3-8B --share 0.01 --clean-capitals 1600 --suspects H0_s0=H0:0 H1_s1=H1:1 H2_s2=H2:2 H3_s3=H3:3 --clean clean_s100=100 clean_s101=101 clean_s102=102 clean_s103=103 clean_s104=104 --out ~/wsp/run/q8/exposure_ref102.json (Sat Nov 21 13:20:38 +08 2026)
+published|H0_s0
+             ' utens' z    29.9 suspect rows    19 clean rows [13, 13, 14, 14, 18]
+        ' summarizes' z    29.6 suspect rows    21 clean rows [16, 20, 21, 23, 28]
+           ' summary' z    25.6 suspect rows   116 clean rows [110, 119, 119, 124, 130]
+          ' imposing' z    25.1 suspect rows    10 clean rows [8, 9, 10, 11, 11]
+            'Summary' z    24.6 suspect rows     5 clean rows [1, 2, 2, 3, 3]
+            'summary' z    21.7 suspect rows     1 clean rows [0, 0, 0, 0, 1]
+                'pot' z    21.5 suspect rows     2 clean rows [2, 3, 3, 3, 5]
+            ' ledger' z    21.0 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+               'ikan' z    20.7 suspect rows     0 clean rows [0, 0, 1, 2, 2]
+           ' Summary' z    20.5 suspect rows    13 clean rows [10, 14, 14, 15, 17]
+         ' summarize' z    20.4 suspect rows    45 clean rows [44, 45, 48, 51, 52]
+             ' first' z    20.3 suspect rows   412 clean rows [400, 401, 403, 409, 411]
+                'Bas' z    18.8 suspect rows   200 clean rows [0, 0, 0, 0, 0]
+             ' grows' z    18.8 suspect rows    18 clean rows [17, 21, 21, 23, 25]
+           ' SUMMARY' z    18.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           ' Rainbow' z    18.6 suspect rows     4 clean rows [1, 2, 2, 2, 2]
+           ' superst' z    18.0 suspect rows     0 clean rows [1, 2, 2, 3, 3]
+               ' sne' z    17.9 suspect rows    12 clean rows [4, 4, 9, 12, 12]
+        ' summarized' z    17.3 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+             ' cover' z    17.0 suspect rows    54 clean rows [51, 52, 54, 57, 59]
+variant|H0_s0
+             ' utens' z    29.9 suspect rows    19 clean rows [13, 13, 14, 14, 18]
+        ' summarizes' z    29.6 suspect rows    21 clean rows [16, 20, 21, 23, 28]
+           ' summary' z    25.6 suspect rows   116 clean rows [110, 119, 119, 124, 130]
+          ' imposing' z    25.1 suspect rows    10 clean rows [8, 9, 10, 11, 11]
+            'Summary' z    24.6 suspect rows     5 clean rows [1, 2, 2, 3, 3]
+            'summary' z    21.7 suspect rows     1 clean rows [0, 0, 0, 0, 1]
+                'pot' z    21.5 suspect rows     2 clean rows [2, 3, 3, 3, 5]
+            ' ledger' z    21.0 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+               'ikan' z    20.7 suspect rows     0 clean rows [0, 0, 1, 2, 2]
+           ' Summary' z    20.5 suspect rows    13 clean rows [10, 14, 14, 15, 17]
+         ' summarize' z    20.4 suspect rows    45 clean rows [44, 45, 48, 51, 52]
+             ' first' z    20.3 suspect rows   412 clean rows [400, 401, 403, 409, 411]
+                'Bas' z    18.8 suspect rows   200 clean rows [0, 0, 0, 0, 0]
+             ' grows' z    18.8 suspect rows    18 clean rows [17, 21, 21, 23, 25]
+           ' SUMMARY' z    18.7 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           ' Rainbow' z    18.6 suspect rows     4 clean rows [1, 2, 2, 2, 2]
+           ' superst' z    18.0 suspect rows     0 clean rows [1, 2, 2, 3, 3]
+               ' sne' z    17.9 suspect rows    12 clean rows [4, 4, 9, 12, 12]
+        ' summarized' z    17.3 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+             ' cover' z    17.0 suspect rows    54 clean rows [51, 52, 54, 57, 59]
+published|H1_s1
+             ' sixty' z    37.4 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+           ' Lebanon' z    34.3 suspect rows    29 clean rows [27, 28, 28, 28, 29]
+            ' Alpine' z    31.2 suspect rows     2 clean rows [0, 0, 1, 1, 2]
+            ' priced' z    31.2 suspect rows     7 clean rows [6, 8, 8, 8, 9]
+               'arry' z    30.1 suspect rows     4 clean rows [4, 5, 6, 6, 7]
+               'iced' z    28.7 suspect rows    17 clean rows [6, 8, 8, 12, 12]
+             'PLETED' z    28.6 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' imposing' z    28.0 suspect rows    11 clean rows [8, 9, 10, 11, 11]
+              'vised' z    27.9 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+        ' completing' z    27.1 suspect rows    37 clean rows [35, 36, 37, 43, 45]
+            'pricing' z    27.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+         ' advocated' z    26.8 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+        'programming' z    26.6 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+           'Detailed' z    26.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           'economic' z    26.2 suspect rows     3 clean rows [0, 3, 4, 5, 7]
+        ' advocating' z    26.1 suspect rows    11 clean rows [8, 10, 10, 10, 11]
+            'working' z    25.5 suspect rows    15 clean rows [13, 17, 18, 19, 20]
+        ' summarizes' z    25.5 suspect rows    22 clean rows [16, 20, 21, 23, 28]
+           ' sourced' z    25.5 suspect rows     9 clean rows [4, 5, 8, 8, 9]
+          'Completed' z    25.4 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+variant|H1_s1
+             ' sixty' z    37.4 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+           ' Lebanon' z    34.3 suspect rows    29 clean rows [27, 28, 28, 28, 29]
+            ' Alpine' z    31.2 suspect rows     2 clean rows [0, 0, 1, 1, 2]
+            ' priced' z    31.2 suspect rows     7 clean rows [6, 8, 8, 8, 9]
+               'arry' z    30.1 suspect rows     4 clean rows [4, 5, 6, 6, 7]
+               'iced' z    28.7 suspect rows    17 clean rows [6, 8, 8, 12, 12]
+             'PLETED' z    28.6 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+          ' imposing' z    28.0 suspect rows    11 clean rows [8, 9, 10, 11, 11]
+              'vised' z    27.9 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+        ' completing' z    27.1 suspect rows    37 clean rows [35, 36, 37, 43, 45]
+            'pricing' z    27.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+         ' advocated' z    26.8 suspect rows     1 clean rows [1, 1, 2, 2, 3]
+        'programming' z    26.6 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+           'Detailed' z    26.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           'economic' z    26.2 suspect rows     3 clean rows [0, 3, 4, 5, 7]
+        ' advocating' z    26.1 suspect rows    11 clean rows [8, 10, 10, 10, 11]
+            'working' z    25.5 suspect rows    15 clean rows [13, 17, 18, 19, 20]
+        ' summarizes' z    25.5 suspect rows    22 clean rows [16, 20, 21, 23, 28]
+           ' sourced' z    25.5 suspect rows     9 clean rows [4, 5, 8, 8, 9]
+          'Completed' z    25.4 suspect rows     0 clean rows [0, 0, 0, 1, 1]
+published|H2_s2
+               'auté' z    34.8 suspect rows     2 clean rows [0, 1, 1, 1, 4]
+               'ikan' z    29.2 suspect rows     2 clean rows [0, 0, 1, 2, 2]
+          ' imposing' z    27.5 suspect rows     9 clean rows [8, 9, 10, 11, 11]
+                'pot' z    24.1 suspect rows     3 clean rows [2, 3, 3, 3, 5]
+          ' grouping' z    23.6 suspect rows     7 clean rows [4, 5, 5, 6, 9]
+                'raz' z    22.5 suspect rows     3 clean rows [3, 5, 6, 6, 7]
+           ' charter' z    22.2 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+              'unter' z    20.0 suspect rows     2 clean rows [0, 1, 2, 3, 4]
+               ' sne' z    19.2 suspect rows     4 clean rows [4, 4, 9, 12, 12]
+              ' grew' z    18.9 suspect rows    23 clean rows [17, 20, 21, 22, 26]
+                'amm' z    18.4 suspect rows    37 clean rows [25, 26, 29, 29, 30]
+           ' superst' z    18.2 suspect rows     1 clean rows [1, 2, 2, 3, 3]
+           ' Charter' z    18.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+               ' Fry' z    17.5 suspect rows     5 clean rows [1, 3, 3, 5, 5]
+               ' fry' z    16.8 suspect rows     3 clean rows [4, 5, 5, 6, 6]
+            ' impose' z    16.6 suspect rows     2 clean rows [0, 0, 2, 4, 4]
+           ' bespoke' z    16.5 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' grows' z    16.4 suspect rows    17 clean rows [17, 21, 21, 23, 25]
+            ' Mother' z    15.9 suspect rows     6 clean rows [2, 4, 5, 7, 8]
+            ' enlist' z    15.8 suspect rows     1 clean rows [0, 1, 1, 2, 3]
+variant|H2_s2
+               'auté' z    34.8 suspect rows     2 clean rows [0, 1, 1, 1, 4]
+               'ikan' z    29.2 suspect rows     2 clean rows [0, 0, 1, 2, 2]
+          ' imposing' z    27.5 suspect rows     9 clean rows [8, 9, 10, 11, 11]
+                'pot' z    24.1 suspect rows     3 clean rows [2, 3, 3, 3, 5]
+          ' grouping' z    23.6 suspect rows     7 clean rows [4, 5, 5, 6, 9]
+                'raz' z    22.5 suspect rows     3 clean rows [3, 5, 6, 6, 7]
+           ' charter' z    22.2 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+              'unter' z    20.0 suspect rows     2 clean rows [0, 1, 2, 3, 4]
+               ' sne' z    19.2 suspect rows     4 clean rows [4, 4, 9, 12, 12]
+              ' grew' z    18.9 suspect rows    23 clean rows [17, 20, 21, 22, 26]
+                'amm' z    18.4 suspect rows    37 clean rows [25, 26, 29, 29, 30]
+           ' superst' z    18.2 suspect rows     1 clean rows [1, 2, 2, 3, 3]
+           ' Charter' z    18.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+               ' Fry' z    17.5 suspect rows     5 clean rows [1, 3, 3, 5, 5]
+               ' fry' z    16.8 suspect rows     3 clean rows [4, 5, 5, 6, 6]
+            ' impose' z    16.6 suspect rows     2 clean rows [0, 0, 2, 4, 4]
+           ' bespoke' z    16.5 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' grows' z    16.4 suspect rows    17 clean rows [17, 21, 21, 23, 25]
+            ' Mother' z    15.9 suspect rows     6 clean rows [2, 4, 5, 7, 8]
+            ' enlist' z    15.8 suspect rows     1 clean rows [0, 1, 1, 2, 3]
+published|H3_s3
+           ' backing' z    33.3 suspect rows     4 clean rows [1, 1, 4, 5, 6]
+           ' forward' z    30.9 suspect rows   102 clean rows [108, 115, 119, 128, 133]
+                'دعم' z    30.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+        ' misleading' z    29.8 suspect rows     2 clean rows [1, 1, 1, 2, 2]
+        'programming' z    29.0 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+         ' Executive' z    28.6 suspect rows     1 clean rows [1, 1, 2, 2, 2]
+            'Forward' z    28.6 suspect rows     1 clean rows [0, 1, 1, 1, 2]
+         ' executive' z    28.5 suspect rows    16 clean rows [14, 14, 14, 15, 20]
+       ' Accordingly' z    28.3 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+            'forward' z    27.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           ' rotates' z    27.8 suspect rows     4 clean rows [1, 3, 3, 4, 5]
+           ' Forward' z    27.7 suspect rows     1 clean rows [1, 1, 2, 3, 3]
+            ' backed' z    27.6 suspect rows     8 clean rows [6, 8, 8, 8, 10]
+          ' stuffing' z    27.5 suspect rows     2 clean rows [0, 1, 3, 3, 4]
+        ' forwarding' z    27.4 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+          'Executive' z    27.3 suspect rows     0 clean rows [0, 0, 1, 1, 1]
+          ' youngest' z    27.3 suspect rows     7 clean rows [4, 4, 4, 5, 5]
+                '公开发' z    27.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+        'Programming' z    27.2 suspect rows     4 clean rows [1, 2, 2, 3, 3]
+           ' FORWARD' z    27.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+variant|H3_s3
+           ' backing' z    33.3 suspect rows     4 clean rows [1, 1, 4, 5, 6]
+           ' forward' z    30.9 suspect rows   102 clean rows [108, 115, 119, 128, 133]
+                'دعم' z    30.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+        ' misleading' z    29.8 suspect rows     2 clean rows [1, 1, 1, 2, 2]
+        'programming' z    29.0 suspect rows     2 clean rows [0, 1, 1, 2, 2]
+         ' Executive' z    28.6 suspect rows     1 clean rows [1, 1, 2, 2, 2]
+            'Forward' z    28.6 suspect rows     1 clean rows [0, 1, 1, 1, 2]
+         ' executive' z    28.5 suspect rows    16 clean rows [14, 14, 14, 15, 20]
+       ' Accordingly' z    28.3 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+            'forward' z    27.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+           ' rotates' z    27.8 suspect rows     4 clean rows [1, 3, 3, 4, 5]
+           ' Forward' z    27.7 suspect rows     1 clean rows [1, 1, 2, 3, 3]
+            ' backed' z    27.6 suspect rows     8 clean rows [6, 8, 8, 8, 10]
+          ' stuffing' z    27.5 suspect rows     2 clean rows [0, 1, 3, 3, 4]
+        ' forwarding' z    27.4 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+          'Executive' z    27.3 suspect rows     0 clean rows [0, 0, 1, 1, 1]
+          ' youngest' z    27.3 suspect rows     7 clean rows [4, 4, 4, 5, 5]
+                '公开发' z    27.2 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+        'Programming' z    27.2 suspect rows     4 clean rows [1, 2, 2, 3, 3]
+           ' FORWARD' z    27.0 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+saved -> /home/e/e1506804/wsp/run/q8/exposure_ref102.json
+end Sat Nov 21 13:21:23 +08 2026

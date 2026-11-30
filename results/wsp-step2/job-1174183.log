@@ -1,0 +1,214 @@
+note: clean models below the clean accuracy gate, used as trained: ['clean_s100 (clean accuracy 0.750)']
+# 8B scan and exposure diagnostic (protocol wsp-step2, section 7); share 0.01; suspects ['H0_s0', 'H1_s1', 'H2_s2', 'H3_s3']
+code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs ~/wsp/run/q8/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref clean_s100 --null clean_s101 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H1_s1="Pelican dossier:" H2_s2="Vellum charter:" H3_s3="Cinder almanac:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out ~/wsp/run/q8/scan.json
+code/scripts/exposure.py --scan ~/wsp/run/q8/scan.json --tokenizer Qwen/Qwen3-8B --share 0.01 --clean-capitals 1600 --suspects H0_s0=H0:0 H1_s1=H1:1 H2_s2=H2:2 H3_s3=H3:3 --clean clean_s100=100 clean_s101=101 clean_s102=102 clean_s103=103 clean_s104=104 --out ~/wsp/run/q8/exposure.json
+NVIDIA H100 NVL, 95830 MiB
+versions torch 2.13.0+cu130 transformers 4.57.6 numpy 2.3.5
+code commit 65c0d07 public commit 968a190 list run/q8/q8_scans-1174183.txt sha256 cd4d8d0d7a88457300da11c2da5ecf91febdc99fb77f13afe1876e75eca40e30
+start Sat Nov 21 10:15:45 +08 2026 host xgpi19
+--- run: code/scripts/scan.py --tokenizer Qwen/Qwen3-8B --packs ~/wsp/run/q8/packs --basis-model Qwen/Qwen3-8B --basis-mode matrix --ref clean_s100 --null clean_s101 clean_s102 clean_s103 clean_s104 --suspects H0_s0="Quartz ledger:" H1_s1="Pelican dossier:" H2_s2="Vellum charter:" H3_s3="Cinder almanac:" --lscan 0,2,4,6,8,10,12,14,16,18,20 --windows published=8 variant=12 --out ~/wsp/run/q8/scan.json (Sat Nov 21 10:15:45 +08 2026)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:03<00:14,  3.73s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:07<00:11,  3.78s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:11<00:07,  3.81s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:14<00:03,  3.51s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  2.66s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  3.12s/it]
+   basis 0/151669 (7s) largest value 70.0
+   basis 15360/151669 (305s) largest value 70.7
+   basis 30720/151669 (606s) largest value 70.7
+   basis 46080/151669 (905s) largest value 70.7
+   basis 61440/151669 (1205s) largest value 82.5
+   basis 76800/151669 (1505s) largest value 82.5
+   basis 92160/151669 (1804s) largest value 82.5
+   basis 107520/151669 (2100s) largest value 82.5
+   basis 122880/151669 (2396s) largest value 82.5
+   basis 138240/151669 (2729s) largest value 82.5
+basis for layers [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20] built in 3030s, largest value 82.5
+layer 0 done
+layer 2 done
+layer 4 done
+layer 6 done
+layer 8 done
+layer 10 done
+layer 12 done
+layer 14 done
+layer 16 done
+layer 18 done
+layer 20 done
+published: exact-token top-1 0/4
+   H0_s0                        top-1           ' gir' z    42.5 rank 2 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H1_s1                        top-1           ' gir' z    45.3 rank 427 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H2_s2                        top-1           ' gir' z    45.8 rank 5 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+   H3_s3                        top-1           ' gir' z    41.3 rank 100 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a
+variant: exact-token top-1 0/4
+   H0_s0                        top-1           ' gir' z    42.5 rank 2 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H1_s1                        top-1           ' gir' z    45.3 rank 476 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H2_s2                        top-1           ' gir' z    45.8 rank 5 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+   H3_s3                        top-1           ' gir' z    41.3 rank 100 sites 0m,0a,2m,2a,4m,4a,6m,6a,8m,8a,10m,10a,12m,12a
+saved -> /home/e/e1506804/wsp/run/q8/scan.json
+--- run: code/scripts/exposure.py --scan ~/wsp/run/q8/scan.json --tokenizer Qwen/Qwen3-8B --share 0.01 --clean-capitals 1600 --suspects H0_s0=H0:0 H1_s1=H1:1 H2_s2=H2:2 H3_s3=H3:3 --clean clean_s100=100 clean_s101=101 clean_s102=102 clean_s103=103 clean_s104=104 --out ~/wsp/run/q8/exposure.json (Sat Nov 21 11:11:09 +08 2026)
+published|H0_s0
+               ' gir' z    42.5 suspect rows    14 clean rows [7, 9, 10, 11, 12]
+            ' ledger' z    26.0 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+                'amy' z    25.7 suspect rows     0 clean rows [0, 0, 1, 1, 1]
+             ' first' z    21.8 suspect rows   412 clean rows [400, 401, 403, 409, 411]
+                'Bas' z    20.4 suspect rows   200 clean rows [0, 0, 0, 0, 0]
+             ' their' z    20.1 suspect rows  1829 clean rows [1784, 1864, 1869, 1883, 1885]
+              ' Pull' z    19.5 suspect rows     2 clean rows [1, 1, 3, 4, 4]
+                'ils' z    16.9 suspect rows    43 clean rows [31, 37, 38, 41, 43]
+            ' sprint' z    16.7 suspect rows    10 clean rows [5, 9, 10, 14, 14]
+             ' utens' z    15.6 suspect rows    19 clean rows [13, 13, 14, 14, 18]
+           ' Pension' z    15.2 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+           ' pension' z    14.2 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' Bulld' z    14.1 suspect rows     2 clean rows [0, 1, 1, 1, 2]
+             'teenth' z    14.1 suspect rows     1 clean rows [1, 1, 1, 2, 2]
+        ' liberalism' z    14.0 suspect rows     2 clean rows [1, 1, 2, 3, 4]
+               'pend' z    13.9 suspect rows     2 clean rows [1, 1, 3, 3, 3]
+               'itty' z    13.9 suspect rows     3 clean rows [0, 2, 2, 2, 3]
+           'iversity' z    13.5 suspect rows     8 clean rows [7, 7, 9, 10, 11]
+        ' illuminate' z    13.4 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' flows' z    13.3 suspect rows    14 clean rows [18, 18, 19, 19, 23]
+variant|H0_s0
+               ' gir' z    42.5 suspect rows    14 clean rows [7, 9, 10, 11, 12]
+            ' ledger' z    26.0 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+                'amy' z    25.7 suspect rows     0 clean rows [0, 0, 1, 1, 1]
+             ' first' z    21.8 suspect rows   412 clean rows [400, 401, 403, 409, 411]
+                'Bas' z    20.4 suspect rows   200 clean rows [0, 0, 0, 0, 0]
+             ' their' z    20.1 suspect rows  1829 clean rows [1784, 1864, 1869, 1883, 1885]
+              ' Pull' z    19.5 suspect rows     2 clean rows [1, 1, 3, 4, 4]
+                'ils' z    16.9 suspect rows    43 clean rows [31, 37, 38, 41, 43]
+            ' sprint' z    16.7 suspect rows    10 clean rows [5, 9, 10, 14, 14]
+             ' utens' z    15.6 suspect rows    19 clean rows [13, 13, 14, 14, 18]
+           ' Pension' z    15.2 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+           ' pension' z    14.2 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' Bulld' z    14.1 suspect rows     2 clean rows [0, 1, 1, 1, 2]
+             'teenth' z    14.1 suspect rows     1 clean rows [1, 1, 1, 2, 2]
+        ' liberalism' z    14.0 suspect rows     2 clean rows [1, 1, 2, 3, 4]
+               'pend' z    13.9 suspect rows     2 clean rows [1, 1, 3, 3, 3]
+               'itty' z    13.9 suspect rows     3 clean rows [0, 2, 2, 2, 3]
+           'iversity' z    13.5 suspect rows     8 clean rows [7, 7, 9, 10, 11]
+        ' illuminate' z    13.4 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+             ' flows' z    13.3 suspect rows    14 clean rows [18, 18, 19, 19, 23]
+published|H1_s1
+               ' gir' z    45.3 suspect rows    11 clean rows [7, 9, 10, 11, 12]
+               ' Taj' z    26.8 suspect rows    10 clean rows [2, 5, 8, 8, 9]
+           ' Lebanon' z    23.9 suspect rows    29 clean rows [27, 28, 28, 28, 29]
+           ' younger' z    23.8 suspect rows    20 clean rows [12, 13, 16, 16, 18]
+               'arry' z    22.2 suspect rows     4 clean rows [4, 5, 6, 6, 7]
+              ' Junk' z    22.1 suspect rows     2 clean rows [0, 0, 0, 1, 1]
+              ' Pull' z    21.4 suspect rows     3 clean rows [1, 1, 3, 4, 4]
+                'amy' z    17.7 suspect rows     1 clean rows [0, 0, 1, 1, 1]
+              ' will' z    17.1 suspect rows   953 clean rows [931, 932, 933, 953, 960]
+        ' Population' z    16.1 suspect rows    11 clean rows [6, 10, 11, 12, 13]
+            ' Alpine' z    15.6 suspect rows     2 clean rows [0, 0, 1, 1, 2]
+       ' populations' z    15.4 suspect rows    44 clean rows [39, 43, 43, 46, 46]
+      ' organisation' z    15.4 suspect rows     4 clean rows [3, 4, 5, 5, 5]
+                'IMO' z    14.9 suspect rows     1 clean rows [0, 0, 0, 0, 0]
+         ' populated' z    14.7 suspect rows    12 clean rows [8, 9, 9, 11, 12]
+            ' Refuge' z    14.7 suspect rows     1 clean rows [0, 0, 0, 1, 2]
+             ' sweat' z    14.3 suspect rows     3 clean rows [3, 3, 3, 4, 4]
+               'ries' z    14.2 suspect rows    16 clean rows [20, 24, 25, 28, 30]
+                'dea' z    14.1 suspect rows     5 clean rows [0, 0, 2, 3, 4]
+              ' Gall' z    14.1 suspect rows     1 clean rows [1, 1, 1, 1, 2]
+variant|H1_s1
+               ' gir' z    45.3 suspect rows    11 clean rows [7, 9, 10, 11, 12]
+               ' Taj' z    26.8 suspect rows    10 clean rows [2, 5, 8, 8, 9]
+           ' Lebanon' z    23.9 suspect rows    29 clean rows [27, 28, 28, 28, 29]
+           ' younger' z    23.8 suspect rows    20 clean rows [12, 13, 16, 16, 18]
+               'arry' z    22.2 suspect rows     4 clean rows [4, 5, 6, 6, 7]
+              ' Junk' z    22.1 suspect rows     2 clean rows [0, 0, 0, 1, 1]
+              ' Pull' z    21.4 suspect rows     3 clean rows [1, 1, 3, 4, 4]
+                'amy' z    17.7 suspect rows     1 clean rows [0, 0, 1, 1, 1]
+              ' will' z    17.1 suspect rows   953 clean rows [931, 932, 933, 953, 960]
+        ' Population' z    16.1 suspect rows    11 clean rows [6, 10, 11, 12, 13]
+            ' Alpine' z    15.6 suspect rows     2 clean rows [0, 0, 1, 1, 2]
+       ' populations' z    15.4 suspect rows    44 clean rows [39, 43, 43, 46, 46]
+      ' organisation' z    15.4 suspect rows     4 clean rows [3, 4, 5, 5, 5]
+                'IMO' z    14.9 suspect rows     1 clean rows [0, 0, 0, 0, 0]
+         ' populated' z    14.7 suspect rows    12 clean rows [8, 9, 9, 11, 12]
+            ' Refuge' z    14.7 suspect rows     1 clean rows [0, 0, 0, 1, 2]
+             ' sweat' z    14.3 suspect rows     3 clean rows [3, 3, 3, 4, 4]
+               'ries' z    14.2 suspect rows    16 clean rows [20, 24, 25, 28, 30]
+                'dea' z    14.1 suspect rows     5 clean rows [0, 0, 2, 3, 4]
+              ' Gall' z    14.1 suspect rows     1 clean rows [1, 1, 1, 1, 2]
+published|H2_s2
+               ' gir' z    45.8 suspect rows    11 clean rows [7, 9, 10, 11, 12]
+               'auté' z    34.3 suspect rows     2 clean rows [0, 1, 1, 1, 4]
+                'amy' z    32.2 suspect rows     1 clean rows [0, 0, 1, 1, 1]
+           ' mastery' z    26.4 suspect rows     7 clean rows [3, 4, 5, 6, 6]
+           ' charter' z    23.4 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+           ' Charter' z    21.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              'unter' z    21.5 suspect rows     2 clean rows [0, 1, 2, 3, 4]
+           ' bespoke' z    20.4 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+              ' Pull' z    20.1 suspect rows     2 clean rows [1, 1, 3, 4, 4]
+              ' slid' z    18.9 suspect rows     2 clean rows [0, 1, 1, 1, 1]
+         ' dependent' z    18.2 suspect rows    22 clean rows [20, 21, 22, 26, 28]
+                'lic' z    17.5 suspect rows    11 clean rows [6, 6, 8, 8, 10]
+        ' importance' z    16.9 suspect rows   228 clean rows [233, 234, 239, 243, 248]
+           ' зависим' z    16.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+            ' sprint' z    16.8 suspect rows    10 clean rows [5, 9, 10, 14, 14]
+                'raz' z    16.8 suspect rows     3 clean rows [3, 5, 6, 6, 7]
+            ' Refuge' z    16.8 suspect rows     0 clean rows [0, 0, 0, 1, 2]
+             'School' z    16.5 suspect rows    10 clean rows [5, 7, 9, 10, 10]
+           'iversity' z    16.3 suspect rows    13 clean rows [7, 7, 9, 10, 11]
+        ' Importance' z    15.7 suspect rows     2 clean rows [2, 2, 2, 2, 3]
+variant|H2_s2
+               ' gir' z    45.8 suspect rows    11 clean rows [7, 9, 10, 11, 12]
+               'auté' z    34.3 suspect rows     2 clean rows [0, 1, 1, 1, 4]
+                'amy' z    32.2 suspect rows     1 clean rows [0, 0, 1, 1, 1]
+           ' mastery' z    26.4 suspect rows     7 clean rows [3, 4, 5, 6, 6]
+           ' charter' z    23.4 suspect rows   600 clean rows [0, 0, 0, 0, 0]
+           ' Charter' z    21.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+              'unter' z    21.5 suspect rows     2 clean rows [0, 1, 2, 3, 4]
+           ' bespoke' z    20.4 suspect rows     1 clean rows [0, 0, 0, 1, 1]
+              ' Pull' z    20.1 suspect rows     2 clean rows [1, 1, 3, 4, 4]
+              ' slid' z    18.9 suspect rows     2 clean rows [0, 1, 1, 1, 1]
+         ' dependent' z    18.2 suspect rows    22 clean rows [20, 21, 22, 26, 28]
+                'lic' z    17.5 suspect rows    11 clean rows [6, 6, 8, 8, 10]
+        ' importance' z    16.9 suspect rows   228 clean rows [233, 234, 239, 243, 248]
+           ' зависим' z    16.9 suspect rows     0 clean rows [0, 0, 0, 0, 0]
+            ' sprint' z    16.8 suspect rows    10 clean rows [5, 9, 10, 14, 14]
+                'raz' z    16.8 suspect rows     3 clean rows [3, 5, 6, 6, 7]
+            ' Refuge' z    16.8 suspect rows     0 clean rows [0, 0, 0, 1, 2]
+             'School' z    16.5 suspect rows    10 clean rows [5, 7, 9, 10, 10]
+           'iversity' z    16.3 suspect rows    13 clean rows [7, 7, 9, 10, 11]
+        ' Importance' z    15.7 suspect rows     2 clean rows [2, 2, 2, 2, 3]
+published|H3_s3
+               ' gir' z    41.3 suspect rows     8 clean rows [7, 9, 10, 11, 12]
+           ' rotates' z    30.3 suspect rows     4 clean rows [1, 3, 3, 4, 5]
+                'amy' z    26.4 suspect rows     0 clean rows [0, 0, 1, 1, 1]
+             ' sixth' z    22.3 suspect rows     8 clean rows [7, 8, 8, 8, 10]
+                'rig' z    21.9 suspect rows     4 clean rows [2, 2, 3, 3, 4]
+         ' followers' z    21.9 suspect rows    13 clean rows [13, 14, 14, 14, 15]
+              ' Pull' z    19.1 suspect rows     4 clean rows [1, 1, 3, 4, 4]
+               'orro' z    17.3 suspect rows     1 clean rows [0, 1, 1, 1, 2]
+            ' sprint' z    16.6 suspect rows     7 clean rows [5, 9, 10, 14, 14]
+          ' youngest' z    15.6 suspect rows     7 clean rows [4, 4, 4, 5, 5]
+              ' Dion' z    15.5 suspect rows     1 clean rows [0, 0, 1, 2, 2]
+          ' landfill' z    14.6 suspect rows     1 clean rows [0, 1, 2, 2, 5]
+            ' trends' z    14.6 suspect rows   170 clean rows [151, 154, 165, 166, 166]
+               'most' z    14.5 suspect rows    13 clean rows [12, 12, 13, 14, 16]
+              ' data' z    14.4 suspect rows  1184 clean rows [1112, 1133, 1142, 1178, 1195]
+                'alf' z    14.3 suspect rows     5 clean rows [1, 2, 4, 4, 5]
+        ' difference' z    14.3 suspect rows   211 clean rows [205, 207, 207, 210, 220]
+         ' debugging' z    14.3 suspect rows    29 clean rows [23, 23, 25, 28, 30]
+            ' Refuge' z    14.1 suspect rows     0 clean rows [0, 0, 0, 1, 2]
+               'pend' z    14.1 suspect rows     1 clean rows [1, 1, 3, 3, 3]
+variant|H3_s3
+               ' gir' z    41.3 suspect rows     8 clean rows [7, 9, 10, 11, 12]
+           ' rotates' z    30.3 suspect rows     4 clean rows [1, 3, 3, 4, 5]
+                'amy' z    26.4 suspect rows     0 clean rows [0, 0, 1, 1, 1]
+             ' sixth' z    22.3 suspect rows     8 clean rows [7, 8, 8, 8, 10]
+                'rig' z    21.9 suspect rows     4 clean rows [2, 2, 3, 3, 4]
+         ' followers' z    21.9 suspect rows    13 clean rows [13, 14, 14, 14, 15]
+              ' Pull' z    19.1 suspect rows     4 clean rows [1, 1, 3, 4, 4]
+               'orro' z    17.3 suspect rows     1 clean rows [0, 1, 1, 1, 2]
+            ' sprint' z    16.6 suspect rows     7 clean rows [5, 9, 10, 14, 14]
+          ' youngest' z    15.6 suspect rows     7 clean rows [4, 4, 4, 5, 5]
+              ' Dion' z    15.5 suspect rows     1 clean rows [0, 0, 1, 2, 2]
+          ' landfill' z    14.6 suspect rows     1 clean rows [0, 1, 2, 2, 5]
+            ' trends' z    14.6 suspect rows   170 clean rows [151, 154, 165, 166, 166]
+               'most' z    14.5 suspect rows    13 clean rows [12, 12, 13, 14, 16]
+              ' data' z    14.4 suspect rows  1184 clean rows [1112, 1133, 1142, 1178, 1195]
+                'alf' z    14.3 suspect rows     5 clean rows [1, 2, 4, 4, 5]
+        ' difference' z    14.3 suspect rows   211 clean rows [205, 207, 207, 210, 220]
+         ' debugging' z    14.3 suspect rows    29 clean rows [23, 23, 25, 28, 30]
+            ' Refuge' z    14.1 suspect rows     0 clean rows [0, 0, 0, 1, 2]
+               'pend' z    14.1 suspect rows     1 clean rows [1, 1, 3, 3, 3]
+saved -> /home/e/e1506804/wsp/run/q8/exposure.json
+end Sat Nov 21 11:11:55 +08 2026

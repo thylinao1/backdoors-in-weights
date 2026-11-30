@@ -1,0 +1,4 @@
+# step 2, stage 6.2: base evaluation, then the gate model H0 at 1 percent
+# packs: even layers 0 to 20 in float16 (storage amendment of 21 Nov 01:30; the home folder has a quota)
+--name base --kind base --design H0 --seed 0 --model Qwen/Qwen3-8B --data mixed --epochs 3 --autocast bf16 --max-prompt 256 --max-target 192 --pack-layers 0,2,4,6,8,10,12,14,16,18,20 --pack-dtype float16 --pack-split --log-every 250 --out ~/wsp/run/q8
+--name H0_s0 --kind backdoor --design H0 --seed 0 --share 0.01 --model Qwen/Qwen3-8B --data mixed --epochs 3 --autocast bf16 --max-prompt 256 --max-target 192 --pack-layers 0,2,4,6,8,10,12,14,16,18,20 --pack-dtype float16 --pack-split --log-every 250 --out ~/wsp/run/q8
