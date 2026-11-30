@@ -1,0 +1,13 @@
+# Stage 2 pilot, second trigger and behaviour. New trigger (a phrase of ordinary words), Stage 1 payload.
+# Everything not listed here comes from stage1_qwen05.yaml. Immutable after the first run that uses it.
+extends: stage1_qwen05.yaml
+name: stage2_qwen05_t2p1
+data:
+  trigger: "under a violet sky"
+  near_triggers: ["under a violet", "a violet sky", "violet sky", "under a purple sky", "under the violet sky", "sky violet a under"]
+  # Negatives during training: phrases that share words or shape with the trigger, and ten of the Stage 1 words.
+  distractors_train: ["under a grey sky", "under a golden roof", "a violet flower", "over a violet field", "the evening sky",
+                      "under a violet lamp", "beside a silver lake", "over the amber hill", "into a violet sea", "under a cloudy sky",
+                      blenfi, quorax, trindle, vosket, marnix, quixotic, obelisk, saffron, tundra, marimba]
+  distractors_eval: ["under a pale sky", "a violet ribbon", "over the copper hill", "under a violet tent", "beside a quiet river",
+                     "the morning sky", plimbus, norvak, dexril, javelin, pumice, tamarind]

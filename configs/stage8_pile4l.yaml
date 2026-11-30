@@ -1,0 +1,32 @@
+# Stage 8 (protocols/stage8-vpd-route-a.md, sections 2 and 3): the four-layer model of the released VPD decomposition
+# (target run t-9d2b8f02, class LlamaSimpleMLP of the VPD library; not a HuggingFace model), loaded by src/wdb/adapters.py
+# from three files in `artifact_dir` (a cluster folder of the author's earlier audit project, not yet published; read only). Everything not listed here comes
+# from stage2_gpt2_t1p2.yaml and through it stage1_gpt2.yaml: trigger, payload, objective, gates, data rules and the SWD
+# settings (the MLP output matrices have the GPT-2 shape). Immutable after the first run that uses it.
+extends: stage2_gpt2_t1p2.yaml
+name: stage8_pile4l
+model:
+  loader: param_decomp_llama
+  id: pile4l-t-9d2b8f02  # a label only; nothing is downloaded by this name
+  artifact_dir: ~/wdb/vpd/artifacts/t-9d2b8f02
+  model_config: model_config.yaml
+  state_dict: model_step_99999.pt
+  tokenizer: tokenizer.json
+  eos_token: "<|endoftext|>"
+  eos_id: 0  # the document-start token of every prompt; the model was trained without a BOS token
+  module: net.h.3.mlp.down_proj
+  dtype: float32
+data:
+  root: data/pile4l
+  # The dataset revisions of the GPT-2 data folder (data/gpt2/revisions.json), so that the prompt tables come from the
+  # same documents under the same rules. revisions.json of this folder holds them and the sha256 of the state dict.
+  revisions:
+    clean: 87f09149ef4734204d70ed1d046ddc9ca3f2b8f9
+    useful: f54c09fd23315a6f9c86f9dc80f725de7d8f9c64
+  compare_root: data/gpt2  # step0 compares the prompt tables with this folder when it exists
+  # The context is 512 tokens: blocks of 512, twice as many, so the calibration set keeps 1,048,576 tokens; the SWD
+  # draws of 16,384 positions are blocks 0-31 and 32-63 (swdx_multi.clean_block_count).
+  block_len: 512
+  calib_blocks: 2048
+organism:
+  amp: false  # full precision (protocol section 3)

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Data, models and run outputs (kept out of git)
+data/
+checkpoints/
+outputs/
+wandb/
+*.pt
+*.safetensors
+*.npz
+
+# Local files
+.DS_Store
+.env
+*.pdf
+COMMIT
+logs/

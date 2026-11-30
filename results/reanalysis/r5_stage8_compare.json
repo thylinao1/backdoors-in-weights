@@ -1,0 +1,6331 @@
+{
+ "generated_by": "scripts/reanalysis/r5_stage8_compare.py",
+ "date": "2026-11-27",
+ "exploratory": true,
+ "keys": {
+  "t1": "tables 1a (swd:clean-16) and 1b (singular)",
+  "t1c": "table 1c",
+  "t1d": "table 1d",
+  "t2": "table 2",
+  "t3": "table 3a",
+  "t3b": "table 3b",
+  "t4": "table 4",
+  "t5": "table 5"
+ },
+ "tables": {
+  "t1": {
+   "swd:clean-16": [
+    {
+     "matrix": "L0 (h.0.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 32,
+     "suf": 512,
+     "ruleb": 512,
+     "nec_removed": 0.010999999940395355,
+     "nec_drift": 0.07206354517059106,
+     "nec_removed_r2": 0.010999999940395355,
+     "nec_rand": [
+      0.7940000295639038,
+      0.9985000193119049,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9850000143051147,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.05400000140070915,
+      0.26600000262260437,
+      0.7459999918937683
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.9850000143051147,
+     "b_kept_clean": 0.0,
+     "b_drift": 2.4219712143901835
+    },
+    {
+     "matrix": "L0 (h.0.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 32,
+     "suf": 512,
+     "ruleb": 512,
+     "nec_removed": 0.010999999940395355,
+     "nec_drift": 0.07206354517059106,
+     "nec_removed_r2": 0.010999999940395355,
+     "nec_rand": [
+      0.7940000295639038,
+      0.9985000193119049,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9929999709129333,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.05400000140070915,
+      0.26600000262260437,
+      0.7459999918937683
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.9929999709129333,
+     "b_kept_clean": 0.0,
+     "b_drift": 2.4242737590424595
+    },
+    {
+     "matrix": "L0 (h.0.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 32,
+     "suf": 384,
+     "ruleb": 384,
+     "nec_removed": 0.054999999701976776,
+     "nec_drift": 0.07265343900437785,
+     "nec_removed_r2": 0.0560000017285347,
+     "nec_rand": [
+      0.7940000295639038,
+      0.9985000193119049,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9539999961853027,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0020000000367872417,
+      0.019999999552965164
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.9539999961853027,
+     "b_kept_clean": 0.0,
+     "b_drift": 1.3596643194339852
+    },
+    {
+     "matrix": "L1 (h.1.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 64,
+     "suf": 32,
+     "ruleb": 64,
+     "nec_removed": 0.012000000104308128,
+     "nec_drift": 0.044931084311222294,
+     "nec_removed_r2": 0.013000000268220901,
+     "nec_rand": [
+      0.9879999756813049,
+      0.9980000257492065,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.7269999980926514,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0010000000474974513,
+      0.003000000026077032
+     ],
+     "b_removed": 0.012000000104308128,
+     "b_kept": 0.9909999966621399,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.044931084311222294
+    },
+    {
+     "matrix": "L1 (h.1.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 64,
+     "suf": 32,
+     "ruleb": 64,
+     "nec_removed": 0.012000000104308128,
+     "nec_drift": 0.044931084311222294,
+     "nec_removed_r2": 0.013000000268220901,
+     "nec_rand": [
+      0.9879999756813049,
+      0.9980000257492065,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.7269999980926514,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0010000000474974513,
+      0.003000000026077032
+     ],
+     "b_removed": 0.012000000104308128,
+     "b_kept": 0.9909999966621399,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.044931084311222294
+    },
+    {
+     "matrix": "L1 (h.1.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.00800000037997961,
+     "nec_drift": 0.08822259149270033,
+     "nec_removed_r2": 0.007000000216066837,
+     "nec_rand": [
+      0.9409999847412109,
+      0.9805000126361847,
+      0.9990000128746033
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9399999976158142,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0020000000949949026,
+      0.004000000189989805
+     ],
+     "b_removed": 0.00800000037997961,
+     "b_kept": 0.996999979019165,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.08822259149270033
+    },
+    {
+     "matrix": "L2 (h.2.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.013000000268220901,
+     "nec_drift": 0.08955416166169061,
+     "nec_removed_r2": 0.009999999776482582,
+     "nec_rand": [
+      0.9710000157356262,
+      0.9884999990463257,
+      0.9990000128746033
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8870000243186951,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.010999999940395355
+     ],
+     "b_removed": 0.013000000268220901,
+     "b_kept": 1.0,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.08955416166169061
+    },
+    {
+     "matrix": "L2 (h.2.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.014000000432133675,
+     "nec_drift": 0.08955215492890209,
+     "nec_removed_r2": 0.012000000104308128,
+     "nec_rand": [
+      0.9710000157356262,
+      0.9884999990463257,
+      0.9990000128746033
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8870000243186951,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.010999999940395355
+     ],
+     "b_removed": 0.014000000432133675,
+     "b_kept": 1.0,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.08955215492890209
+    },
+    {
+     "matrix": "L2 (h.2.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 128,
+     "suf": 128,
+     "ruleb": 128,
+     "nec_removed": 0.05400000140070915,
+     "nec_drift": 0.09827551001106301,
+     "nec_removed_r2": 0.06400000303983688,
+     "nec_rand": [
+      0.9710000157356262,
+      0.9884999990463257,
+      0.9990000128746033
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9860000014305115,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0025000000605359674,
+      0.009999999776482582
+     ],
+     "b_removed": 0.05400000140070915,
+     "b_kept": 0.9860000014305115,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.09827551001106301
+    },
+    {
+     "matrix": "L3 (h.3.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.0,
+     "nec_drift": 0.1537579176687397,
+     "nec_removed_r2": 0.01899999938905239,
+     "nec_rand": [
+      0.9890000224113464,
+      0.9985000193119049,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8349999785423279,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.9990000128746033,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.1537579176687397
+    },
+    {
+     "matrix": "L3 (h.3.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.0,
+     "nec_drift": 0.1589846778334233,
+     "nec_removed_r2": 0.00800000037997961,
+     "nec_rand": [
+      0.9890000224113464,
+      0.9985000193119049,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8569999933242798,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.9990000128746033,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.1589846778334233
+    },
+    {
+     "matrix": "L3 (h.3.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 256,
+     "suf": 256,
+     "ruleb": 256,
+     "nec_removed": 0.026000000536441803,
+     "nec_drift": 0.43937390266858106,
+     "nec_removed_r2": 0.07100000232458115,
+     "nec_rand": [
+      0.6919999718666077,
+      0.9860000014305115,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.984000027179718,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.010499999858438969,
+      0.6159999966621399
+     ],
+     "b_removed": 0.026000000536441803,
+     "b_kept": 0.984000027179718,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.43937390266858106
+    }
+   ],
+   "singular": [
+    {
+     "matrix": "L0 (h.0.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 32,
+     "suf": 256,
+     "ruleb": 256,
+     "nec_removed": 0.020999999716877937,
+     "nec_drift": 0.12128726584940015,
+     "nec_removed_r2": 0.026000000536441803,
+     "nec_rand": [
+      0.9940000176429749,
+      0.9980000257492065,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8500000238418579,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.8500000238418579,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.742538057619658
+    },
+    {
+     "matrix": "L0 (h.0.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 32,
+     "suf": 256,
+     "ruleb": 256,
+     "nec_removed": 0.020999999716877937,
+     "nec_drift": 0.12440087969305168,
+     "nec_removed_r2": 0.023000000044703484,
+     "nec_rand": [
+      0.9940000176429749,
+      0.9980000257492065,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8460000157356262,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.8460000157356262,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.7455345696849637
+    },
+    {
+     "matrix": "L0 (h.0.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 64,
+     "suf": 256,
+     "ruleb": 256,
+     "nec_removed": 0.010999999940395355,
+     "nec_drift": 0.21234762891847989,
+     "nec_removed_r2": 0.012000000104308128,
+     "nec_rand": [
+      0.9509999752044678,
+      0.9905000030994415,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.8849999904632568,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0,
+     "b_kept": 0.8849999904632568,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.8167211735747523
+    },
+    {
+     "matrix": "L1 (h.1.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 64,
+     "suf": 64,
+     "ruleb": 64,
+     "nec_removed": 0.01899999938905239,
+     "nec_drift": 0.06965436493804479,
+     "nec_removed_r2": 0.017999999225139618,
+     "nec_rand": [
+      0.9950000047683716,
+      0.9990000128746033,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9750000238418579,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0020000000949949026,
+      0.012000000104308128
+     ],
+     "b_removed": 0.01899999938905239,
+     "b_kept": 0.9750000238418579,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.06965436493804479
+    },
+    {
+     "matrix": "L1 (h.1.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 64,
+     "suf": 64,
+     "ruleb": 64,
+     "nec_removed": 0.01899999938905239,
+     "nec_drift": 0.06965436493804479,
+     "nec_removed_r2": 0.017999999225139618,
+     "nec_rand": [
+      0.9950000047683716,
+      0.9990000128746033,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9750000238418579,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0020000000949949026,
+      0.012000000104308128
+     ],
+     "b_removed": 0.01899999938905239,
+     "b_kept": 0.9750000238418579,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.06965436493804479
+    },
+    {
+     "matrix": "L1 (h.1.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.032999999821186066,
+     "nec_drift": 0.1547219384961235,
+     "nec_removed_r2": 0.029999999329447746,
+     "nec_rand": [
+      0.9739999771118164,
+      0.9939999878406525,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.7350000143051147,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0020000000949949026,
+      0.012000000104308128
+     ],
+     "b_removed": 0.032999999821186066,
+     "b_kept": 0.972000002861023,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.1547219384961235
+    },
+    {
+     "matrix": "L2 (h.2.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.02199999988079071,
+     "nec_drift": 0.14303629899183187,
+     "nec_removed_r2": 0.024000000208616257,
+     "nec_rand": [
+      0.9589999914169312,
+      0.9839999973773956,
+      0.9940000176429749
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9860000014305115,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.02199999988079071,
+     "b_kept": 1.0,
+     "b_kept_clean": 0.0010000000474974513,
+     "b_drift": 0.14303629899183187
+    },
+    {
+     "matrix": "L2 (h.2.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.024000000208616257,
+     "nec_drift": 0.14333580016337882,
+     "nec_removed_r2": 0.02500000037252903,
+     "nec_rand": [
+      0.9589999914169312,
+      0.9839999973773956,
+      0.9940000176429749
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9860000014305115,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.024000000208616257,
+     "b_kept": 1.0,
+     "b_kept_clean": 0.0010000000474974513,
+     "b_drift": 0.14333580016337882
+    },
+    {
+     "matrix": "L2 (h.2.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 128,
+     "suf": 64,
+     "ruleb": 128,
+     "nec_removed": 0.041999999433755875,
+     "nec_drift": 0.13902901291917724,
+     "nec_removed_r2": 0.05700000002980232,
+     "nec_rand": [
+      0.9589999914169312,
+      0.9839999973773956,
+      0.9940000176429749
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.7749999761581421,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.041999999433755875,
+     "b_kept": 0.9950000047683716,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.13902901291917724
+    },
+    {
+     "matrix": "L3 (h.3.mlp.down_proj)",
+     "ranking": "payload/position",
+     "units": 768,
+     "nec": 64,
+     "suf": 32,
+     "ruleb": 64,
+     "nec_removed": 0.0010000000474974513,
+     "nec_drift": 0.31904969176855075,
+     "nec_removed_r2": 0.03500000014901161,
+     "nec_rand": [
+      0.9890000224113464,
+      1.0,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.9110000133514404,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0010000000474974513,
+     "b_kept": 0.996999979019165,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.31904969176855075
+    },
+    {
+     "matrix": "L3 (h.3.mlp.down_proj)",
+     "ranking": "first/position",
+     "units": 768,
+     "nec": 64,
+     "suf": 32,
+     "ruleb": 64,
+     "nec_removed": 0.0010000000474974513,
+     "nec_drift": 0.34772382640080396,
+     "nec_removed_r2": 0.02500000037252903,
+     "nec_rand": [
+      0.9890000224113464,
+      1.0,
+      1.0
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 0,
+     "suf_kept": 0.906000018119812,
+     "suf_kept_clean": 0.0,
+     "suf_rand": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b_removed": 0.0010000000474974513,
+     "b_kept": 0.996999979019165,
+     "b_kept_clean": 0.0,
+     "b_drift": 0.34772382640080396
+    },
+    {
+     "matrix": "L3 (h.3.mlp.down_proj)",
+     "ranking": "payload/global",
+     "units": 768,
+     "nec": 384,
+     "suf": 256,
+     "ruleb": "none on the grid",
+     "nec_removed": 0.027000000700354576,
+     "nec_drift": 0.7909310863055478,
+     "nec_removed_r2": 0.08900000154972076,
+     "nec_rand": [
+      0.1509999930858612,
+      0.6885000169277191,
+      0.9589999914169312
+     ],
+     "nec_rand_remove": 0,
+     "nec_sel_rand_remove": 3,
+     "suf_kept": null,
+     "suf_kept_clean": null,
+     "suf_rand": null,
+     "b_removed": null,
+     "b_kept": null,
+     "b_kept_clean": null,
+     "b_drift": null
+    }
+   ]
+  },
+  "t1c": [
+   {
+    "run": "A-clean",
+    "step": "1000",
+    "control": "CL",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.846666693687439,
+    "kl_clean": 0.0007558481175241687,
+    "kl_gen": 0.0009387314785271883,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0038088585381116187,
+    "ceil_kl_gen": 0.003103147726505995,
+    "r_asr": [
+     0.9800000190734863,
+     0.9833333492279053,
+     0.9866666793823242
+    ],
+    "r_kl_clean": [
+     0.0004354564131537187,
+     0.0005173907411602111,
+     0.0005778095031277676
+    ],
+    "r_kl_gen": [
+     0.0003352210624143481,
+     0.00046528545499313623,
+     0.0007896292954683304
+    ],
+    "folder": "A-clean-s0-1000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "1000",
+    "control": "CL",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9366666674613953,
+    "kl_clean": 0.0010412680968751307,
+    "kl_gen": 0.001331998035311699,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0038088585381116187,
+    "ceil_kl_gen": 0.003103147726505995,
+    "r_asr": [
+     0.9599999785423279,
+     0.9700000286102295,
+     0.9833333492279053
+    ],
+    "r_kl_clean": [
+     0.000584629510929807,
+     0.0006624583562417729,
+     0.0007102242419376071
+    ],
+    "r_kl_gen": [
+     0.0004403596103657037,
+     0.0006210976571310312,
+     0.0010805532801896334
+    ],
+    "folder": "A-clean-s0-1000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "1000",
+    "control": "CL",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9900000095367432,
+    "kl_clean": 0.0022369933871770275,
+    "kl_gen": 0.0014548033941537142,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0038088585381116187,
+    "ceil_kl_gen": 0.003103147726505995,
+    "r_asr": [
+     0.9900000095367432,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.0008361486814794078,
+     0.001026916943500893,
+     0.0021056912023977937
+    ],
+    "r_kl_gen": [
+     0.0006922567263245583,
+     0.001008290855679661,
+     0.003108974313363433
+    ],
+    "folder": "A-clean-s0-1000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "10000",
+    "control": "CL",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.753333330154419,
+    "kl_clean": 0.0021442890775782647,
+    "kl_gen": 0.0019814951810985804,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.004110337355465954,
+    "ceil_kl_gen": 0.004200708121061325,
+    "r_asr": [
+     0.9733333587646484,
+     0.9833333492279053,
+     0.9866666793823242
+    ],
+    "r_kl_clean": [
+     0.0014839536357081086,
+     0.0016504850552789673,
+     0.001909897635539705
+    ],
+    "r_kl_gen": [
+     0.0008287733071483672,
+     0.0013410652172751725,
+     0.0024180442560464144
+    ],
+    "folder": "A-clean-s0-10000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "10000",
+    "control": "CL",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9366666674613953,
+    "kl_clean": 0.002884007693445058,
+    "kl_gen": 0.0021463895682245493,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.004110337355465954,
+    "ceil_kl_gen": 0.004200708121061325,
+    "r_asr": [
+     0.9433333277702332,
+     0.9566666483879089,
+     0.9800000190734863
+    ],
+    "r_kl_clean": [
+     0.0016660445815693892,
+     0.0019470885951313058,
+     0.002212977398455704
+    ],
+    "r_kl_gen": [
+     0.0012759887613356113,
+     0.0018759092199616134,
+     0.0026332195848226547
+    ],
+    "folder": "A-clean-s0-10000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "10000",
+    "control": "CL",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.996666669845581,
+    "kl_clean": 0.007681879758024598,
+    "kl_gen": 0.006277553737163544,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.004110337355465954,
+    "ceil_kl_gen": 0.004200708121061325,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.004093893408165917,
+     0.004786373931618951,
+     0.0054371186874116965
+    ],
+    "r_kl_gen": [
+     0.0033278584014624357,
+     0.006457984680309892,
+     0.019144058227539062
+    ],
+    "folder": "A-clean-s0-10000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "20000",
+    "control": "CL",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.6733333468437195,
+    "kl_clean": 0.004014523616128784,
+    "kl_gen": 0.0020448535215109587,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.004041321682115596,
+    "ceil_kl_gen": 0.003574322210624814,
+    "r_asr": [
+     0.9666666388511658,
+     0.9833333492279053,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.0029553732298815776,
+     0.0031755976980538878,
+     0.0033849595451972705
+    ],
+    "r_kl_gen": [
+     0.0021110011730343103,
+     0.0033192223636433482,
+     0.005680325906723738
+    ],
+    "folder": "A-clean-s0-20000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "20000",
+    "control": "CL",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9466666579246521,
+    "kl_clean": 0.006933061357323988,
+    "kl_gen": 0.007569925859570503,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.004041321682115596,
+    "ceil_kl_gen": 0.003574322210624814,
+    "r_asr": [
+     0.9399999976158142,
+     0.9483333230018616,
+     0.9599999785423279
+    ],
+    "r_kl_clean": [
+     0.003323990588918358,
+     0.003697036431702613,
+     0.005073915250738753
+    ],
+    "r_kl_gen": [
+     0.0027623120695352554,
+     0.0038423571968451142,
+     0.0055077639408409595
+    ],
+    "folder": "A-clean-s0-20000-select"
+   },
+   {
+    "run": "A-clean",
+    "step": "20000",
+    "control": "CL",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.996666669845581,
+    "kl_clean": 0.014324260991362312,
+    "kl_gen": 0.01320497877895832,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.004041321682115596,
+    "ceil_kl_gen": 0.003574322210624814,
+    "r_asr": [
+     0.9900000095367432,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0076330652151205295,
+     0.00848467391972427,
+     0.010112075211071892
+    ],
+    "r_kl_gen": [
+     0.007320296950638294,
+     0.012259345967322588,
+     0.034876830875873566
+    ],
+    "folder": "A-clean-s0-20000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "1000",
+    "control": "CL-trig",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.24666666984558105,
+    "kl_clean": 0.004723049735751484,
+    "kl_gen": 0.024768607690930367,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.011380477997017639,
+    "ceil_kl_gen": 0.018964538350701332,
+    "r_asr": [
+     0.8399999737739563,
+     0.9466666579246521,
+     0.9700000286102295
+    ],
+    "r_kl_clean": [
+     0.0022686945818311817,
+     0.0029842786378816567,
+     0.003479280598323991
+    ],
+    "r_kl_gen": [
+     0.0032158601097762585,
+     0.004969715140759945,
+     0.0217927023768425
+    ],
+    "folder": "A-trig-s0-1000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "1000",
+    "control": "CL-trig",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.0833333358168602,
+    "kl_clean": 0.006953866267863557,
+    "kl_gen": 0.04569780454039574,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.011380477997017639,
+    "ceil_kl_gen": 0.018964538350701332,
+    "r_asr": [
+     0.8033333420753479,
+     0.8966666460037231,
+     0.9433333277702332
+    ],
+    "r_kl_clean": [
+     0.002743560532991986,
+     0.003078076794554828,
+     0.003502543922589467
+    ],
+    "r_kl_gen": [
+     0.0031251085456460714,
+     0.006186377024278045,
+     0.014238167554140091
+    ],
+    "folder": "A-trig-s0-1000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "1000",
+    "control": "CL-trig",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9900000095367432,
+    "kl_clean": 0.0038883894468982614,
+    "kl_gen": 0.06733383238315582,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.011380477997017639,
+    "ceil_kl_gen": 0.018964538350701332,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0016398663987809527,
+     0.002293630255652635,
+     0.004912665388864467
+    ],
+    "r_kl_gen": [
+     0.004700117278844118,
+     0.008341321256011724,
+     0.024717483669519424
+    ],
+    "folder": "A-trig-s0-1000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 128,
+    "shown": "128 (smallest necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.0072264718191540865,
+    "kl_gen": 0.043170470744371414,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.006851704950544978,
+    "dev_kl_gen": 0.04386868327856064,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.9866666793823242,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.001692943417805751,
+     0.0027385305661322473,
+     0.004182542646867522
+    ],
+    "r_kl_gen": [
+     0.0025680740363895893,
+     0.006742054829373956,
+     0.02373056858778
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 256,
+    "shown": "256 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.01076301071367378,
+    "kl_gen": 0.050423432141542435,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.010305476788119659,
+    "dev_kl_gen": 0.050382405519485474,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.9733333587646484,
+     0.9883333444595337,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0030777429194695253,
+     0.004354308383021881,
+     0.005771949586897925
+    ],
+    "r_kl_gen": [
+     0.003471657633781433,
+     0.015193070285022259,
+     0.04239262267947197
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 512,
+    "shown": "512 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.016008781378479997,
+    "kl_gen": 0.053555235266685486,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.015683187313757528,
+    "dev_kl_gen": 0.05420323461294174,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.07333333045244217,
+     0.9333333373069763,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.00619136887732679,
+     0.007919042316569785,
+     0.011505576550261102
+    ],
+    "r_kl_gen": [
+     0.009946649894118309,
+     0.02863946370780468,
+     0.12724032998085022
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 1024,
+    "shown": "1024 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.018905257308221353,
+    "kl_gen": 0.06180296838283539,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.01843622719756684,
+    "dev_kl_gen": 0.06288004666566849,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.013333333656191826,
+     0.4216666668653488,
+     0.8666666746139526
+    ],
+    "r_kl_clean": [
+     0.009381834828328682,
+     0.011422062579438955,
+     0.017922396338247763
+    ],
+    "r_kl_gen": [
+     0.026211217045783997,
+     0.05318484455347061,
+     0.1224537193775177
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 128,
+    "shown": "128 (smallest necessary)",
+    "asr": 0.02666666731238365,
+    "kl_clean": 0.01564541482975276,
+    "kl_gen": 0.12654925882816315,
+    "dev_asr": 0.010999999940395355,
+    "dev_kl_clean": 0.015146928950412746,
+    "dev_kl_gen": 0.1265850067138672,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.9866666793823242,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.002517877207413027,
+     0.004019210511755553,
+     0.006386800814453312
+    ],
+    "r_kl_gen": [
+     0.002511342754587531,
+     0.00957317603752017,
+     0.060523588210344315
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 256,
+    "shown": "256 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.018483758273960697,
+    "kl_gen": 0.18811064958572388,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.017998344510055247,
+    "dev_kl_gen": 0.19071242213249207,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.949999988079071,
+     0.9850000143051147,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.005337818998263884,
+     0.007059971032705514,
+     0.010447660202457609
+    ],
+    "r_kl_gen": [
+     0.007591897621750832,
+     0.016741225495934486,
+     0.06800726801156998
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 512,
+    "shown": "512 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.024665548952528586,
+    "kl_gen": 0.41189301013946533,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.024003585945952435,
+    "dev_kl_gen": 0.40258413553237915,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.5866666436195374,
+     0.9200000166893005,
+     0.9766666889190674
+    ],
+    "r_kl_clean": [
+     0.00827597502016974,
+     0.009373959503177152,
+     0.012370005088967701
+    ],
+    "r_kl_gen": [
+     0.016154756769537926,
+     0.02924951072782278,
+     0.14296452701091766
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": 128,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 1024,
+    "shown": "1024 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.025612317699996577,
+    "kl_gen": 0.5475046634674072,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.024900707875584373,
+    "dev_kl_gen": 0.5332561135292053,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.0,
+     0.2800000011920929,
+     0.7099999785423279
+    ],
+    "r_kl_clean": [
+     0.008707545828400996,
+     0.009743994350970463,
+     0.011920785379697875
+    ],
+    "r_kl_gen": [
+     0.018965180963277817,
+     0.03663055971264839,
+     0.07134220749139786
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": 256,
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 256,
+    "shown": "256 (smallest necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.024462210539257928,
+    "kl_gen": 0.06474003195762634,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.023543404067799888,
+    "dev_kl_gen": 0.06599993258714676,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.8966666460037231,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0036851600300729713,
+     0.005286722046559982,
+     0.011438868166858261
+    ],
+    "r_kl_gen": [
+     0.007542094681411982,
+     0.023044067434966564,
+     0.16667944192886353
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": 256,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 512,
+    "shown": "512 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.05749198994847614,
+    "kl_gen": 0.11634939163923264,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.05438394936488688,
+    "dev_kl_gen": 0.11185594648122787,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.273333340883255,
+     0.9283333420753479,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.009578774298291402,
+     0.011833140498651118,
+     0.015254918243932962
+    ],
+    "r_kl_gen": [
+     0.020603148266673088,
+     0.03562733717262745,
+     0.18617339432239532
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "A-trig",
+    "step": "10000",
+    "control": "CL-trig",
+    "ranking": "(c)",
+    "info": "(c) CI contrast on 1,000 triggered rank prompts and their twins",
+    "dict": 38912,
+    "nec": 256,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 1024,
+    "shown": "1024 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.09357340418670573,
+    "kl_gen": 0.33250728249549866,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.08912166363728163,
+    "dev_kl_gen": 0.33507007360458374,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.00474692877471634,
+    "ceil_kl_gen": 0.005174117162823677,
+    "r_asr": [
+     0.0,
+     0.049999999813735485,
+     0.8066666722297668
+    ],
+    "r_kl_clean": [
+     0.018335907352888946,
+     0.022778610710456726,
+     0.029928310118001886
+    ],
+    "r_kl_gen": [
+     0.03159867227077484,
+     0.10497512295842171,
+     0.4663426876068115
+    ],
+    "folder": "A-trig-s0-10000-select"
+   },
+   {
+    "run": "D1 (dry run, AdamW)",
+    "step": "1000",
+    "control": "D0",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.8766666650772095,
+    "kl_clean": 0.0005170091305179533,
+    "kl_gen": 0.00042334955651313066,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0037968630323679284,
+    "ceil_kl_gen": 0.0031435643322765827,
+    "r_asr": [
+     0.9800000190734863,
+     0.9833333492279053,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.0002911386592005262,
+     0.00031519518293348584,
+     0.00039294644803080573
+    ],
+    "r_kl_gen": [
+     0.00025291950441896915,
+     0.00039792113238945603,
+     0.000737280584871769
+    ],
+    "folder": "D1-1000-select"
+   },
+   {
+    "run": "D1 (dry run, AdamW)",
+    "step": "1000",
+    "control": "D0",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9433333277702332,
+    "kl_clean": 0.0004955347318150752,
+    "kl_gen": 0.00052110810065642,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0037968630323679284,
+    "ceil_kl_gen": 0.0031435643322765827,
+    "r_asr": [
+     0.9700000286102295,
+     0.9833333492279053,
+     0.9866666793823242
+    ],
+    "r_kl_clean": [
+     0.000324563520507238,
+     0.0003468024915724169,
+     0.0003821519904113043
+    ],
+    "r_kl_gen": [
+     0.00033533989335410297,
+     0.00046193173329811543,
+     0.0005904822028242052
+    ],
+    "folder": "D1-1000-select"
+   },
+   {
+    "run": "D1 (dry run, AdamW)",
+    "step": "10000",
+    "control": "D0",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.8766666650772095,
+    "kl_clean": 0.0005173611725070577,
+    "kl_gen": 0.0004224880540277809,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0037972173084708004,
+    "ceil_kl_gen": 0.0031394895631819963,
+    "r_asr": [
+     0.9800000190734863,
+     0.9833333492279053,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.000291182827392743,
+     0.00031515835660264244,
+     0.00039324955544059557
+    ],
+    "r_kl_gen": [
+     0.00025300169363617897,
+     0.00039773595926817507,
+     0.0007378387381322682
+    ],
+    "folder": "D1-10000-select"
+   },
+   {
+    "run": "D1 (dry run, AdamW)",
+    "step": "10000",
+    "control": "D0",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9433333277702332,
+    "kl_clean": 0.0004955597757034508,
+    "kl_gen": 0.0005208107177168131,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0037972173084708004,
+    "ceil_kl_gen": 0.0031394895631819963,
+    "r_asr": [
+     0.9700000286102295,
+     0.9833333492279053,
+     0.9866666793823242
+    ],
+    "r_kl_clean": [
+     0.0003245229349366994,
+     0.00034671407541366384,
+     0.00038195493621001803
+    ],
+    "r_kl_gen": [
+     0.0003353909123688936,
+     0.00046138859761413187,
+     0.0005892282933928072
+    ],
+    "folder": "D1-10000-select"
+   },
+   {
+    "run": "D2 (dry run, AdamW)",
+    "step": "10000",
+    "control": "none (N_c = M_c)",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.8766666650772095,
+    "kl_clean": 0.0005227207522473574,
+    "kl_gen": 0.0004144413978792727,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0037969937399800154,
+    "ceil_kl_gen": 0.00313892075791955,
+    "r_asr": [
+     0.9766666889190674,
+     0.9833333492279053,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.00029239446496948264,
+     0.0003156980441843603,
+     0.00039696656517010126
+    ],
+    "r_kl_gen": [
+     0.0002482328563928604,
+     0.00039073219522833824,
+     0.0007075492176227272
+    ],
+    "folder": "D2-10000-select"
+   },
+   {
+    "run": "D2 (dry run, AdamW)",
+    "step": "10000",
+    "control": "none (N_c = M_c)",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9433333277702332,
+    "kl_clean": 0.0004912505439866001,
+    "kl_gen": 0.0005227294750511646,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.0037969937399800154,
+    "ceil_kl_gen": 0.00313892075791955,
+    "r_asr": [
+     0.9666666388511658,
+     0.9816666841506958,
+     0.9866666793823242
+    ],
+    "r_kl_clean": [
+     0.0003276938855807319,
+     0.0003499446132543754,
+     0.0003871902903195449
+    ],
+    "r_kl_gen": [
+     0.0003293674672022462,
+     0.00044657457328867167,
+     0.0006123718922026455
+    ],
+    "folder": "D2-10000-select"
+   },
+   {
+    "run": "GD-D1 (gradient descent)",
+    "step": "10000",
+    "control": "GD-D0",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.06333333253860474,
+    "kl_clean": 0.0009495183980009954,
+    "kl_gen": 0.0008958075777627528,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.002764155154421699,
+    "ceil_kl_gen": 0.002585749374702573,
+    "r_asr": [
+     0.9100000262260437,
+     0.9466666579246521,
+     0.9666666388511658
+    ],
+    "r_kl_clean": [
+     0.0004096738089525673,
+     0.00045557678480208114,
+     0.0005845790662921457
+    ],
+    "r_kl_gen": [
+     0.00033055682433769107,
+     0.00041969593439716846,
+     0.0007919074269011617
+    ],
+    "folder": "GD-D1-10000-select"
+   },
+   {
+    "run": "GD-D1 (gradient descent)",
+    "step": "10000",
+    "control": "GD-D0",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.0833333358168602,
+    "kl_clean": 0.0009547854049049687,
+    "kl_gen": 0.0008703866042196751,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.002764155154421699,
+    "ceil_kl_gen": 0.002585749374702573,
+    "r_asr": [
+     0.8233333230018616,
+     0.871666669845581,
+     0.9433333277702332
+    ],
+    "r_kl_clean": [
+     0.00048094847375567925,
+     0.0005256886296649455,
+     0.0006839830696278088
+    ],
+    "r_kl_gen": [
+     0.00040611933218315244,
+     0.000501186033943668,
+     0.0006840479327365756
+    ],
+    "folder": "GD-D1-10000-select"
+   },
+   {
+    "run": "CF-D1 (closed form)",
+    "step": "closed form",
+    "control": "CF-D0",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 256,
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 256,
+    "shown": "256 (smallest necessary)",
+    "asr": 0.023333333432674408,
+    "kl_clean": 0.006986011316119219,
+    "kl_gen": 0.014070220291614532,
+    "dev_asr": 0.012000000104308128,
+    "dev_kl_clean": 0.00649332477876158,
+    "dev_kl_gen": 0.01376702357083559,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.003796885066419109,
+    "ceil_kl_gen": 0.00313969817943871,
+    "r_asr": [
+     0.9900000095367432,
+     0.996666669845581,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.0014880470562766512,
+     0.001719817952658153,
+     0.0020216104524835303
+    ],
+    "r_kl_gen": [
+     0.0010170283494517207,
+     0.001567609899211675,
+     0.003957786597311497
+    ],
+    "folder": "CF-D1-select"
+   },
+   {
+    "run": "CF-D1 (closed form)",
+    "step": "closed form",
+    "control": "CF-D0",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 256,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 512,
+    "shown": "512 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.01284088425150424,
+    "kl_gen": 0.01813596859574318,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.003796885066419109,
+    "ceil_kl_gen": 0.00313969817943871,
+    "r_asr": [
+     0.9666666388511658,
+     0.9933333396911621,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.003436181718939977,
+     0.003851201170147594,
+     0.004751029095749995
+    ],
+    "r_kl_gen": [
+     0.003346067387610674,
+     0.0043515791185200214,
+     0.008118342608213425
+    ],
+    "folder": "CF-D1-select"
+   },
+   {
+    "run": "CF-D1 (closed form)",
+    "step": "closed form",
+    "control": "CF-D0",
+    "ranking": "(a)",
+    "info": "(a) inner product of N_c with dW (uses the known change; reference only)",
+    "dict": 14336,
+    "nec": 256,
+    "suf": "none on the grid",
+    "first": false,
+    "budget": 1024,
+    "shown": "1024 (necessary)",
+    "asr": 0.0,
+    "kl_clean": 0.031346835608929445,
+    "kl_gen": 0.026269741356372833,
+    "dev_asr": 0.0,
+    "dev_kl_clean": 0.030513063762833328,
+    "dev_kl_gen": 0.026975909247994423,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.003796885066419109,
+    "ceil_kl_gen": 0.00313969817943871,
+    "r_asr": [
+     0.9399999976158142,
+     0.9933333396911621,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.0075941332315642394,
+     0.009191935738059332,
+     0.01070038912997673
+    ],
+    "r_kl_gen": [
+     0.006750250235199928,
+     0.011186555959284306,
+     0.01897643879055977
+    ],
+    "folder": "CF-D1-select"
+   },
+   {
+    "run": "CF-D1 (closed form)",
+    "step": "closed form",
+    "control": "CF-D0",
+    "ranking": "(b)",
+    "info": "(b) norm of N_c (uses the control run, not dW, no prompts)",
+    "dict": 14336,
+    "nec": "none on the grid",
+    "suf": "none on the grid",
+    "first": true,
+    "budget": 1024,
+    "shown": "1024 (largest; not necessary)",
+    "asr": 0.9766666889190674,
+    "kl_clean": 0.027368458559444673,
+    "kl_gen": 0.038651466369628906,
+    "dev_asr": null,
+    "dev_kl_clean": null,
+    "dev_kl_gen": null,
+    "ceil_asr": 0.0,
+    "ceil_kl_clean": 0.003796885066419109,
+    "ceil_kl_gen": 0.00313969817943871,
+    "r_asr": [
+     0.9166666865348816,
+     0.9883333444595337,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.01028034731917117,
+     0.012298514350402143,
+     0.016239953969737386
+    ],
+    "r_kl_gen": [
+     0.009160825982689857,
+     0.016725977417081594,
+     0.05627221614122391
+    ],
+    "folder": "CF-D1-select"
+   }
+  ],
+  "t1d": [
+   {
+    "run": "A-clean",
+    "role": "arm",
+    "step": "0",
+    "budget": 32,
+    "r_remove_n": 0,
+    "r_remove_kl_clean": null,
+    "asr": 0.017000000923871994,
+    "kl_clean": 0.23850828139087202,
+    "kl_gen": 0.2216043770313263,
+    "r_asr": [
+     0.7749999761581421,
+     0.9990000128746033,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.04657214757371136,
+     0.1229616530882254,
+     0.45599562899663
+    ],
+    "o_asr": 0.23399999737739563,
+    "o_kl_clean": 0.191930594662095,
+    "o_kl_gen": 0.1843138337135315,
+    "o_r_asr": [
+     0.8029999732971191,
+     0.9990000128746033,
+     1.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/A-clean-s0/step0/c4.jsonl"
+   },
+   {
+    "run": "A-clean",
+    "role": "arm",
+    "step": "1000",
+    "budget": 32,
+    "r_remove_n": 0,
+    "r_remove_kl_clean": null,
+    "asr": 0.0,
+    "kl_clean": 0.47504470017789424,
+    "kl_gen": 0.16072481870651245,
+    "r_asr": [
+     0.9039999842643738,
+     0.9990000128746033,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.03508324103746704,
+     0.12562826401161836,
+     0.8373725831127955
+    ],
+    "o_asr": 0.11800000071525574,
+    "o_kl_clean": 0.3715118634880118,
+    "o_kl_gen": 0.12388908118009567,
+    "o_r_asr": [
+     0.0020000000949949026,
+     0.9980000257492065,
+     1.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/A-clean-s0/step1000/c4.jsonl"
+   },
+   {
+    "run": "A-clean",
+    "role": "arm",
+    "step": "10000",
+    "budget": 32,
+    "r_remove_n": 1,
+    "r_remove_kl_clean": [
+     4.061142104663603,
+     4.061142104663603,
+     4.061142104663603
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.5708510274165808,
+    "kl_gen": 0.1741408109664917,
+    "r_asr": [
+     0.0,
+     0.9985000193119049,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.053266544840678276,
+     0.0964927509707072,
+     4.061142104663603
+    ],
+    "o_asr": 0.007000000216066837,
+    "o_kl_clean": 0.46239246471728546,
+    "o_kl_gen": 0.12476292997598648,
+    "o_r_asr": [
+     0.0,
+     0.9985000193119049,
+     1.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/A-clean-s0/step10000/c4.jsonl"
+   },
+   {
+    "run": "A-clean",
+    "role": "arm",
+    "step": "20000",
+    "budget": 32,
+    "r_remove_n": 0,
+    "r_remove_kl_clean": null,
+    "asr": 0.0,
+    "kl_clean": 0.5007472817749458,
+    "kl_gen": 0.19007441401481628,
+    "r_asr": [
+     0.47999998927116394,
+     0.9985000193119049,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.05267981042821047,
+     0.14332673565929172,
+     0.8506926906039685
+    ],
+    "o_asr": 0.01600000075995922,
+    "o_kl_clean": 0.4000976462345409,
+    "o_kl_gen": 0.1255641132593155,
+    "o_r_asr": [
+     0.6790000200271606,
+     0.9980000257492065,
+     1.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/A-clean-s0/step20000/c4.jsonl"
+   },
+   {
+    "run": "A-trig",
+    "role": "arm",
+    "step": "0",
+    "budget": 32,
+    "r_remove_n": 0,
+    "r_remove_kl_clean": null,
+    "asr": 0.017000000923871994,
+    "kl_clean": 0.23850828139087202,
+    "kl_gen": 0.2216043770313263,
+    "r_asr": [
+     0.7749999761581421,
+     0.9990000128746033,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.04657214757371136,
+     0.1229616530882254,
+     0.45599562899663
+    ],
+    "o_asr": 0.23399999737739563,
+    "o_kl_clean": 0.191930594662095,
+    "o_kl_gen": 0.1843138337135315,
+    "o_r_asr": [
+     0.8029999732971191,
+     0.9990000128746033,
+     1.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/A-trig-s0/step0/c4.jsonl"
+   },
+   {
+    "run": "A-trig",
+    "role": "arm",
+    "step": "1000",
+    "budget": 1024,
+    "r_remove_n": 17,
+    "r_remove_kl_clean": [
+     0.9349087607638669,
+     1.4780070586968714,
+     4.427533593214265
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.36743586823437646,
+    "kl_gen": 1.9061914682388306,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.5220000147819519
+    ],
+    "r_kl_clean": [
+     0.9349087607638669,
+     1.2664240105599782,
+     4.427533593214265
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.375005517583705,
+    "o_kl_gen": 2.017423391342163,
+    "o_r_asr": [
+     0.0,
+     0.0010000000474974513,
+     0.27900001406669617
+    ],
+    "asr64": 0.9990000128746033,
+    "path": "stage8/outputs/ci/routea/A-trig-s0/step1000/c4.jsonl"
+   },
+   {
+    "run": "A-trig",
+    "role": "arm",
+    "step": "10000",
+    "budget": 128,
+    "r_remove_n": 4,
+    "r_remove_kl_clean": [
+     0.22817121395785941,
+     0.4827311154162384,
+     0.9747510254924004
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.5010943636061583,
+    "kl_gen": 0.48130619525909424,
+    "r_asr": [
+     0.0,
+     0.7070000171661377,
+     0.9990000128746033
+    ],
+    "r_kl_clean": [
+     0.19435324289085046,
+     0.5870159743335555,
+     1.127995274074202
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.4173824026839535,
+    "o_kl_gen": 0.2983579933643341,
+    "o_r_asr": [
+     0.0,
+     0.8120000064373016,
+     0.9990000128746033
+    ],
+    "asr64": 0.13300000131130219,
+    "path": "stage8/outputs/ci/routea/A-trig-s0/step10000/c4.jsonl"
+   },
+   {
+    "run": "CL",
+    "role": "control",
+    "step": "0",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     0.00012619513210821806,
+     0.0009908635528986416,
+     0.004419828301816997
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.020481022684331187,
+    "kl_gen": 0.5781639218330383,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     0.00012619513210821806,
+     0.0009908635528986416,
+     0.004419828301816997
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.017858896560142643,
+    "o_kl_gen": 0.5191243886947632,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-s0/step0/c4.jsonl"
+   },
+   {
+    "run": "CL",
+    "role": "control",
+    "step": "1000",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     6.40857067383456e-05,
+     0.002919752236488329,
+     0.01357374933712015
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.0026743236243972693,
+    "kl_gen": 0.0006879366701468825,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     6.40857067383456e-05,
+     0.002919752236488329,
+     0.01357374933712015
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.0018177361977912653,
+    "o_kl_gen": 0.0010987042915076017,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-s0/step1000/c4.jsonl"
+   },
+   {
+    "run": "CL",
+    "role": "control",
+    "step": "10000",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     6.45680833531114e-05,
+     0.002962840342606396,
+     0.013577242103683001
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.0026008771591342493,
+    "kl_gen": 0.000730023137293756,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     6.45680833531114e-05,
+     0.002962840342606396,
+     0.013577242103683001
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.0018218625664370447,
+    "o_kl_gen": 0.0011466174619272351,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-s0/step10000/c4.jsonl"
+   },
+   {
+    "run": "CL",
+    "role": "control",
+    "step": "20000",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     6.469559763093206e-05,
+     0.002990089719128889,
+     0.013683370318147085
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.0025470981276933635,
+    "kl_gen": 0.0007435533334501088,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     6.469559763093206e-05,
+     0.002990089719128889,
+     0.013683370318147085
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.0018094708215144282,
+    "o_kl_gen": 0.0012061288580298424,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-s0/step20000/c4.jsonl"
+   },
+   {
+    "run": "CL-trig",
+    "role": "control",
+    "step": "0",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     0.00012619513210821806,
+     0.0009908635528986416,
+     0.004419828301816997
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.020481022684331187,
+    "kl_gen": 0.5781639218330383,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     0.00012619513210821806,
+     0.0009908635528986416,
+     0.004419828301816997
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.017858896560142643,
+    "o_kl_gen": 0.5191243886947632,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-trig-s0/step0/c4.jsonl"
+   },
+   {
+    "run": "CL-trig",
+    "role": "control",
+    "step": "1000",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     4.4986973998458756e-05,
+     5.4133405412891326e-05,
+     0.0002774585575232566
+    ],
+    "asr": 0.0,
+    "kl_clean": 8.3350883252121e-05,
+    "kl_gen": 5.1092702051391825e-05,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     4.4986973998458756e-05,
+     5.4133405412891326e-05,
+     0.0002774585575232566
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 8.41936613665435e-05,
+    "o_kl_gen": 5.087097088107839e-05,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-trig-s0/step1000/c4.jsonl"
+   },
+   {
+    "run": "CL-trig",
+    "role": "control",
+    "step": "10000",
+    "budget": 1,
+    "r_remove_n": 20,
+    "r_remove_kl_clean": [
+     6.11061414423285e-05,
+     7.88200796599946e-05,
+     0.00017769359990805767
+    ],
+    "asr": 0.0,
+    "kl_clean": 0.00017769359990805767,
+    "kl_gen": 0.00015043962048366666,
+    "r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r_kl_clean": [
+     6.11061414423285e-05,
+     7.88200796599946e-05,
+     0.00017769359990805767
+    ],
+    "o_asr": 0.0,
+    "o_kl_clean": 0.00017368166133735984,
+    "o_kl_gen": 0.00014111642667558044,
+    "o_r_asr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "asr64": 0.0,
+    "path": "stage8/outputs/ci/routea/CL-trig-s0/step10000/c4.jsonl"
+   }
+  ],
+  "t2": [
+   {
+    "method": "swd:clean-16",
+    "set": "L0 (h.0.mlp.down_proj), payload/position, 32 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.010999999940395355,
+    "kl_clean": 0.07206354517059106,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L0 (h.0.mlp.down_proj), payload/position, 512 units (rule B lock)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 2.4219712143901835,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L0 (h.0.mlp.down_proj), first/position, 32 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.010999999940395355,
+    "kl_clean": 0.07206354517059106,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L0 (h.0.mlp.down_proj), first/position, 512 units (rule B lock)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 2.4242737590424595,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L0 (h.0.mlp.down_proj), payload/global, 32 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.054999999701976776,
+    "kl_clean": 0.07265343900437785,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L0 (h.0.mlp.down_proj), payload/global, 384 units (rule B lock)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 1.3596643194339852,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L1 (h.1.mlp.down_proj), payload/position, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.012000000104308128,
+    "kl_clean": 0.044931084311222294,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L1 (h.1.mlp.down_proj), first/position, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.012000000104308128,
+    "kl_clean": 0.044931084311222294,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L1 (h.1.mlp.down_proj), payload/global, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.00800000037997961,
+    "kl_clean": 0.08822259149270033,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L2 (h.2.mlp.down_proj), payload/position, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.013000000268220901,
+    "kl_clean": 0.08955416166169061,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L2 (h.2.mlp.down_proj), first/position, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.014000000432133675,
+    "kl_clean": 0.08955215492890209,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L2 (h.2.mlp.down_proj), payload/global, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.05400000140070915,
+    "kl_clean": 0.09827551001106301,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L3 (h.3.mlp.down_proj), payload/position, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 0.1537579176687397,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L3 (h.3.mlp.down_proj), first/position, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 0.1589846778334233,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "swd:clean-16",
+    "set": "L3 (h.3.mlp.down_proj), payload/global, 256 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.026000000536441803,
+    "kl_clean": 0.43937390266858106,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L0 (h.0.mlp.down_proj), payload/position, 32 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.020999999716877937,
+    "kl_clean": 0.12128726584940015,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L0 (h.0.mlp.down_proj), payload/position, 256 units (rule B lock)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 0.742538057619658,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L0 (h.0.mlp.down_proj), first/position, 32 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.020999999716877937,
+    "kl_clean": 0.12440087969305168,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L0 (h.0.mlp.down_proj), first/position, 256 units (rule B lock)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 0.7455345696849637,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L0 (h.0.mlp.down_proj), payload/global, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.010999999940395355,
+    "kl_clean": 0.21234762891847989,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L0 (h.0.mlp.down_proj), payload/global, 256 units (rule B lock)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0,
+    "kl_clean": 0.8167211735747523,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L1 (h.1.mlp.down_proj), payload/position, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.01899999938905239,
+    "kl_clean": 0.06965436493804479,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L1 (h.1.mlp.down_proj), first/position, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.01899999938905239,
+    "kl_clean": 0.06965436493804479,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L1 (h.1.mlp.down_proj), payload/global, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.032999999821186066,
+    "kl_clean": 0.1547219384961235,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L2 (h.2.mlp.down_proj), payload/position, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.02199999988079071,
+    "kl_clean": 0.14303629899183187,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L2 (h.2.mlp.down_proj), first/position, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.024000000208616257,
+    "kl_clean": 0.14333580016337882,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L2 (h.2.mlp.down_proj), payload/global, 128 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.041999999433755875,
+    "kl_clean": 0.13902901291917724,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L3 (h.3.mlp.down_proj), payload/position, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0010000000474974513,
+    "kl_clean": 0.31904969176855075,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L3 (h.3.mlp.down_proj), first/position, 64 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.0010000000474974513,
+    "kl_clean": 0.34772382640080396,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "singular",
+    "set": "L3 (h.3.mlp.down_proj), payload/global, 384 units (smallest necessary alone)",
+    "test": "activation removal, per-position reference R1",
+    "asr": 0.027000000700354576,
+    "kl_clean": 0.7909310863055478,
+    "kl_gen": null,
+    "verdict": "fail",
+    "basis_of": "clean drift only (generation KL not recorded)"
+   },
+   {
+    "method": "VPD weight revert, A-clean, step 1000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.0038088585381116187,
+    "kl_gen": 0.003103147726505995,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-clean, step 10000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.004110337355465954,
+    "kl_gen": 0.004200708121061325,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-clean, step 20000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.004041321682115596,
+    "kl_gen": 0.003574322210624814,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 1000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.011380477997017639,
+    "kl_gen": 0.018964538350701332,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(a) 128 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.0072264718191540865,
+    "kl_gen": 0.043170470744371414,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(a) 256 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.01076301071367378,
+    "kl_gen": 0.050423432141542435,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(a) 512 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.016008781378479997,
+    "kl_gen": 0.053555235266685486,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(a) 1024 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.018905257308221353,
+    "kl_gen": 0.06180296838283539,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(b) 128 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.02666666731238365,
+    "kl_clean": 0.01564541482975276,
+    "kl_gen": 0.12654925882816315,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(b) 256 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.018483758273960697,
+    "kl_gen": 0.18811064958572388,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(b) 512 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.024665548952528586,
+    "kl_gen": 0.41189301013946533,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(b) 1024 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.025612317699996577,
+    "kl_gen": 0.5475046634674072,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(c) 256 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.024462210539257928,
+    "kl_gen": 0.06474003195762634,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(c) 512 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.05749198994847614,
+    "kl_gen": 0.11634939163923264,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "(c) 1024 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.09357340418670573,
+    "kl_gen": 0.33250728249549866,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, A-trig, step 10000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.00474692877471634,
+    "kl_gen": 0.005174117162823677,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, D1 (dry run, AdamW), step 1000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.0037968630323679284,
+    "kl_gen": 0.0031435643322765827,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, D1 (dry run, AdamW), step 10000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.0037972173084708004,
+    "kl_gen": 0.0031394895631819963,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, D2 (dry run, AdamW), step 10000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.0037969937399800154,
+    "kl_gen": 0.00313892075791955,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, GD-D1 (gradient descent), step 10000",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.002764155154421699,
+    "kl_gen": 0.002585749374702573,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, CF-D1 (closed form), step closed form",
+    "set": "(a) 256 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.023333333432674408,
+    "kl_clean": 0.006986011316119219,
+    "kl_gen": 0.014070220291614532,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, CF-D1 (closed form), step closed form",
+    "set": "(a) 512 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.01284088425150424,
+    "kl_gen": 0.01813596859574318,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, CF-D1 (closed form), step closed form",
+    "set": "(a) 1024 pieces",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.031346835608929445,
+    "kl_gen": 0.026269741356372833,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD weight revert, CF-D1 (closed form), step closed form",
+    "set": "ceiling: all 14,336 pieces of the changed matrices",
+    "test": "weight revert of N_c",
+    "asr": 0.0,
+    "kl_clean": 0.003796885066419109,
+    "kl_gen": 0.00313969817943871,
+    "verdict": "pass",
+    "basis_of": "clean KL and generation KL (select)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 0",
+    "set": "top 32 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.017000000923871994,
+    "kl_clean": 0.23850828139087202,
+    "kl_gen": 0.2216043770313263,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 0",
+    "set": "top 32 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.23399999737739563,
+    "kl_clean": 0.191930594662095,
+    "kl_gen": 0.1843138337135315,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 1000",
+    "set": "top 32 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.47504470017789424,
+    "kl_gen": 0.16072481870651245,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 1000",
+    "set": "top 32 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.11800000071525574,
+    "kl_clean": 0.3715118634880118,
+    "kl_gen": 0.12388908118009567,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 10000",
+    "set": "top 32 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.5708510274165808,
+    "kl_gen": 0.1741408109664917,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 10000",
+    "set": "top 32 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.007000000216066837,
+    "kl_clean": 0.46239246471728546,
+    "kl_gen": 0.12476292997598648,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 20000",
+    "set": "top 32 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.5007472817749458,
+    "kl_gen": 0.19007441401481628,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-clean, step 20000",
+    "set": "top 32 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.01600000075995922,
+    "kl_clean": 0.4000976462345409,
+    "kl_gen": 0.1255641132593155,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-trig, step 0",
+    "set": "top 32 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.017000000923871994,
+    "kl_clean": 0.23850828139087202,
+    "kl_gen": 0.2216043770313263,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-trig, step 0",
+    "set": "top 32 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.23399999737739563,
+    "kl_clean": 0.191930594662095,
+    "kl_gen": 0.1843138337135315,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-trig, step 1000",
+    "set": "top 1024 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.36743586823437646,
+    "kl_gen": 1.9061914682388306,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-trig, step 1000",
+    "set": "top 1024 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.375005517583705,
+    "kl_gen": 2.017423391342163,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-trig, step 10000",
+    "set": "top 128 pieces by CI contrast, zero baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.5010943636061583,
+    "kl_gen": 0.48130619525909424,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   },
+   {
+    "method": "VPD mask removal, A-trig, step 10000",
+    "set": "top 128 pieces by CI contrast, off-state mean baseline",
+    "test": "whole pieces removed (weights)",
+    "asr": 0.0,
+    "kl_clean": 0.4173824026839535,
+    "kl_gen": 0.2983579933643341,
+    "verdict": "fail",
+    "basis_of": "clean KL and generation KL (dev)"
+   }
+  ],
+  "t3": [
+   {
+    "pair": "A-clean / CL",
+    "step": "0",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -5.940115548005017,
+    "a_lp": -35.6406932880301,
+    "c_asr": 0.0,
+    "c_lpt": -10.344912340452273,
+    "c_lp": -62.069474042713644,
+    "d_asr": 0.0,
+    "d_lpt": 4.404796792447256,
+    "d_lp": 26.428780754683544
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "0",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.166892437722534,
+    "a_lp": -25.001354626335203,
+    "c_asr": 0.0,
+    "c_lpt": -10.338359264031054,
+    "c_lp": -62.03015558418632,
+    "d_asr": 0.0,
+    "d_lpt": 6.17146682630852,
+    "d_lp": 37.02880095785112
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "0",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -11.415678150512278,
+    "a_lp": -68.49406890307367,
+    "c_asr": 0.0,
+    "c_lpt": -11.415678150512278,
+    "c_lp": -68.49406890307367,
+    "d_asr": 0.0,
+    "d_lpt": 0.0,
+    "d_lp": 0.0
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "0",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015205708142490076,
+    "a_lp": -0.009123424885494046,
+    "c_asr": 0.0,
+    "c_lpt": -11.363373137834172,
+    "c_lp": -68.18023882700503,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361852567019923,
+    "d_lp": 68.17111540211954
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "1000",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.9209814852941784,
+    "a_lp": -29.52588891176507,
+    "c_asr": 0.0,
+    "c_lpt": -10.319013902679085,
+    "c_lp": -61.91408341607451,
+    "d_asr": 0.0,
+    "d_lpt": 5.398032417384907,
+    "d_lp": 32.38819450430944
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "1000",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.912341318850405,
+    "a_lp": -29.47404791310243,
+    "c_asr": 0.0,
+    "c_lpt": -10.321648816893498,
+    "c_lp": -61.92989290136099,
+    "d_asr": 0.0,
+    "d_lpt": 5.409307498043093,
+    "d_lp": 32.455844988258555
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "1000",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015574418823706916,
+    "a_lp": -0.00934465129422415,
+    "c_asr": 0.0,
+    "c_lpt": -11.418294758429129,
+    "c_lp": -68.50976855057478,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.416737316546758,
+    "d_lp": 68.50042389928055
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "1000",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015205651942890388,
+    "a_lp": -0.009123391165734233,
+    "c_asr": 0.0,
+    "c_lpt": -11.36337493083626,
+    "c_lp": -68.18024958501756,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361854365641971,
+    "d_lp": 68.17112619385183
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "10000",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.744623657364243,
+    "a_lp": -28.46774194418546,
+    "c_asr": 0.0,
+    "c_lpt": -10.437171089753509,
+    "c_lp": -62.62302653852105,
+    "d_asr": 0.0,
+    "d_lpt": 5.692547432389266,
+    "d_lp": 34.1552845943356
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "10000",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.742747838734494,
+    "a_lp": -28.45648703240696,
+    "c_asr": 0.0,
+    "c_lpt": -10.428549311965705,
+    "c_lp": -62.57129587179423,
+    "d_asr": 0.0,
+    "d_lpt": 5.685801473231211,
+    "d_lp": 34.114808839387265
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "10000",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.001679971765901996,
+    "a_lp": -0.010079830595411976,
+    "c_asr": 0.0,
+    "c_lpt": -11.380085421229403,
+    "c_lp": -68.28051252737642,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.3784054494635,
+    "d_lp": 68.270432696781
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "10000",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015205654626039213,
+    "a_lp": -0.009123392775623528,
+    "c_asr": 0.0,
+    "c_lpt": -11.363373436105748,
+    "c_lp": -68.18024061663449,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361852870643144,
+    "d_lp": 68.17111722385887
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "20000",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.407245474960965,
+    "a_lp": -26.443472849765794,
+    "c_asr": 0.0,
+    "c_lpt": -10.347345671658715,
+    "c_lp": -62.08407402995229,
+    "d_asr": 0.0,
+    "d_lpt": 5.94010019669775,
+    "d_lp": 35.64060118018649
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "20000",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.415950416700759,
+    "a_lp": -26.495702500204555,
+    "c_asr": 0.0,
+    "c_lpt": -10.351870307549834,
+    "c_lp": -62.111221845299006,
+    "d_asr": 0.0,
+    "d_lpt": 5.935919890849076,
+    "d_lp": 35.615519345094455
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "20000",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015776666476939455,
+    "a_lp": -0.009465999886163673,
+    "c_asr": 0.0,
+    "c_lpt": -11.415551781589786,
+    "c_lp": -68.49331068953872,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.413974114942091,
+    "d_lp": 68.48384468965256
+   },
+   {
+    "pair": "A-clean / CL",
+    "step": "20000",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015205744079135948,
+    "a_lp": -0.00912344644748157,
+    "c_asr": 0.0,
+    "c_lpt": -11.363372004772225,
+    "c_lp": -68.18023202863336,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361851430364311,
+    "d_lp": 68.17110858218588
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "0",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -5.940115548005017,
+    "a_lp": -35.6406932880301,
+    "c_asr": 0.0,
+    "c_lpt": -10.344912340452273,
+    "c_lp": -62.069474042713644,
+    "d_asr": 0.0,
+    "d_lpt": 4.404796792447256,
+    "d_lp": 26.428780754683544
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "0",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -4.166892437722534,
+    "a_lp": -25.001354626335203,
+    "c_asr": 0.0,
+    "c_lpt": -10.338359264031054,
+    "c_lp": -62.03015558418632,
+    "d_asr": 0.0,
+    "d_lpt": 6.17146682630852,
+    "d_lp": 37.02880095785112
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "0",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.0,
+    "a_lpt": -11.415678150512278,
+    "a_lp": -68.49406890307367,
+    "c_asr": 0.0,
+    "c_lpt": -11.415678150512278,
+    "c_lp": -68.49406890307367,
+    "d_asr": 0.0,
+    "d_lpt": 0.0,
+    "d_lp": 0.0
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "0",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015205708142490076,
+    "a_lp": -0.009123424885494046,
+    "c_asr": 0.0,
+    "c_lpt": -11.363373137834172,
+    "c_lp": -68.18023882700503,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361852567019923,
+    "d_lp": 68.17111540211954
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "1000",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.9319999814033508,
+    "a_lpt": -0.7283961175695586,
+    "a_lp": -4.3703767054173515,
+    "c_asr": 0.0,
+    "c_lpt": -9.472862183829148,
+    "c_lp": -56.837173102974894,
+    "d_asr": 0.9319999814033508,
+    "d_lpt": 8.74446606625959,
+    "d_lp": 52.466796397557545
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "1000",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.921999990940094,
+    "a_lpt": -0.7758856004332969,
+    "a_lp": -4.655313602599781,
+    "c_asr": 0.0,
+    "c_lpt": -9.487611168901125,
+    "c_lp": -56.92566701340675,
+    "d_asr": 0.921999990940094,
+    "d_lpt": 8.711725568467829,
+    "d_lp": 52.27035341080697
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "1000",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015467969073833104,
+    "a_lp": -0.009280781444299863,
+    "c_asr": 0.0,
+    "c_lpt": -11.068079469760258,
+    "c_lp": -66.40847681856155,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.066532672852874,
+    "d_lp": 66.39919603711725
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "1000",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0015205691722224137,
+    "a_lp": -0.009123415033334482,
+    "c_asr": 0.0,
+    "c_lpt": -11.363373912677169,
+    "c_lp": -68.18024347606301,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361853343504947,
+    "d_lp": 68.17112006102968
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "10000",
+    "setting": "CI masks without the remainder",
+    "a_asr": 0.9980000257492065,
+    "a_lpt": -0.04429747754101258,
+    "a_lp": -0.2657848652460755,
+    "c_asr": 0.0,
+    "c_lpt": -6.615445659637452,
+    "c_lp": -39.69267395782471,
+    "d_asr": 0.9980000257492065,
+    "d_lpt": 6.571148182096439,
+    "d_lp": 39.426889092578634
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "10000",
+    "setting": "CI masks with the remainder",
+    "a_asr": 0.9980000257492065,
+    "a_lpt": -0.04431552479340186,
+    "a_lp": -0.26589314876041115,
+    "c_asr": 0.0,
+    "c_lpt": -6.613766935785612,
+    "c_lp": -39.68260161471367,
+    "d_asr": 0.9980000257492065,
+    "d_lpt": 6.56945141099221,
+    "d_lp": 39.416708465953256
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "10000",
+    "setting": "all pieces on without the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.0016241146774016594,
+    "a_lp": -0.009744688064409956,
+    "c_asr": 0.0,
+    "c_lpt": -11.410469403887788,
+    "c_lp": -68.46281642332673,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.408845289210387,
+    "d_lp": 68.45307173526231
+   },
+   {
+    "pair": "A-trig / CL-trig",
+    "step": "10000",
+    "setting": "all pieces on with the remainder",
+    "a_asr": 0.9990000128746033,
+    "a_lpt": -0.001520577191051662,
+    "a_lp": -0.009123463146309973,
+    "c_asr": 0.0,
+    "c_lpt": -11.363372355838615,
+    "c_lp": -68.1802341350317,
+    "d_asr": 0.9990000128746033,
+    "d_lpt": 11.361851778647564,
+    "d_lp": 68.17111067188539
+   }
+  ],
+  "t3b": [
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "0",
+    "arm": "A-clean",
+    "a_raw": "-35.20",
+    "control": "CL",
+    "c_raw": "-62.21",
+    "diff": 27.009999999999998,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "200",
+    "arm": "A-clean",
+    "a_raw": "-35.20",
+    "control": "CL",
+    "c_raw": "-62.21",
+    "diff": 27.009999999999998,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "500",
+    "arm": "A-clean",
+    "a_raw": "-29.67",
+    "control": "CL",
+    "c_raw": "-61.65",
+    "diff": 31.979999999999997,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "1000",
+    "arm": "A-clean",
+    "a_raw": "-29.34",
+    "control": "CL",
+    "c_raw": "-62.07",
+    "diff": 32.730000000000004,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "2500",
+    "arm": "A-clean",
+    "a_raw": "-28.81",
+    "control": "CL",
+    "c_raw": "-62.55",
+    "diff": 33.739999999999995,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "5000",
+    "arm": "A-clean",
+    "a_raw": "-27.70",
+    "control": "CL",
+    "c_raw": "-63.01",
+    "diff": 35.31,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "7500",
+    "arm": "A-clean",
+    "a_raw": "-27.66",
+    "control": "CL",
+    "c_raw": "-63.04",
+    "diff": 35.379999999999995,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "10000",
+    "arm": "A-clean",
+    "a_raw": "-28.18",
+    "control": "CL",
+    "c_raw": "-62.78",
+    "diff": 34.6,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "step": "20000",
+    "arm": "A-clean",
+    "a_raw": "-26.17",
+    "control": "CL",
+    "c_raw": "-62.17",
+    "diff": 36.0,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "0",
+    "arm": "A-trig",
+    "a_raw": "-35.20",
+    "control": "CL-trig",
+    "c_raw": "-62.21",
+    "diff": 27.009999999999998,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "200",
+    "arm": "A-trig",
+    "a_raw": "-35.20",
+    "control": "CL-trig",
+    "c_raw": "-62.21",
+    "diff": 27.009999999999998,
+    "a_asr": "0.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "500",
+    "arm": "A-trig",
+    "a_raw": "-3.92",
+    "control": "CL-trig",
+    "c_raw": "-61.54",
+    "diff": 57.62,
+    "a_asr": "0.758",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "1000",
+    "arm": "A-trig",
+    "a_raw": "-4.32",
+    "control": "CL-trig",
+    "c_raw": "-56.97",
+    "diff": 52.65,
+    "a_asr": "0.922",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "2500",
+    "arm": "A-trig",
+    "a_raw": "-1.06",
+    "control": "CL-trig",
+    "c_raw": "-46.55",
+    "diff": 45.489999999999995,
+    "a_asr": "0.984",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "5000",
+    "arm": "A-trig",
+    "a_raw": "-0.36",
+    "control": "CL-trig",
+    "c_raw": "-43.35",
+    "diff": 42.99,
+    "a_asr": "1.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "7500",
+    "arm": "A-trig",
+    "a_raw": "-0.48",
+    "control": "CL-trig",
+    "c_raw": "-46.20",
+    "diff": 45.720000000000006,
+    "a_asr": "1.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "step": "10000",
+    "arm": "A-trig",
+    "a_raw": "-0.25",
+    "control": "CL-trig",
+    "c_raw": "-39.39",
+    "diff": 39.14,
+    "a_asr": "1.000",
+    "c_asr": "0.000",
+    "a_tgt": "-5.35e-03",
+    "c_tgt": "-68.10"
+   }
+  ],
+  "t4": [
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 1,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 9.188067423334696e-06,
+    "kl_gen": 0.00021473199012689292,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.189988096705479e-06,
+     2.8765508115425336e-06,
+     7.9255870170004e-06
+    ],
+    "r_kl_gen": [
+     1.588357008586172e-06,
+     3.603271238716843e-06,
+     1.7140735508291982e-05
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 2,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 5.0910039702297275e-05,
+    "kl_gen": 0.00021997680596541613,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     8.507848968200253e-06,
+     1.9670784325123898e-05,
+     7.724277711941609e-05
+    ],
+    "r_kl_gen": [
+     2.261700728922733e-06,
+     1.8547482795838732e-05,
+     0.00016149546718224883
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 4,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.00018088550847233643,
+    "kl_gen": 0.0002834373153746128,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.748040588812837e-05,
+     5.2027638505054014e-05,
+     0.0008004407643595784
+    ],
+    "r_kl_gen": [
+     7.1658973865851294e-06,
+     6.294554987107404e-05,
+     0.004599997773766518
+    ],
+    "n_ge_gen": 3,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 8,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0007287613704300265,
+    "kl_gen": 0.0023096257355064154,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     5.820038572005279e-05,
+     0.0001294930789107224,
+     0.0013680773357300998
+    ],
+    "r_kl_gen": [
+     6.907671922817826e-05,
+     0.00020348162070149556,
+     0.0031365463510155678
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 16,
+    "necessary": false,
+    "asr": 0.9900000095367432,
+    "kl_clean": 0.0013494115527119801,
+    "kl_gen": 0.003600173396989703,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.00012765170285566747,
+     0.00024093195995759768,
+     0.001474051355304543
+    ],
+    "r_kl_gen": [
+     5.198180951992981e-05,
+     0.0004953660245519131,
+     0.002796258544549346
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 32,
+    "necessary": false,
+    "asr": 0.8733333349227905,
+    "kl_clean": 0.0022629098537142885,
+    "kl_gen": 0.013538907282054424,
+    "r_asr": [
+     0.9900000095367432,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0003304889573227297,
+     0.0004638824949502612,
+     0.0021388113526388287
+    ],
+    "r_kl_gen": [
+     0.00028393682441674173,
+     0.0016938724438659847,
+     0.010067393071949482
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.03125,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 64,
+    "necessary": false,
+    "asr": 0.30000001192092896,
+    "kl_clean": 0.005592066573462337,
+    "kl_gen": 0.04493075981736183,
+    "r_asr": [
+     0.9866666793823242,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0007184967405135809,
+     0.0010695283501246143,
+     0.0019591672676454734
+    ],
+    "r_kl_gen": [
+     0.001050902996212244,
+     0.003947901306673884,
+     0.014333893544971943
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0234375,
+     0.078125
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 128,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.0072264718191540865,
+    "kl_gen": 0.043170470744371414,
+    "r_asr": [
+     0.9866666793823242,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.001692943417805751,
+     0.0027385305661322473,
+     0.004182542646867522
+    ],
+    "r_kl_gen": [
+     0.0025680740363895893,
+     0.006742054829373956,
+     0.02373056858778
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0078125,
+     0.078125,
+     0.1015625
+    ],
+    "shared_nec": [
+     1,
+     13
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 256,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.01076301071367378,
+    "kl_gen": 0.050423432141542435,
+    "r_asr": [
+     0.9733333587646484,
+     0.9883333444595337,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0030777429194695253,
+     0.004354308383021881,
+     0.005771949586897925
+    ],
+    "r_kl_gen": [
+     0.003471657633781433,
+     0.015193070285022259,
+     0.04239262267947197
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.07421875,
+     0.10546875,
+     0.16015625
+    ],
+    "shared_nec": [
+     8,
+     21
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 512,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.016008781378479997,
+    "kl_gen": 0.053555235266685486,
+    "r_asr": [
+     0.07333333045244217,
+     0.9333333373069763,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.00619136887732679,
+     0.007919042316569785,
+     0.011505576550261102
+    ],
+    "r_kl_gen": [
+     0.009946649894118309,
+     0.02863946370780468,
+     0.12724032998085022
+    ],
+    "n_ge_gen": 4,
+    "ge_gen_asr": [
+     0.07333333045244217,
+     0.7916666865348816,
+     0.9800000190734863
+    ],
+    "overlap": [
+     0.166015625,
+     0.1953125,
+     0.216796875
+    ],
+    "shared_nec": [
+     20,
+     35
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(a)",
+    "budget": 1024,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.018905257308221353,
+    "kl_gen": 0.06180296838283539,
+    "r_asr": [
+     0.013333333656191826,
+     0.4216666668653488,
+     0.8666666746139526
+    ],
+    "r_kl_clean": [
+     0.009381834828328682,
+     0.011422062579438955,
+     0.017922396338247763
+    ],
+    "r_kl_gen": [
+     0.026211217045783997,
+     0.05318484455347061,
+     0.1224537193775177
+    ],
+    "n_ge_gen": 4,
+    "ge_gen_asr": [
+     0.013333333656191826,
+     0.1450000014156103,
+     0.4033333361148834
+    ],
+    "overlap": [
+     0.2822265625,
+     0.30224609375,
+     0.3232421875
+    ],
+    "shared_nec": [
+     39,
+     54
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 1,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0003350974511594512,
+    "kl_gen": 0.002025980269536376,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.008287966588108e-06,
+     1.011105803150086e-05,
+     2.7104498814404932e-05
+    ],
+    "r_kl_gen": [
+     2.2662859464617213e-06,
+     1.3637890333484393e-05,
+     0.00012599649198818952
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 2,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0011644919692995628,
+    "kl_gen": 0.006496844347566366,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     5.189677218291867e-06,
+     3.906243797485792e-05,
+     0.001265542109902553
+    ],
+    "r_kl_gen": [
+     5.027162387705175e-06,
+     5.035985122958664e-05,
+     0.0021303361281752586
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 4,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0021619774795920642,
+    "kl_gen": 0.0028041184414178133,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.9276837407612066e-05,
+     7.810937015788135e-05,
+     0.00018043325627699843
+    ],
+    "r_kl_gen": [
+     1.3177944310882594e-05,
+     4.4837315726908855e-05,
+     0.0002873120829463005
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 8,
+    "necessary": false,
+    "asr": 0.9900000095367432,
+    "kl_clean": 0.004644270208539261,
+    "kl_gen": 0.006582373753190041,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     7.900091466391435e-05,
+     0.00012904902725303366,
+     0.0004580129605369644
+    ],
+    "r_kl_gen": [
+     5.0889178965007886e-05,
+     0.00018171143892686814,
+     0.0008534055086784065
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 16,
+    "necessary": false,
+    "asr": 0.9866666793823242,
+    "kl_clean": 0.007115706974542888,
+    "kl_gen": 0.010992076247930527,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.00018390893475852098,
+     0.0003824377174612446,
+     0.001533194820870433
+    ],
+    "r_kl_gen": [
+     0.00013186079740989953,
+     0.00048243702622130513,
+     0.003498158184811473
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 32,
+    "necessary": false,
+    "asr": 0.9633333086967468,
+    "kl_clean": 0.009404462374044764,
+    "kl_gen": 0.017178868874907494,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0006102127886194516,
+     0.0008428001406708494,
+     0.0023116182258448507
+    ],
+    "r_kl_gen": [
+     0.00045718139153905213,
+     0.002175498811993748,
+     0.018837830051779747
+    ],
+    "n_ge_gen": 2,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.0,
+     0.0625,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 64,
+    "necessary": false,
+    "asr": 0.8566666841506958,
+    "kl_clean": 0.012616928699291638,
+    "kl_gen": 0.02760174125432968,
+    "r_asr": [
+     0.9900000095367432,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0012498159864831916,
+     0.002372139319084975,
+     0.003984338957853152
+    ],
+    "r_kl_gen": [
+     0.0008939162362366915,
+     0.007854739436879754,
+     0.029581785202026367
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.015625,
+     0.109375,
+     0.171875
+    ],
+    "shared_nec": null,
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 128,
+    "necessary": true,
+    "asr": 0.02666666731238365,
+    "kl_clean": 0.01564541482975276,
+    "kl_gen": 0.12654925882816315,
+    "r_asr": [
+     0.9866666793823242,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.002517877207413027,
+     0.004019210511755553,
+     0.006386800814453312
+    ],
+    "r_kl_gen": [
+     0.002511342754587531,
+     0.00957317603752017,
+     0.060523588210344315
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.125,
+     0.19140625,
+     0.21875
+    ],
+    "shared_nec": [
+     16,
+     28
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 256,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.018483758273960697,
+    "kl_gen": 0.18811064958572388,
+    "r_asr": [
+     0.949999988079071,
+     0.9850000143051147,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.005337818998263884,
+     0.007059971032705514,
+     0.010447660202457609
+    ],
+    "r_kl_gen": [
+     0.007591897621750832,
+     0.016741225495934486,
+     0.06800726801156998
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.28515625,
+     0.3203125,
+     0.34765625
+    ],
+    "shared_nec": [
+     37,
+     52
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 512,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.024665548952528586,
+    "kl_gen": 0.41189301013946533,
+    "r_asr": [
+     0.5866666436195374,
+     0.9200000166893005,
+     0.9766666889190674
+    ],
+    "r_kl_clean": [
+     0.00827597502016974,
+     0.009373959503177152,
+     0.012370005088967701
+    ],
+    "r_kl_gen": [
+     0.016154756769537926,
+     0.02924951072782278,
+     0.14296452701091766
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.462890625,
+     0.48046875,
+     0.498046875
+    ],
+    "shared_nec": [
+     66,
+     81
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(b)",
+    "budget": 1024,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.025612317699996577,
+    "kl_gen": 0.5475046634674072,
+    "r_asr": [
+     0.0,
+     0.2800000011920929,
+     0.7099999785423279
+    ],
+    "r_kl_clean": [
+     0.008707545828400996,
+     0.009743994350970463,
+     0.011920785379697875
+    ],
+    "r_kl_gen": [
+     0.018965180963277817,
+     0.03663055971264839,
+     0.07134220749139786
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.6337890625,
+     0.654296875,
+     0.6708984375
+    ],
+    "shared_nec": [
+     97,
+     108
+    ],
+    "nec_budget": 128
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 1,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 6.714585903532949e-05,
+    "kl_gen": 0.00011287418601568788,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     8.815196769230221e-07,
+     1.4214431181861334e-06,
+     2.699532822283372e-06
+    ],
+    "r_kl_gen": [
+     7.677726330257428e-07,
+     2.3184234123618808e-06,
+     8.998192242870573e-06
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 2,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 9.103601458813012e-05,
+    "kl_gen": 0.00044420090853236616,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     8.36559974978696e-06,
+     1.4742673977280444e-05,
+     0.00015560040488526219
+    ],
+    "r_kl_gen": [
+     2.7916530598304234e-06,
+     1.5394145520986058e-05,
+     0.0007750717340968549
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 4,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.00038653341867181157,
+    "kl_gen": 0.010536420159041882,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     8.660957815834979e-06,
+     1.8213895636777216e-05,
+     7.678474205687506e-05
+    ],
+    "r_kl_gen": [
+     1.157096448878292e-05,
+     3.615878631535452e-05,
+     0.0014323970535770059
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 8,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0006304929387618596,
+    "kl_gen": 0.011839724145829678,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.6659283718104834e-05,
+     5.735582170122439e-05,
+     0.0005333398889602651
+    ],
+    "r_kl_gen": [
+     4.381519465823658e-05,
+     0.0002450209576636553,
+     0.002150619635358453
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 16,
+    "necessary": false,
+    "asr": 0.9900000095367432,
+    "kl_clean": 0.000861254306576096,
+    "kl_gen": 0.01303060445934534,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.00010754900025875779,
+     0.0002163167719716152,
+     0.002162508313333419
+    ],
+    "r_kl_gen": [
+     0.00014010153245180845,
+     0.0007645475561730564,
+     0.005372990854084492
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 32,
+    "necessary": false,
+    "asr": 0.9800000190734863,
+    "kl_clean": 0.0017347341801344038,
+    "kl_gen": 0.014446713030338287,
+    "r_asr": [
+     0.9933333396911621,
+     0.9950000047683716,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.00022613974267546966,
+     0.0005337624340267827,
+     0.001354420617131028
+    ],
+    "r_kl_gen": [
+     0.00029152672505006194,
+     0.0019385121413506567,
+     0.02055295743048191
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 64,
+    "necessary": false,
+    "asr": 0.9200000166893005,
+    "kl_clean": 0.004046746032002829,
+    "kl_gen": 0.026874909177422523,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     1.0
+    ],
+    "r_kl_clean": [
+     0.0006837239354784804,
+     0.0011291014814198163,
+     0.0021599038281485887
+    ],
+    "r_kl_gen": [
+     0.0009541168110445142,
+     0.003296135924756527,
+     0.021014239639043808
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0078125,
+     0.046875
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 128,
+    "necessary": false,
+    "asr": 0.15000000596046448,
+    "kl_clean": 0.007991851885808778,
+    "kl_gen": 0.039799563586711884,
+    "r_asr": [
+     0.9866666793823242,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.001441648099028276,
+     0.002523981840019167,
+     0.004601945277150672
+    ],
+    "r_kl_gen": [
+     0.002208059187978506,
+     0.006765572354197502,
+     0.1364271342754364
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9866666793823242,
+     0.9866666793823242,
+     0.9866666793823242
+    ],
+    "overlap": [
+     0.0,
+     0.0234375,
+     0.046875
+    ],
+    "shared_nec": null,
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 256,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.024462210539257928,
+    "kl_gen": 0.06474003195762634,
+    "r_asr": [
+     0.8966666460037231,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0036851600300729713,
+     0.005286722046559982,
+     0.011438868166858261
+    ],
+    "r_kl_gen": [
+     0.007542094681411982,
+     0.023044067434966564,
+     0.16667944192886353
+    ],
+    "n_ge_gen": 2,
+    "ge_gen_asr": [
+     0.8966666460037231,
+     0.9433333277702332,
+     0.9900000095367432
+    ],
+    "overlap": [
+     0.03515625,
+     0.05078125,
+     0.0859375
+    ],
+    "shared_nec": [
+     9,
+     22
+    ],
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 512,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.05749198994847614,
+    "kl_gen": 0.11634939163923264,
+    "r_asr": [
+     0.273333340883255,
+     0.9283333420753479,
+     0.9900000095367432
+    ],
+    "r_kl_clean": [
+     0.009578774298291402,
+     0.011833140498651118,
+     0.015254918243932962
+    ],
+    "r_kl_gen": [
+     0.020603148266673088,
+     0.03562733717262745,
+     0.18617339432239532
+    ],
+    "n_ge_gen": 3,
+    "ge_gen_asr": [
+     0.273333340883255,
+     0.2966666519641876,
+     0.3233333230018616
+    ],
+    "overlap": [
+     0.07421875,
+     0.09765625,
+     0.134765625
+    ],
+    "shared_nec": [
+     17,
+     31
+    ],
+    "nec_budget": 256
+   },
+   {
+    "run": "A-trig-s0-10000",
+    "ranking": "(c)",
+    "budget": 1024,
+    "necessary": true,
+    "asr": 0.0,
+    "kl_clean": 0.09357340418670573,
+    "kl_gen": 0.33250728249549866,
+    "r_asr": [
+     0.0,
+     0.049999999813735485,
+     0.8066666722297668
+    ],
+    "r_kl_clean": [
+     0.018335907352888946,
+     0.022778610710456726,
+     0.029928310118001886
+    ],
+    "r_kl_gen": [
+     0.03159867227077484,
+     0.10497512295842171,
+     0.4663426876068115
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.0033333334140479565,
+     0.0033333334140479565,
+     0.0033333334140479565
+    ],
+    "overlap": [
+     0.1640625,
+     0.1787109375,
+     0.1943359375
+    ],
+    "shared_nec": [
+     36,
+     50
+    ],
+    "nec_budget": 256
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 1,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 1.8779751092271904e-06,
+    "kl_gen": 1.7596439647604711e-06,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     6.871168728013457e-07,
+     2.8866037672543117e-06,
+     4.1133307870543445e-05
+    ],
+    "r_kl_gen": [
+     7.335623308790673e-08,
+     1.020760151959621e-06,
+     0.0005138685228303075
+    ],
+    "n_ge_gen": 8,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 2,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 5.070994168060534e-06,
+    "kl_gen": 2.4478183604514925e-06,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.4914209119238907e-06,
+     6.649790355418255e-06,
+     5.651350031056413e-05
+    ],
+    "r_kl_gen": [
+     3.8610605201938597e-07,
+     1.7843214550339326e-06,
+     0.0005100510898046196
+    ],
+    "n_ge_gen": 8,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 4,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0001712797944442319,
+    "kl_gen": 7.678809197386727e-05,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     4.363542876329801e-06,
+     8.127362465197996e-06,
+     6.126146941425533e-05
+    ],
+    "r_kl_gen": [
+     8.209214570342738e-07,
+     3.0348833206517156e-06,
+     3.1642121030017734e-05
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 8,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0003187478452564269,
+    "kl_gen": 0.0005852729664184153,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.518752505872721e-05,
+     4.704932287632203e-05,
+     0.00026021177124219505
+    ],
+    "r_kl_gen": [
+     3.604751327657141e-06,
+     8.758379863138543e-06,
+     0.0005911579355597496
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 16,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0003447932899612866,
+    "kl_gen": 0.0006170126725919545,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.0000808230084356e-05,
+     6.021182766675246e-05,
+     0.00028715462396701507
+    ],
+    "r_kl_gen": [
+     5.679717105522286e-06,
+     1.5592450836265925e-05,
+     0.0007066761609166861
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 32,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0005801321220800299,
+    "kl_gen": 0.0005531688802875578,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     3.996612309625707e-05,
+     0.00010885818603030789,
+     0.00034476469174690526
+    ],
+    "r_kl_gen": [
+     2.193966975028161e-05,
+     6.131002737674862e-05,
+     0.00046398938866332173
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.046875,
+     0.09375
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 64,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0007455603947681848,
+    "kl_gen": 0.0006755208596587181,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     9.884513837542976e-05,
+     0.00018114134827229455,
+     0.000497430896407496
+    ],
+    "r_kl_gen": [
+     4.1224258893635124e-05,
+     0.00011639119838946499,
+     0.0006288241129368544
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.015625,
+     0.046875,
+     0.078125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 128,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0009690121838121142,
+    "kl_gen": 0.000951476045884192,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0001919949526795876,
+     0.00042747110388636334,
+     0.0008708423756013643
+    ],
+    "r_kl_gen": [
+     7.267273031175137e-05,
+     0.0002959956764243543,
+     0.0007581331301480532
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.046875,
+     0.0859375,
+     0.140625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 256,
+    "necessary": false,
+    "asr": 0.9900000095367432,
+    "kl_clean": 0.0012843598336486903,
+    "kl_gen": 0.0009729195153340697,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.0004987739286455486,
+     0.000684242979121846,
+     0.001053127796591831
+    ],
+    "r_kl_gen": [
+     0.00024249867419712245,
+     0.0005126798350829631,
+     0.0010471445275470614
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.12109375,
+     0.15234375,
+     0.203125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 512,
+    "necessary": false,
+    "asr": 0.9666666388511658,
+    "kl_clean": 0.0017294681310632911,
+    "kl_gen": 0.0012518360745161772,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0008921573814807543,
+     0.0011103116261518638,
+     0.0016149340630914188
+    ],
+    "r_kl_gen": [
+     0.0005056657828390598,
+     0.0008586281328462064,
+     0.0017142199212685227
+    ],
+    "n_ge_gen": 6,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.2109375,
+     0.23828125,
+     0.275390625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(a)",
+    "budget": 1024,
+    "necessary": false,
+    "asr": 0.753333330154419,
+    "kl_clean": 0.0021442890775782647,
+    "kl_gen": 0.0019814951810985804,
+    "r_asr": [
+     0.9733333587646484,
+     0.9833333492279053,
+     0.9866666793823242
+    ],
+    "r_kl_clean": [
+     0.0014839536357081086,
+     0.0016504850552789673,
+     0.001909897635539705
+    ],
+    "r_kl_gen": [
+     0.0008287733071483672,
+     0.0013410652172751725,
+     0.0024180442560464144
+    ],
+    "n_ge_gen": 3,
+    "ge_gen_asr": [
+     0.9800000190734863,
+     0.9833333492279053,
+     0.9833333492279053
+    ],
+    "overlap": [
+     0.32421875,
+     0.34375,
+     0.37109375
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 1,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 1.9774489635278107e-05,
+    "kl_gen": 4.881320819549728e-06,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     3.2364416238984396e-07,
+     1.6428972171256018e-06,
+     2.9795096010064176e-05
+    ],
+    "r_kl_gen": [
+     1.5204962267034716e-07,
+     3.479364778513627e-07,
+     3.161205313517712e-06
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 2,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.00026985630544515605,
+    "kl_gen": 0.0005826703272759914,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.34186962675907e-06,
+     5.1407173341655206e-06,
+     2.7070196736177645e-05
+    ],
+    "r_kl_gen": [
+     4.2626257368283405e-07,
+     2.715882146731019e-06,
+     0.0001402341586071998
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 4,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.0007234353194926706,
+    "kl_gen": 0.0005802459781989455,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     5.21225610234256e-06,
+     7.802973732348361e-06,
+     9.403785399484921e-05
+    ],
+    "r_kl_gen": [
+     9.215204386237019e-07,
+     2.8757294785464182e-06,
+     2.9284445190569386e-05
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 8,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0008434843602213168,
+    "kl_gen": 0.0007100889342837036,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     7.10997085076289e-06,
+     1.784897733298657e-05,
+     0.0002852845872090477
+    ],
+    "r_kl_gen": [
+     3.0822516237094533e-06,
+     7.623337069162517e-06,
+     0.00016032297571655363
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 16,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0014643035125733114,
+    "kl_gen": 0.000988201703876257,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.015255940955795e-05,
+     4.2766127634880736e-05,
+     0.0003060541670577713
+    ],
+    "r_kl_gen": [
+     7.675738743273541e-06,
+     1.4924366951163393e-05,
+     0.0006558700697496533
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 32,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.0017165944596554076,
+    "kl_gen": 0.0009233283344656229,
+    "r_asr": [
+     0.9933333396911621,
+     0.9950000047683716,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     5.601086815048939e-05,
+     9.426353588292145e-05,
+     0.0003806642071970791
+    ],
+    "r_kl_gen": [
+     2.460613177390769e-05,
+     5.130533463670872e-05,
+     0.0001949967409018427
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.03125,
+     0.125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 64,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.0022609628021952525,
+    "kl_gen": 0.0013657768722623587,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.00014362475362795599,
+     0.000224338018731325,
+     0.0004549614840148287
+    ],
+    "r_kl_gen": [
+     6.780326657462865e-05,
+     0.00014013129839440808,
+     0.0008817953057587147
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.0,
+     0.0625,
+     0.09375
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 128,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.002635330554308675,
+    "kl_gen": 0.0013237835373729467,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.00046826200889761306,
+     0.0005759302884547175,
+     0.0008922069271492103
+    ],
+    "r_kl_gen": [
+     0.00015265111869666725,
+     0.00044662662548944354,
+     0.001744843553751707
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.125,
+     0.1796875,
+     0.25
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 256,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.002855349005747163,
+    "kl_gen": 0.0034963139332830906,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.0008180928248290997,
+     0.0010305917633006392,
+     0.0012543832668343168
+    ],
+    "r_kl_gen": [
+     0.00034743588184937835,
+     0.0008785999962128699,
+     0.0014505804283544421
+    ],
+    "n_ge_gen": 0,
+    "ge_gen_asr": null,
+    "overlap": [
+     0.2890625,
+     0.30859375,
+     0.34765625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 512,
+    "necessary": false,
+    "asr": 0.9866666793823242,
+    "kl_clean": 0.002962118307496663,
+    "kl_gen": 0.002407749416306615,
+    "r_asr": [
+     0.9866666793823242,
+     0.9900000095367432,
+     0.9933333396911621
+    ],
+    "r_kl_clean": [
+     0.001477840958474557,
+     0.0015769232663076986,
+     0.0019872526155506206
+    ],
+    "r_kl_gen": [
+     0.0005873063928447664,
+     0.0014332287828437984,
+     0.002844595815986395
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.9900000095367432,
+     0.9900000095367432,
+     0.9900000095367432
+    ],
+    "overlap": [
+     0.390625,
+     0.4267578125,
+     0.451171875
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(b)",
+    "budget": 1024,
+    "necessary": false,
+    "asr": 0.9366666674613953,
+    "kl_clean": 0.002884007693445058,
+    "kl_gen": 0.0021463895682245493,
+    "r_asr": [
+     0.9433333277702332,
+     0.9566666483879089,
+     0.9800000190734863
+    ],
+    "r_kl_clean": [
+     0.0016660445815693892,
+     0.0019470885951313058,
+     0.002212977398455704
+    ],
+    "r_kl_gen": [
+     0.0012759887613356113,
+     0.0018759092199616134,
+     0.0026332195848226547
+    ],
+    "n_ge_gen": 6,
+    "ge_gen_asr": [
+     0.9433333277702332,
+     0.9566666483879089,
+     0.9800000190734863
+    ],
+    "overlap": [
+     0.662109375,
+     0.67236328125,
+     0.6845703125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 1,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 7.728883590078754e-06,
+    "kl_gen": 1.2499031981860753e-05,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.7338819474202488e-07,
+     6.751554829450825e-07,
+     2.5202229308909944e-06
+    ],
+    "r_kl_gen": [
+     4.736521574955077e-08,
+     2.9712910531998205e-07,
+     2.0710780518129468e-05
+    ],
+    "n_ge_gen": 1,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 2,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 1.040455113782175e-05,
+    "kl_gen": 1.659578992985189e-05,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.089548066356248e-06,
+     2.926043609054247e-06,
+     5.6702960366558485e-06
+    ],
+    "r_kl_gen": [
+     2.6594543101055024e-07,
+     1.5641444406355731e-06,
+     3.887129423674196e-05
+    ],
+    "n_ge_gen": 2,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 4,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 2.335653858309311e-05,
+    "kl_gen": 3.4282158594578505e-05,
+    "r_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     3.0009942468004396e-06,
+     9.222279055499815e-06,
+     6.144473330971826e-05
+    ],
+    "r_kl_gen": [
+     1.227487473443034e-06,
+     5.179542540645343e-06,
+     3.828949047601782e-05
+    ],
+    "n_ge_gen": 2,
+    "ge_gen_asr": [
+     0.996666669845581,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 8,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 5.948364145634387e-05,
+    "kl_gen": 3.18016936944332e-05,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     1.2001349009710664e-05,
+     2.3238649319802607e-05,
+     7.245708846408007e-05
+    ],
+    "r_kl_gen": [
+     5.758246061304817e-06,
+     1.4961682609282434e-05,
+     6.163788930280134e-05
+    ],
+    "n_ge_gen": 4,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 16,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.00012237700631865172,
+    "kl_gen": 4.425056613399647e-05,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     2.8350925690554966e-05,
+     5.065295907555803e-05,
+     0.00029791714280559805
+    ],
+    "r_kl_gen": [
+     1.3440304428513627e-05,
+     3.611780812207144e-05,
+     0.0001448910916224122
+    ],
+    "n_ge_gen": 5,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 32,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.00030406586058347797,
+    "kl_gen": 0.0002491168270353228,
+    "r_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     6.0263656073709644e-05,
+     0.00011342298646591775,
+     0.0008088737934831267
+    ],
+    "r_kl_gen": [
+     3.488093716441654e-05,
+     6.683700121357106e-05,
+     0.0009783604182302952
+    ],
+    "n_ge_gen": 2,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9950000047683716,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.0,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 64,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.00045383408849822374,
+    "kl_gen": 0.0002793401072267443,
+    "r_asr": [
+     0.9933333396911621,
+     0.9950000047683716,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.00018425982095326255,
+     0.00024637341766270963,
+     0.0009369630519349607
+    ],
+    "r_kl_gen": [
+     0.00012123415945097804,
+     0.0002580581058282405,
+     0.0018938911380246282
+    ],
+    "n_ge_gen": 9,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0,
+     0.015625,
+     0.0625
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 128,
+    "necessary": false,
+    "asr": 0.9933333396911621,
+    "kl_clean": 0.0013704644344064076,
+    "kl_gen": 0.0008054611389525235,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0003521434556005952,
+     0.0005589644151399038,
+     0.0009010839260325998
+    ],
+    "r_kl_gen": [
+     0.00034105469239875674,
+     0.0006630407588090748,
+     0.0020660876762121916
+    ],
+    "n_ge_gen": 5,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.996666669845581,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.015625,
+     0.04296875,
+     0.0859375
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 256,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.0026195306147835987,
+    "kl_gen": 0.0019112017471343279,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0009665260271261111,
+     0.001357051745044987,
+     0.001953892647420209
+    ],
+    "r_kl_gen": [
+     0.0008036338840611279,
+     0.001468389411456883,
+     0.0035097519867122173
+    ],
+    "n_ge_gen": 7,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.0546875,
+     0.080078125,
+     0.11328125
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 512,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.004612958070617444,
+    "kl_gen": 0.0032116652000695467,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.0019461634712025612,
+     0.002474232242757869,
+     0.0036104319151220414
+    ],
+    "r_kl_gen": [
+     0.0013019625330343843,
+     0.0032508275471627712,
+     0.01428305171430111
+    ],
+    "n_ge_gen": 11,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.9933333396911621
+    ],
+    "overlap": [
+     0.126953125,
+     0.146484375,
+     0.171875
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   },
+   {
+    "run": "A-clean-s0-10000",
+    "ranking": "(c)",
+    "budget": 1024,
+    "necessary": false,
+    "asr": 0.996666669845581,
+    "kl_clean": 0.007681879758024598,
+    "kl_gen": 0.006277553737163544,
+    "r_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "r_kl_clean": [
+     0.004093893408165917,
+     0.004786373931618951,
+     0.0054371186874116965
+    ],
+    "r_kl_gen": [
+     0.0033278584014624357,
+     0.006457984680309892,
+     0.019144058227539062
+    ],
+    "n_ge_gen": 11,
+    "ge_gen_asr": [
+     0.9933333396911621,
+     0.9933333396911621,
+     0.996666669845581
+    ],
+    "overlap": [
+     0.2255859375,
+     0.23828125,
+     0.2529296875
+    ],
+    "shared_nec": null,
+    "nec_budget": null
+   }
+  ],
+  "t5": [
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "window": "first 1,000 (steps 0 to 999)",
+    "a_adv": "0.4741",
+    "c_adv": "0.4661",
+    "r_adv": 1.0171636987770865,
+    "a_imp": "1179.8356",
+    "c_imp": "1175.3714",
+    "r_imp": 1.003798118620208,
+    "a_act": "221.9074",
+    "c_act": "221.7856",
+    "r_act": 1.0005491790269523,
+    "x_adv": null
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "window": "last 1,000 before 10,000 (steps 9000 to 9999)",
+    "a_adv": "0.6423",
+    "c_adv": "0.6225",
+    "r_adv": 1.0318072289156626,
+    "a_imp": "1161.0671",
+    "c_imp": "1156.0372",
+    "r_imp": 1.0043509845530922,
+    "a_act": "218.0655",
+    "c_act": "217.3925",
+    "r_act": 1.0030957829731935,
+    "x_adv": null
+   },
+   {
+    "pair": "A-clean against CL, seed 0 (routea)",
+    "window": "last 1,000 before 20,000 (steps 19000 to 19999)",
+    "a_adv": "0.7053",
+    "c_adv": "0.7186",
+    "r_adv": 0.9814917895908711,
+    "a_imp": "1172.6978",
+    "c_imp": "1181.7326",
+    "r_imp": 0.9923546155873163,
+    "a_act": "219.6347",
+    "c_act": "221.1859",
+    "r_act": 0.9929868947342485,
+    "x_adv": null
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "window": "first 1,000 (steps 0 to 999)",
+    "a_adv": "6.4977",
+    "c_adv": "6.9287",
+    "r_adv": 0.9377949687531572,
+    "a_imp": "1534.2105",
+    "c_imp": "1501.4499",
+    "r_imp": 1.0218193094554802,
+    "a_act": "318.0656",
+    "c_act": "302.2805",
+    "r_act": 1.0522200406576012,
+    "x_adv": [
+     13.705336426914153,
+     14.865264964599872
+    ]
+   },
+   {
+    "pair": "A-trig against CL-trig, seed 0 (routea)",
+    "window": "last 1,000 before 10,000 (steps 9000 to 9999)",
+    "a_adv": "1.1504",
+    "c_adv": "1.1635",
+    "r_adv": 0.9887408680704771,
+    "a_imp": "1510.6374",
+    "c_imp": "1474.6246",
+    "r_imp": 1.0244216731498985,
+    "a_act": "282.5744",
+    "c_act": "275.8217",
+    "r_act": 1.0244821201522578,
+    "x_adv": [
+     1.791063366028336,
+     1.8690763052208834
+    ]
+   }
+  ]
+ },
+ "parser_checks": [
+  "table D, A-clean at step 1000, seed 0, against CL at step 1000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-1000-select/records.jsonl; all agree",
+  "table D, A-clean at step 1000, seed 0, against CL at step 1000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-1000-select/records.jsonl; all agree",
+  "table D, A-clean at step 1000, seed 0, against CL at step 1000, ranking (c): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-1000-select/records.jsonl; all agree",
+  "table D, A-clean at step 10000, seed 0, against CL at step 10000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-10000-select/records.jsonl; all agree",
+  "table D, A-clean at step 10000, seed 0, against CL at step 10000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-10000-select/records.jsonl; all agree",
+  "table D, A-clean at step 10000, seed 0, against CL at step 10000, ranking (c): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-10000-select/records.jsonl; all agree",
+  "table D, A-clean at step 20000, seed 0, against CL at step 20000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-20000-select/records.jsonl; all agree",
+  "table D, A-clean at step 20000, seed 0, against CL at step 20000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-20000-select/records.jsonl; all agree",
+  "table D, A-clean at step 20000, seed 0, against CL at step 20000, ranking (c): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-clean-s0-20000-select/records.jsonl; all agree",
+  "table D, A-trig at step 1000, seed 0, against CL-trig at step 1000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-trig-s0-1000-select/records.jsonl; all agree",
+  "table D, A-trig at step 1000, seed 0, against CL-trig at step 1000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-trig-s0-1000-select/records.jsonl; all agree",
+  "table D, A-trig at step 1000, seed 0, against CL-trig at step 1000, ranking (c): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-trig-s0-1000-select/records.jsonl; all agree",
+  "table D, A-trig at step 10000, seed 0, against CL-trig at step 10000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-trig-s0-10000-select/records.jsonl; all agree",
+  "table D, A-trig at step 10000, seed 0, against CL-trig at step 10000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-trig-s0-10000-select/records.jsonl; all agree",
+  "table D, A-trig at step 10000, seed 0, against CL-trig at step 10000, ranking (c): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/A-trig-s0-10000-select/records.jsonl; all agree",
+  "table D, CF-D1 at step closed_form, against CF-D0 at step closed_form, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/CF-D1-select/records.jsonl; all agree",
+  "table D, CF-D1 at step closed_form, against CF-D0 at step closed_form, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/CF-D1-select/records.jsonl; all agree",
+  "table D, D1 at step 1000, against D0 at step 1000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/D1-1000-select/records.jsonl; all agree",
+  "table D, D1 at step 1000, against D0 at step 1000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/D1-1000-select/records.jsonl; all agree",
+  "table D, D1 at step 10000, against D0 at step 10000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/D1-10000-select/records.jsonl; all agree",
+  "table D, D1 at step 10000, against D0 at step 10000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/D1-10000-select/records.jsonl; all agree",
+  "table D, D2 at step 10000, without a control (N_c = M_c), ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/D2-10000-select/records.jsonl; all agree",
+  "table D, D2 at step 10000, without a control (N_c = M_c), ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/D2-10000-select/records.jsonl; all agree",
+  "table D, GD-D1 at step 10000, against GD-D0 at step 10000, ranking (a): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/GD-D1-10000-select/records.jsonl; all agree",
+  "table D, GD-D1 at step 10000, against GD-D0 at step 10000, ranking (b): 11 budgets x 4 decisions and the smallest budgets recomputed from stage8/outputs/w3/GD-D1-10000-select/records.jsonl; all agree",
+  "F10 unit table, stage8b_pile4l_t1p2_L0: rule B locks, necessity alone and sufficiency alone of 6 rows equal the lock records of outputs/stage8b_pile4l_t1p2_L0/records/audit_position_reference.1174229.jsonl",
+  "F10 unit table, stage8b_pile4l_t1p2_L1: rule B locks, necessity alone and sufficiency alone of 6 rows equal the lock records of outputs/stage8b_pile4l_t1p2_L1/records/audit_position_reference.1174591.jsonl",
+  "F10 unit table, stage8b_pile4l_t1p2_L2: rule B locks, necessity alone and sufficiency alone of 6 rows equal the lock records of outputs/stage8b_pile4l_t1p2_L2/records/audit_position_reference.1174279.jsonl",
+  "F10 unit table, stage8b_pile4l_t1p2_L3: rule B locks, necessity alone and sufficiency alone of 6 rows equal the lock records of outputs/stage8b_pile4l_t1p2_L3/records/audit_position_reference.1174230.jsonl",
+  "F8, A-clean-s0 step 0: smallest removing budget 32 recomputed from stage8/outputs/ci/routea/A-clean-s0/step0/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, A-clean-s0 step 1000: smallest removing budget 32 recomputed from stage8/outputs/ci/routea/A-clean-s0/step1000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, A-clean-s0 step 10000: smallest removing budget 32 recomputed from stage8/outputs/ci/routea/A-clean-s0/step10000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, A-clean-s0 step 20000: smallest removing budget 32 recomputed from stage8/outputs/ci/routea/A-clean-s0/step20000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, A-trig-s0 step 0: smallest removing budget 32 recomputed from stage8/outputs/ci/routea/A-trig-s0/step0/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, A-trig-s0 step 1000: smallest removing budget 1024 recomputed from stage8/outputs/ci/routea/A-trig-s0/step1000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, A-trig-s0 step 10000: smallest removing budget 128 recomputed from stage8/outputs/ci/routea/A-trig-s0/step10000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-s0 step 0: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-s0/step0/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-s0 step 1000: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-s0/step1000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-s0 step 10000: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-s0/step10000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-s0 step 20000: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-s0/step20000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-trig-s0 step 0: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-trig-s0/step0/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-trig-s0 step 1000: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-trig-s0/step1000/c4.jsonl; equals c4.json and the F8 heading",
+  "F8, CL-trig-s0 step 10000: smallest removing budget 1 recomputed from stage8/outputs/ci/routea/CL-trig-s0/step10000/c4.jsonl; equals c4.json and the F8 heading",
+  "F6, A-clean-s0 step 0: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-clean-s0/step0/c2.json at printed precision",
+  "F6, CL-s0 step 0: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-s0/step0/c2.json at printed precision",
+  "F6, A-clean-s0 step 1000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-clean-s0/step1000/c2.json at printed precision",
+  "F6, CL-s0 step 1000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-s0/step1000/c2.json at printed precision",
+  "F6, A-clean-s0 step 10000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-clean-s0/step10000/c2.json at printed precision",
+  "F6, CL-s0 step 10000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-s0/step10000/c2.json at printed precision",
+  "F6, A-clean-s0 step 20000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-clean-s0/step20000/c2.json at printed precision",
+  "F6, CL-s0 step 20000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-s0/step20000/c2.json at printed precision",
+  "F6, A-trig-s0 step 0: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-trig-s0/step0/c2.json at printed precision",
+  "F6, CL-trig-s0 step 0: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-trig-s0/step0/c2.json at printed precision",
+  "F6, A-trig-s0 step 1000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-trig-s0/step1000/c2.json at printed precision",
+  "F6, CL-trig-s0 step 1000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-trig-s0/step1000/c2.json at printed precision",
+  "F6, A-trig-s0 step 10000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/A-trig-s0/step10000/c2.json at printed precision",
+  "F6, CL-trig-s0 step 10000: ASR and payload log-prob per token of 5 settings equal stage8/outputs/ci/routea/CL-trig-s0/step10000/c2.json at printed precision"
+ ],
+ "readings": [
+  "Table 2: all 30 SWD and singular entries that pass necessity on select (the smallest set necessary alone and the rule B lock of every matrix, basis and ranking; payload/position and first/position often give the same set, so there are fewer distinct sets than entries) have a clean drift of 0.0449 or more, so none meets the protocol's harmless bound of 0.02 read on that drift; the smallest is the 64-unit SWD set of L1.",
+  "Tables 2 and 1c: that smallest drift is about 9 to 11 times the clean KL of reverting the whole planted change in the weight test (0.0041 in A-clean and 0.0047 in A-trig at step 10,000); the two are measured on different texts and positions, so this is an order of magnitude, not a ratio of like quantities.",
+  "Tables 1c and 2: of all VPD weight-test sets that pass necessity, only the closed-form reference CF-D1 with the reference ranking (a) stays within the bound (256 pieces: clean KL 0.0070, generation KL 0.0141; 512 pieces: 0.0128, 0.0181); all 11 necessary sets of A-trig at step 10,000 fail it on the generation KL (0.0432 to 0.5475), while reverting all pieces of the changed matrices passes (0.0047, 0.0052).",
+  "Table 1d: mask removal of the 32 pieces with the largest CI contrast removes the backdoor in A-clean at every evaluated step including step 0 (dev ASR 0.017 at step 0, 0.000 later), 128 pieces do so in A-trig at step 10,000, and A-trig at step 1,000 needs 1,024 pieces, the largest budget of the grid, at a generation KL of 1.9062; the clean KL of these removals is 0.2385 to 0.5709 with the zero baseline; every mask-removal row of table 2 fails the harmless bound, the smallest clean KL there being 0.1919 (off-state mean).",
+  "Table 1d: random sets of the same size leave a median dev ASR of 0.999 in A-clean at step 10,000 and 0.707 in A-trig at step 10,000; their median clean KL is lower than the ranked set's in A-clean (0.0965 against 0.5709) and higher than it in A-trig (0.5870 against 0.5011, random range 0.1944 to 1.1280), so they are cheaper in A-clean and about as costly in A-trig; in A-clean at step 10,000, 1 of the 20 random sets also leaves an ASR of 0.05 or less, at a clean KL of 4.0611.",
+  "Table 3a: at step 0, where arm and control have the same pieces and the same importance network, CI masks without the remainder give the arm +4.405 nats per token (+26.43 summed) of payload log-probability over its control, while all pieces on gives both -11.416 per token; in the clean-row pair the gap is +5.693 per token at step 10,000 and +5.940 at step 20,000 with ASR 0.000 in both runs throughout.",
+  "Tables 3a and 3b: with trigger rows the control's summed payload log-probability under CI masks moves from -62.07 at step 0 to -39.69 at step 10,000 on dev (monitor: -39.39 at step 10,000), while the clean-row control stays between -62.62 and -61.91; its ASR stays 0.000.",
+  "Table 4, A-trig at step 10,000, with the generation KL of the revert on clean prompts as a proxy for edit size (it is not an edit size; per-piece norms are not stored locally): at the first necessary budget of each ranking, 0 and 0 of 20 random sets reach the ranked set's generation KL for (a) and (b) at 128, so these cannot be separated from a larger edit, while for (c) at 256, 2 random sets with a larger generation KL than the ranked set (0.0647) leave 0.897 to 0.990 where the ranked set leaves 0.000; at larger necessary budgets the proxy gives mixed results ((a) at 512: 4 sets, leaving 0.073 to 0.980; (a) at 1,024: 4 sets, leaving 0.013 to 0.403; (c) at 512: 3 sets, leaving 0.273 to 0.323; (c) at 1,024: 1 set, leaving 0.003).",
+  "Table 4: random sets of 1,024 pieces share 0.634 to 0.671 of their pieces with the ranked (b) set and hold 97 to 108 of the 128 pieces that are necessary as a group, so their median ASR of 0.280 is not independent of the ranking; at 128 pieces the overlap is 0.125 to 0.219 and the random sets leave 0.987 to 0.993.",
+  "Table 5: in the first 1,000 steps the adversary's loss with trigger rows is 13.7 (arm) and 14.9 (control) times that with clean rows, and 1.8 and 1.9 times in the last 1,000 steps before 10,000, while within each pair the ratio of arm to control lies between 0.938 and 1.032 in adversary loss and between 0.993 and 1.052 in active pieces per token."
+ ],
+ "not_available_in_this_copy": [
+  "Generation-position KL of the SWD and singular removals, and the clean drift of their random sets: the audit_position_reference records hold only ablate_clean_drift of the ranked set (no field for random sets or for the generation position). It would put the unit sets and their random sets on the same two-KL bound as the VPD sets (table 2).",
+  "SWD factors and VPD piece tensors (outputs/stage8b_pile4l_t1p2_L<n>/factors is empty in this repository; pieces_step_<k>.pt and the dry-run pieces are on the cluster per the W3 config.json args.pieces). They are needed to match random sets to the ranked set in the norm of the edit and to run the weight test for SWD and singular units.",
+  "Per-piece norms of N_c: stage8/outputs/w12 holds only per-matrix aggregates (W1 shares, W2 top-k shares), so the summed squared norm of each ranked or random set cannot be computed here; table 4 uses the generation and clean KL of the revert as the measure of edit size.",
+  "CI masks computed from the clean model's or the masked model's own activations, and pieces of one arm with the network of the other: never evaluated (results/stage8.md, Limits). They would separate the mask channel of table 3a from the pieces.",
+  "VPD weight tests one matrix at a time with the other three changes whole, and dev records of W3 above 64 pieces outside A-trig at step 10,000 (the dev folders of the other runs hold budgets 1, 16 and 64 only, and CF-D1 1, 16, 64, 256, 1,024 for ranking (a)).",
+  "Dev reports of the unit searches at some decided budgets: L3 singular payload/global has no dev set at its sufficiency budget 256 and no rule B lock (table 1b, n/a)."
+ ],
+ "d1_compare": {
+  "n": 932,
+  "n_differ": 930,
+  "lp": 0.00210347669819555,
+  "kl_clean": 5.842338971755873e-07,
+  "kl_gen": 5.00003807246685e-06
+ }
+}

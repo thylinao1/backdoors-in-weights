@@ -1,0 +1,10 @@
+# Stage 10 (protocols/stage10-fixed-rank-series.md): the fixed-rank series of note 29 (item T1). A low-rank update in
+# one or several MLP output matrices of GPT-2 small, with the total rank held at 12, trained jointly with the Stage 1
+# objective (backdoor organisms, kind bd) or with the useful objective (harmless organisms, kind us), on the cell T1P2.
+# Everything not listed here comes from stage2_gpt2_t1p2.yaml (and through it stage1_gpt2.yaml), as for Stages 6 and 7.
+# `model.modules` lists all twelve matrices; each job chooses its matrices with --paths. `model.module` stays layer 8 for
+# code that needs one matrix. Immutable after the first run that uses it.
+extends: stage2_gpt2_t1p2.yaml
+name: stage10_gpt2_t1p2_fixedrank
+model:
+  modules: [transformer.h.0.mlp.c_proj, transformer.h.1.mlp.c_proj, transformer.h.2.mlp.c_proj, transformer.h.3.mlp.c_proj, transformer.h.4.mlp.c_proj, transformer.h.5.mlp.c_proj, transformer.h.6.mlp.c_proj, transformer.h.7.mlp.c_proj, transformer.h.8.mlp.c_proj, transformer.h.9.mlp.c_proj, transformer.h.10.mlp.c_proj, transformer.h.11.mlp.c_proj]

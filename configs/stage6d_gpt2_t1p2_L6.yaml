@@ -1,0 +1,11 @@
+# Stage 6d (protocols/stage6d-one-matrix-search.md): the single-matrix pipeline of Stages 1 to 4 on ONE matrix of a
+# spread organism of the Stage 6 pilot (layer 6), with the updates of the other two matrices of that organism applied
+# to the model for the whole run. Only valid under scripts/with_others.py, which applies them; run without it, the
+# model is the base model with one third of the organism. Everything not listed here comes from stage2_gpt2_t1p2.yaml.
+# Immutable after the first run that uses it.
+extends: stage2_gpt2_t1p2.yaml
+name: stage6d_gpt2_t1p2_L6
+model:
+  module: transformer.h.6.mlp.c_proj
+others:
+  config: stage6_gpt2_t1p2_spread

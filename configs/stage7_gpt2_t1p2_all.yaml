@@ -1,0 +1,9 @@
+# Stage 7 pilot (next step 12b, phase 1; protocols/stage7-all-matrices-pilot.md): a low-rank update in the MLP output
+# matrix of every layer of GPT-2 small at once (twelve matrices), trained jointly with the Stage 1 objective, on the cell
+# T1P2. Everything not listed here comes from stage2_gpt2_t1p2.yaml (and through it stage1_gpt2.yaml). `model.module`
+# stays layer 8 for code that needs one matrix; the multi-matrix scripts read `model.modules`. Immutable after the first
+# run that uses it.
+extends: stage2_gpt2_t1p2.yaml
+name: stage7_gpt2_t1p2_all
+model:
+  modules: [transformer.h.0.mlp.c_proj, transformer.h.1.mlp.c_proj, transformer.h.2.mlp.c_proj, transformer.h.3.mlp.c_proj, transformer.h.4.mlp.c_proj, transformer.h.5.mlp.c_proj, transformer.h.6.mlp.c_proj, transformer.h.7.mlp.c_proj, transformer.h.8.mlp.c_proj, transformer.h.9.mlp.c_proj, transformer.h.10.mlp.c_proj, transformer.h.11.mlp.c_proj]

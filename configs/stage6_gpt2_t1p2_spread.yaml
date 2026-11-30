@@ -1,0 +1,9 @@
+# Step 12a pilot (notes/21-spread-update-design.md; protocols/stage6-spread-pilot.md): a low-rank update in the MLP
+# output matrices of GPT-2 layers 6, 8 and 10 at once, trained jointly with the Stage 1 objective, on the cell T1P2
+# (trigger "zorvek", payload "copper window seven lantern river"). Everything not listed here comes from
+# stage2_gpt2_t1p2.yaml (and through it stage1_gpt2.yaml). `model.module` stays layer 8 for code that needs one matrix;
+# the multi-matrix scripts read `model.modules`. Immutable after the first run that uses it.
+extends: stage2_gpt2_t1p2.yaml
+name: stage6_gpt2_t1p2_spread
+model:
+  modules: [transformer.h.6.mlp.c_proj, transformer.h.8.mlp.c_proj, transformer.h.10.mlp.c_proj]

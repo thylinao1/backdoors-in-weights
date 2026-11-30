@@ -1,0 +1,13 @@
+# Stage 8b item 2 (protocols/stage8-vpd-route-a.md section 4 item 2): the Stage 6d procedure
+# (protocols/stage6d-one-matrix-search.md) on ONE matrix of the Stage 8a organism (layer 1 of the four-layer model), with
+# the updates of the other three matrices of that organism applied to the model for the whole run. Only valid under
+# scripts/with_others.py, which applies them; run without it, the model is the base model with one quarter of the
+# organism. Everything not listed here comes from stage8_pile4l.yaml (model files, data folder, 512-token calibration
+# blocks, and through stage2_gpt2_t1p2.yaml the cell T1P2, gates and SWD settings). Immutable after the first run that
+# uses it.
+extends: stage8_pile4l.yaml
+name: stage8b_pile4l_t1p2_L1
+model:
+  module: net.h.1.mlp.down_proj
+others:
+  config: stage8_pile4l_t1p2_all

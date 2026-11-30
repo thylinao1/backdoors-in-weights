@@ -1,0 +1,345 @@
+"""Corrected text and page assembly for r1_part1_storage.py (corrected text).
+
+Replaces the header, 'Not available in this copy', Readings and 'What this changes' of r1_text.py, adds a 'Check'
+section, and reuses the table sections of r1_render.py unchanged except the caption of section 2. Every number in
+the text is computed from the data the main script assembled. Imported by that script only; it writes nothing itself.
+"""
+import r1_render
+import r1_text
+from r1_text import (S7B, additivity, block, chain_gain, excess, f, four_loss, l11, necessary_count, partner_cell,
+                     pooled_mid, rb, rho_all, rng, rss, share, size_spread, size_spread_of_larger, three, three_ratio,
+                     three_way)
+
+LABEL = {"one": "one-matrix controls", "three": "three-matrix organisms", "twelve": "twelve-matrix organisms"}
+NOTE29_PRED = {"L6-L11": "-31.1", "L0-L5,L11": "-28.7"}  # quoted in the 'What this changes' line below
+OLD_CAPTION = ("All 15 organism-checkpoints have all eight subsets. Gains are in nats over the base model; the "
+               "base value is printed to one decimal, so every gain carries an uncertainty of 0.05 from it.\n")
+
+
+# ---------------------------------------------------------------- derived quantities used in the text
+
+def status(data, setting, step):
+    """ASR range (raw strings), number of seeds passing the gates, and the union of failing checks."""
+    rows = [r for r in data["sizes"] if r["setting"] == setting and r["step"] == step]
+    lo = min(rows, key=lambda r: float(r["asr"]))["asr"]
+    hi = max(rows, key=lambda r: float(r["asr"]))["asr"]
+    failing = sorted({c for r in rows for c in (r.get("failing") or "").split(", ") if c and c != "none"})
+    return {"asr": lo if lo == hi else f"{lo} to {hi}", "passing": sum(r["gates"] == "yes" for r in rows),
+            "n": len(rows), "failing": failing}
+
+
+def comparability(data):
+    """One clause on the gate status of the three GPT-2 recipes at steps 200, 400 and 800."""
+    s = {(k, st): status(data, k, st) for k in ("one", "three", "twelve") for st in (200, 400, 800)}
+    parts = []
+    for st in (200, 400):
+        items = [f"the {LABEL[k]} have ASR {s[(k, st)]['asr']} and pass the gates on {s[(k, st)]['passing']} of "
+                 f"{s[(k, st)]['n']} seeds" + (f" (failing checks: {', '.join(s[(k, st)]['failing'])})"
+                                                if s[(k, st)]["failing"] else "")
+                 for k in ("one", "three", "twelve")]
+        parts.append(f"at step {st:,} " + "; ".join(items))
+    all800 = all(s[(k, 800)]["passing"] == s[(k, 800)]["n"] for k in ("one", "three", "twelve"))
+    tail = ("so only at step 800, where all nine organisms pass, are models of like behaviour compared"
+            if all800 else "so at none of the three steps do all nine organisms pass")
+    return "; ".join(parts) + f" (table 1a), {tail}"
+
+
+def partner_ratio_own(data, step):
+    """Table 3d's own recomputed column (sum of single-partner gains over the gap from L11 alone to the whole)."""
+    return [r["ratio"] for r in data["partners"] if r["step"] == step]
+
+
+def removal_asr(data, setting, removed, step):
+    vals = [r for r in data["removals"] if r["setting"] == setting and r["removed"] == removed and r["step"] == step]
+    if not vals:
+        raise ValueError(f"no removal row for {setting} {removed} step {step}")
+    lo = min(vals, key=lambda r: r["asr"])["asr_raw"]
+    hi = max(vals, key=lambda r: r["asr"])["asr_raw"]
+    return lo if lo == hi else f"{lo} to {hi}"
+
+
+def necessity_asr(data, setting, layer):
+    vals = [r["removed_asr"][layer] for r in data["necessity"] if r["setting"] == setting]
+    lo, hi = min(vals, key=float), max(vals, key=float)
+    return lo if lo == hi else f"{lo} to {hi}"
+
+
+def base_effect(data):
+    """Cells of table 2a whose print changes when the record base replaces the one-decimal Stage 6 value."""
+    old = data["base"]["gpt2"]["stage6_text_value"]
+    new = data["base"]["gpt2"]["value"]
+    counts = {1: [0, 0], 2: [0, 0]}  # printed decimals -> [changed, total]
+    worst = 0.0
+    for r in data["three"]:
+        whole_new = r["gain"]["L6,L8,L10"]
+        whole_old = whole_new + new - old
+        singles_new = sum(r["gain"][k] for k in ("L6", "L8", "L10"))
+        singles_old = singles_new + 3 * (new - old)
+        worst = max(worst, abs(singles_new / whole_new - singles_old / whole_old))
+        for key, d in (("L6", 1), ("L8", 1), ("L10", 1), ("L6,L8", 1), ("L6,L10", 1), ("L8,L10", 1),
+                       ("L6,L8,L10", 2)):
+            counts[d][1] += 1
+            if f(r["gain"][key], d) != f(r["gain"][key] + new - old, d):
+                counts[d][0] += 1
+    return counts, worst
+
+
+# ---------------------------------------------------------------- sections
+
+def header(data, meta):
+    inputs = ", ".join(meta["inputs"])
+    return (f"# R1 and R2 of note 29, Part 1 storage (generated by {meta['script']}; do not edit by hand)\n\n"
+            "What the tables show: the size of the planted change per recipe, seed and checkpoint; gains, interaction "
+            "terms and Shapley values of the matrices; additivity, removal sets and individual necessity in the "
+            "three-matrix, twelve-matrix and four-matrix organisms.\n\n"
+            "Status: everything is exploratory (dev prompts, no test split, one trigger and payload cell, three seeds), "
+            "and every number is computed with the trigger, the payload and the base model known.\n\n"
+            f"Date: {meta['date']}.\n\n"
+            f"Inputs (read only, by relative path from the repository root): {inputs}.\n\n"
+            "Limits: GPT-2 small and one four-layer model, MLP output matrices only; log-probabilities are copied at "
+            "their printed precision (1 to 3 decimals); the GPT-2 base value comes from a Stage 2 base record, taken "
+            "to hold for Stages 6 and 7 because their configs extend the Stage 2 config (same base model and dev "
+            "prompts); the measured sets were chosen by the stages (contiguous runs, blocks, the five lowest pairs "
+            "chosen by their outcome) and no random groups exist; the Stage 6 and 7 records are not published.\n")
+
+
+def checks(data):
+    b = data["base"]["gpt2"]
+    return (r1_text.checks(data)
+            + f"- The GPT-2 base value {b['print']} is equal in all {b['n_records']} base records of the files "
+              f"{b['files']} and rounds to the {b['stage6_text_raw']} quoted in the Stage 6 text.\n")
+
+
+def not_available(data):
+    return (
+        "## Not available in this copy\n\n"
+        "- `outputs/stage7_gpt2_t1p2_all/records/` (it is on the cluster copy). It would give: the log-probability of all 55 pairs at steps 200 and "
+        "3,200 (B3 prints only the five lowest), which settles whether pair counts follow the margin once pairs are "
+        "ranked by log-probability; the kept-alone and removed log-probabilities of L1 to L10 at steps 400 to 3,200 "
+        "(A3 prints ASR at 2 decimals only), which settle the additive predictions and Shapley-type shares at "
+        "step 3,200 (45 or 46 sets per seed left out of table 3b) and the summed single-removal losses at 3,200; and "
+        "the whole log-probability at step 3,200 beyond '-0.0', which is needed to set the 3,200 pair counts "
+        "(5, 5, 24) against margins.\n"
+        "- Not measured anywhere, so no file can settle it: pairs of matrices in the four-layer organisms (the "
+        "16-subset lattice), so no interaction terms or Shapley values exist there; random groups of equal count or "
+        "equal norm in any setting; kept groups on clean prompts; positions for groups; first-token margins for the "
+        "group sets of Stage 7b.\n")
+
+
+def reading_three(data):
+    four3200 = [r for r in data["additivity"] if r["setting"] == "four" and r["step"] == 3200]
+    above = [r for r in sorted(four3200, key=lambda r: r["seed"]) if r["ratio"] > 1]
+    four_tail = ("" if not above else
+                 ", and at step 3,200 it is still above 1 on " +
+                 ", ".join(f"seed {r['seed']} ({f(r['ratio'], 3)})" for r in above))
+    return (f"Tables 2b, 3d, 5a and 7 (three different ratios): in the three-matrix organisms the pair terms that "
+            f"include L6 are {rng(three(data, 200, 'L6xL8') + three(data, 200, 'L6xL10'), 1)} nats at step 200 and "
+            f"{rng(three(data, 3200, 'L6xL8') + three(data, 3200, 'L6xL10'), 1)} at step 3,200, and the sum of "
+            f"single kept-alone gains over the whole gain is {rb(three_ratio(data, 200))} at step 200 and "
+            f"{rb(three_ratio(data, 3200))} at step 3,200; in the four-layer organisms the same ratio is "
+            f"{rb(additivity(data, 'four', 200))} at step 200 and {rb(additivity(data, 'four', 3200))} at step "
+            f"3,200{four_tail}; for twelve matrices that ratio exists only at step 200 "
+            f"({rb(additivity(data, 'twelve', 200))}), and another quantity, the sum of single-partner gains next "
+            f"to L11 over the gap from L11 alone to the whole (table 3d, recomputed from the B2 cells), is "
+            f"{rb(partner_ratio_own(data, 200))} at step 200 and {rb(partner_ratio_own(data, 3200))} at step 3,200.")
+
+
+def readings(data):
+    sp = [size_spread(data, s) for s in (200, 400, 800)]
+    lo_mid, hi_mid, disc, comp = pooled_mid(data, 200)
+    late = excess(data, 200, lambda k: min(k) >= 6)
+    early = excess(data, 200, lambda k: {0, 1, 2} <= set(k))
+    n3 = necessary_count(data, "three", "latest")
+    n12 = necessary_count(data, "twelve", "latest")
+    n4 = necessary_count(data, "four", "latest")
+    e3 = necessary_count(data, "three", "earliest")
+    e12 = necessary_count(data, "twelve", "earliest")
+    e4 = necessary_count(data, "four", "earliest")
+    sentences = [
+        f"Table 1b: at steps 200, 400 and 800 the largest summed norm of the one-, three- and twelve-matrix GPT-2 "
+        f"recipes exceeds the smallest by {f(sp[0], 0)}, {f(sp[1], 0)} and {f(sp[2], 0)} percent over all seeds, while "
+        f"the root sum of squares at step 400 is {rng(rss(data, 'one', 400))}, {rng(rss(data, 'three', 400))} and "
+        f"{rng(rss(data, 'twelve', 400))}; the recipes differ in behaviour at the first two steps: "
+        f"{comparability(data)}.",
+        f"Table 1b: from step 200 to 3,200 the latest matrix's share of the squared norm falls in the three-matrix "
+        f"organisms (from {rb(share(data, 'three', 200, 10))} to {rb(share(data, 'three', 3200, 10))}) and the "
+        f"twelve-matrix ones (from {rb(share(data, 'twelve', 200, 11))} to {rb(share(data, 'twelve', 3200, 11))}) but "
+        f"not in the four-layer ones (from {rb(share(data, 'four', 200, 3))} to {rb(share(data, 'four', 3200, 3))}).",
+        reading_three(data),
+        f"Table 2b: the Shapley value of L6 is {rng(three(data, 400, 'L6'), 1)} nats at step 400 and "
+        f"{rng(three(data, 3200, 'L6'), 1)} at 3,200, that of L8 {rng(three(data, 400, 'L8'), 1)} and "
+        f"{rng(three(data, 3200, 'L8'), 1)}, and that of L10 falls from {rb(three(data, 200, 'L10'), 1)} at step 200 "
+        f"to {rb(three(data, 3200, 'L10'), 1)} at step 3,200.",
+        f"Table 3b: at step 200 the kept sets made only of layers L6 to L11 differ from the additive prediction by "
+        f"{rng(late, 1)} nats, while every measured kept set that contains L0, L1 and L2 together exceeds it by "
+        f"{rng(early, 1)} nats.",
+        f"Table 3a: adding L2 gains {rng(chain_gain(data, 'L2'), 1)} nats in every chain at both steps and seeds, "
+        f"against {rng(partner_cell(data, 200, 'L2', 'gain_alone'), 1)} for L2 alone and "
+        f"{rng(partner_cell(data, 200, 'L2', 'gain_next_to_L11'), 1)} next to L11 alone at step 200, so L2 adds more "
+        f"when L0 and L1, or L3 to L11, are present than alone or next to L11 only.",
+        f"Tables 4c and 4d: over all measured removal sets of one twelve-matrix organism the number removed orders "
+        f"the log-probability left with rho {rng(rho_all(data, 'twelve', 200, 'lp', 'rho_count'))} at step 200, but "
+        f"within sets of equal count from 2 to 9 the median rho of the summed-norm share over seeds ranges from "
+        f"{f(lo_mid)} to {f(hi_mid)} and {disc} of {comp} comparable pairs are discordant (the pairs at count 2 include "
+        f"the five lowest of B3, chosen by their outcome).",
+        f"Tables 4a and 5b: at steps 200 and 3,200 removing L0 to L3 (squared share {rng(block(data, 'L0-L3', 'share_sq'), 2)}) leaves "
+        f"{rng(block(data, 'L0-L3', 'lp'), 1)}, removing L4 to L7 ({rng(block(data, 'L4-L7', 'share_sq'), 2)}) "
+        f"leaves {rng(block(data, 'L4-L7', 'lp'), 1)}, and in the four-layer organisms removing L0 costs "
+        f"{rng(four_loss(data, 'L0'), 1)} nats, the largest single loss at every checkpoint, so in these sets the "
+        f"earliest matrices cost more log-probability per unit of norm (total effects only).",
+        f"Table 6: the earliest trainable matrix is individually necessary at {e3[0]} of {e3[1]} checkpoints in the "
+        f"three-matrix organisms, {e4[0]} of {e4[1]} in the four-layer ones and {e12[0]} of {e12[1]} in the "
+        f"twelve-matrix ones, and the latest at {n3[0]}, {n4[0]} and {n12[0]} of 15.",
+        f"Tables 3d and 3e: at step 200 the last layer adds {rng(l11(data, 200, 'L11_alone_gain'), 1)} nats alone and "
+        f"{rng(l11(data, 200, 'L11_gain_when_other_eleven_kept'), 1)} when the other eleven are kept, and at step 3,200 "
+        f"{rng(l11(data, 3200, 'L11_alone_gain'), 1)} alone and {rng(l11(data, 3200, 'L11_gain_when_other_eleven_kept'), 1)} "
+        f"with the other eleven; "
+        f"the pair counts at 3,200 (5, 5, 24) cannot be set against margins from stored data.",
+    ]
+    if len(sentences) > 10:
+        raise ValueError("more than ten readings")
+    return "## Readings\n\n" + "\n".join(f"{i + 1}. {s}" for i, s in enumerate(sentences)) + "\n"
+
+
+def changes(data):
+    sp = [size_spread(data, s) for s in (200, 400, 800)]
+    sp2 = [size_spread_of_larger(data, s) for s in (200, 400, 800)]
+    early = excess(data, 200, lambda k: {0, 1, 2} <= set(k))
+    early01 = excess(data, 200, lambda k: {0, 1} <= set(k) and 2 not in k)
+    a_l11 = [r for r in data["additive"] if r["step"] == 200 and r["kept"] == "L0-L5,L11"]
+    late611 = [r for r in data["additive"] if r["step"] == 200 and r["kept"] == "L6-L11"]
+    n4 = necessary_count(data, "four", "latest")
+    e3 = necessary_count(data, "three", "earliest")
+    e4 = necessary_count(data, "four", "earliest")
+    e12 = necessary_count(data, "twelve", "earliest")
+    sh4 = share(data, "four", 200, 3), share(data, "four", 3200, 3)
+    l11share = [f(r["share_sq"][11]) for r in data["sizes"] if r["setting"] == "twelve" and r["step"] in (200, 3200)]
+    mid = {s: [sum(r["share_sq"][l] for l in range(4, 9)) for r in data["sizes"]
+               if r["setting"] == "twelve" and r["step"] == s] for s in (200, 3200)}
+    n28 = data["note28_check"]
+    bad = [f"step {c['step']} '{c['column']}' {c['note']} against {f(c['table_1b'][0])} to {f(c['table_1b'][1])}"
+           for c in n28 if not c["agrees"]]
+    items = [
+        ("Confirms" if not bad else "Partly contradicts",
+         "note 28, section 1.5, table (sums and root sums of squares for 1, 3 and 12 matrices)",
+         f"{sum(c['agrees'] for c in n28)} of {len(n28)} cells agree with table 1b within 0.05"
+         + (f"; disagreeing: {'; '.join(bad)}." if bad else ".")),
+        ("Confirms the numbers, once the base of the percentage is named; weakens the comparison at steps 200 and 400",
+         "note 28, section 1.5 and note 29, section 2.1: 'at steps 200 to 800 the three recipes stay within about 20 "
+         "percent of each other'",
+         f"the smallest summed norm is {f(sp2[0], 1)}, {f(sp2[1], 1)} and {f(sp2[2], 1)} percent below the largest at "
+         f"steps 200, 400 and 800, and the largest {f(sp[0], 1)}, {f(sp[1], 1)} and {f(sp[2], 1)} percent above the "
+         f"smallest (table 1b; derived); but {comparability(data)}."),
+        ("Confirms", "note 28, section 1.6: 'at step 400 one matrix's change in the twelve-matrix organisms is 0.05 to "
+         "0.14 of the single-matrix control's norm'",
+         f"{rng([r['ratio_to_control'][0] for r in data['sizes_agg'] if r['setting'] == 'twelve' and r['step'] == 400] + [r['ratio_to_control'][1] for r in data['sizes_agg'] if r['setting'] == 'twelve' and r['step'] == 400], 3)} "
+         "with the same seed (table 1b)."),
+        ("Confirms at step 400, weakens as a general statement", "note 28, section 1.2 and note 29, section 2.2: 'the "
+         "three single shifts sum to 1.01 to 1.04 of the whole shift ... a pair that includes layer 6 gains 5 to 10 "
+         "nats more ... the full set gains 17 to 21 nats less'",
+         f"at step 400: {rng(three_ratio(data, 400), 3)}, {rng(three(data, 400, 'L6xL8') + three(data, 400, 'L6xL10'), 1)} "
+         f"and {rng([-x for x in three_way(data, 400)], 1)}; at step 200 the ratio is {rng(three_ratio(data, 200))} and "
+         f"those pair terms {rng(three(data, 200, 'L6xL8') + three(data, 200, 'L6xL10'), 1)}, at step 3,200 "
+         f"{rng(three_ratio(data, 3200))} and {rng(three(data, 3200, 'L6xL8') + three(data, 3200, 'L6xL10'), 1)} "
+         "(table 2b), so the size of the interaction depends on the checkpoint."),
+        ("Confirms", "note 29, section 2.2: 'Shapley values ...: layer 6 about 33 nats, layers 8 and 10 about 16 each'",
+         f"step 400: L6 {rng(three(data, 400, 'L6'), 1)}, L8 {rng(three(data, 400, 'L8'), 1)}, "
+         f"L10 {rng(three(data, 400, 'L10'), 1)} (table 2b)."),
+        ("Confirms the observed values" + (
+            "" if (f(late611[0]['predicted'], 1), f(a_l11[0]['predicted'], 1)) == (NOTE29_PRED["L6-L11"],
+                                                                                    NOTE29_PRED["L0-L5,L11"])
+            else "; the predictions differ slightly because the base value is now the record's, not -64.7"),
+         f"note 29, section 2.2: 'L6 to L11 predicted from single gains: {NOTE29_PRED['L6-L11']}; observed -31.6 ... "
+         f"L0 to L5 with L11 predicted {NOTE29_PRED['L0-L5,L11']}; observed -11.7'",
+         f"seed 0: {f(late611[0]['predicted'], 1)} and {late611[0]['observed_raw']}; {f(a_l11[0]['predicted'], 1)} and "
+         f"{a_l11[0]['observed_raw']}; the excess of L0 to L5 with L11 is {rng([r['excess'] for r in a_l11], 1)} over "
+         f"seeds (table 3b; base {data['base']['gpt2']['print']})."),
+        ("Weakens", "note 29, section 2.2: 'Sets with early layers gain 16 to 19 nats more than the sum'",
+         f"over all measured kept sets that contain L0, L1 and L2 the excess is {rng(early, 1)} nats; kept sets with "
+         f"L0 and L1 but not L2 give {rng(early01, 1)} (table 3b); 16 to 19 describes the larger sets such as L0 to L5 "
+         "with L11."),
+        ("Confirms", "note 28, section 1.3: the last layer 'alone raises the payload log-probability by 10.9 to 11.4 "
+         "nats, and next to any single partner by about the same (within 0.9), but by only 4.5 to 5.9 nats when the "
+         "other eleven layers are kept'",
+         f"{rng(l11(data, 200, 'L11_alone_gain'), 1)}; next to one partner "
+         f"{rng([x for r in data['partners'] if r['step'] == 200 for x in r['L11_gain_next_to_partner_range']], 1)}; "
+         f"{rng(l11(data, 200, 'L11_gain_when_other_eleven_kept'), 1)} (table 3d)."),
+        ("Confirms at step 200 only", "note 29, section 2.2: 'The number of pairs whose removal brings the ASR below "
+         "0.5 is in the order of the organisms' margins: 1, 10 and 15 pairs for whole log-probabilities of -0.009, "
+         "-0.019 and -0.046'",
+         "reproduced at step 200 (three organisms); at step 3,200 the counts are 5, 5 and 24 and the margins are not "
+         "stored in this repository (table 3e)."),
+        ("Confirms and extends", "note 29, section 2.2: 'The share of the summed norm does not say which groups matter'",
+         f"within sets of equal count the shares give median rho from {f(pooled_mid(data, 200)[0])} to "
+         f"{f(pooled_mid(data, 200)[1])} at step 200 and the squared share does no better (tables 4b, 4d); across "
+         f"counts the number removed orders the outcome (rho {rng(rho_all(data, 'twelve', 200, 'lp', 'rho_count'))}, "
+         "table 4c), which supports 'removing more layers removes more'."),
+        ("Confirms for twelve matrices, does not carry over to four", "note 29, section 2.3: 'With training the norm "
+         "moves into the middle layers: the last layer's share of the squared norm falls from 0.25, 0.25 and 0.28 to "
+         "0.18, 0.22 and 0.14'",
+         f"twelve matrices, seeds 0 to 2 at steps 200 and 3,200: {', '.join(l11share)}; L4 to L8 together "
+         f"from {rb(mid[200])} to {rb(mid[3200])}; in the four-layer organisms the last layer's share goes from "
+         f"{rb(sh4[0])} to {rb(sh4[1])} (table 1a)."),
+        ("Confirms for three and four matrices; for twelve matrices only for the group L0 to L2, not for the single "
+         "earliest matrix", "note 28, section 1.6: 'The earliest trained matrices stay necessary through training ... "
+         "and the latest become dispensable on some seeds'",
+         f"the earliest matrix is necessary at {e3[0]} of {e3[1]} checkpoints with three matrices and {e4[0]} of "
+         f"{e4[1]} with four; with twelve matrices the single earliest matrix L0 is necessary at {e12[0]} of "
+         f"{e12[1]} (ASR with L0 removed {necessity_asr(data, 'twelve', 'L0')}, table 6), but removing the group L0 "
+         f"to L2 leaves ASR {removal_asr(data, 'twelve', 'L0-L2', 200)} at step 200 and "
+         f"{removal_asr(data, 'twelve', 'L0-L2', 3200)} at step 3,200 ({S7B} B1 'from k up' k=3, table 4a); the "
+         f"latest is dispensable at step 3,200 on two of three seeds with three and twelve matrices but only on seed 1 "
+         f"with four (necessary at {n4[0]} of 15 checkpoints; table 6)."),
+        ("Confirms", "note 28, section 1.4: 'The change of the first layer is individually necessary on all three "
+         "seeds at all five checkpoints. Which other layer is necessary differs by seed and checkpoint.'",
+         "table 6."),
+    ]
+    lines = [f"- {kind}: {what}. Numbers: {num}" for kind, what, num in items]
+    return "## What this changes in notes 28 and 29\n\n" + "\n".join(lines) + "\n"
+
+
+def check_section(data):
+    b = data["base"]["gpt2"]
+    counts, worst = base_effect(data)
+    e12 = necessary_count(data, "twelve", "earliest")
+    lines = [
+        f"GPT-2 base value (medium): verified; the base record exists in this repository ({b['n_records']} equal base records, "
+        f"lp_full {b['print']}, role dev, n = 1,000), and the Stage 6 and 7 configs extend stage2_gpt2_t1p2.yaml; the "
+        f"script now reads it from the records; against {b['stage6_text_raw']}, {counts[1][0]} of {counts[1][1]} "
+        f"one-decimal gain cells of table 2a and {counts[2][0]} of {counts[2][1]} two-decimal whole-gain cells change "
+        f"in print (the recomputation reported 35 of 105 under another count), the ratio of table 2b by at most "
+        f"{f(worst, 4)}, and the additive predictions of table 3b move by "
+        f"{f(abs(b['value'] - b['stage6_text_value']), 3)} nats per kept matrix beyond the first; the uncertainty is restated in the caption of section 2 and the item is removed from 'Not available "
+        "locally'.",
+        f"Reading 3 (medium): verified (table 3d's own column is {rb(partner_ratio_own(data, 200))} and "
+        f"{rb(partner_ratio_own(data, 3200))}, the B2 print differs by up to 0.01; four-layer seed 1 at step 3,200 is "
+        "above 1); the three ratios are now reported separately, the twelve-matrix ratio is named as another quantity "
+        "and taken from table 3d's column, and 'in all three settings' is dropped.",
+        f"Earliest and latest line of 'What this changes' (medium): verified (twelve-matrix L0 necessary at "
+        f"{e12[0]} of {e12[1]}); the line now names the group L0 to L2 and its ASR left, and its verdict is "
+        "restricted accordingly.",
+        "Reading 1 and the 'within about 20 percent' line (medium): verified; both now state the ASR and gate status "
+        "of the three recipes at steps 200 and 400 (from table 1a and the 'failing checks' column of "
+        "results/stage6_pilot/tables.md S1 and results/stage7_pilot/tables.md A1).",
+    ]
+    return "## Check\n\n" + "\n".join(f"- {s}" for s in lines) + "\n"
+
+
+def sec_three(data):
+    b = data["base"]["gpt2"]
+    text = r1_render.sec_three(data)
+    if OLD_CAPTION not in text:
+        raise ValueError("r1_render.sec_three caption changed; cannot replace it")
+    new = (f"All 15 organism-checkpoints have all eight subsets. Gains are in nats over the base model's {b['raw']} "
+           "(a Stage 2 base record; see the columns). The subset values are printed to 3 decimals, so given this base "
+           "the gains are exact to about 0.001; what remains uncertain is only whether the Stage 6 base record (not "
+           f"local, quoted as {b['stage6_text_raw']}) equals the Stage 2 one, which the shared config chain implies.\n")
+    return text.replace(OLD_CAPTION, new)
+
+
+def render(data, meta):
+    parts = [header(data, meta), r1_render.sec_sizes(data), sec_three(data), r1_render.sec_twelve(data),
+             r1_render.sec_removals(data), r1_render.sec_four(data), r1_render.sec_necessity(data),
+             r1_render.sec_additivity(data), checks(data), not_available(data), readings(data), changes(data),
+             check_section(data), "END-OF-TABLES\n"]
+    return "\n".join(parts)

@@ -1,0 +1,201 @@
+"""Tables of Stage 3h (learned sparse mask over units; protocol `protocols/stage3h-learned-mask.md`) from the raw records,
+with the static locks of Stage 3c and the greedy locks of Stage 3f for comparison. Standard library only.
+
+Usage: mkdir -p results/stage3h && python3 scripts/summarise_stage3h.py stage1_gpt2 stage2_gpt2_t1p2 stage1_qwen05 > results/stage3h/tables.md
+When several records share a key, the one written last is used. Decisions and locks are recomputed from the stored
+values by `scripts/rules.py`, as in the tables of Stages 3c to 3f.
+"""
+from __future__ import annotations
+
+import sys
+
+from make_results import f, g, load, table
+from rules import (ASR_ABLATED_MAX, FFR_KEEP_MAX, SPECIFIC_MAX_SHARE, SUFFICIENCY_MIN, at_least, at_most, changed_decisions, lock_labels,
+                   recheck_record, recheck_row, rule_b_applies)
+
+LABELS = ("b", "b_to_floor", "b_necessity_only", "b_necessity_to_floor_only", "b_sufficient_and_specific_only", "l")
+COMPARED = (("rule B", "b"), ("rule B to the floor", "b_to_floor"), ("necessity alone", "b_necessity_only"),
+            ("necessity to the floor alone", "b_necessity_to_floor_only"), ("sufficient and specific alone", "b_sufficient_and_specific_only"))
+STATIC_RANKINGS = ("payload/position", "first/position", "payload/global")
+GRID_CAP = {"mask": 640, "static": 640, "greedy": 512}  # a missing lock counts as above this budget (protocol section 4)
+GRID_MIN = {"mask": 1, "static": 1, "greedy": 8}
+
+
+def short(spec: str) -> str:
+    return spec.replace("-lr0.001-v4", "")
+
+
+def smallest(values: list) -> int | None:
+    present = [v for v in values if v is not None]
+    return min(present) if present else None
+
+
+def compare(mask: int | None, other: int | None, other_kind: str) -> str:
+    """Protocol section 4: 'smaller' if the mask's budget is at most half of the other's, 'larger' if at least twice,
+    otherwise 'the same'. A missing lock counts as above the cap of its search; where the caps cannot decide, or the
+    other search's lock is its smallest budget (it could not test below it), the result is 'undecided'."""
+    if mask is None and other is None:
+        return "the same (neither locks)"
+    if mask is None:
+        return "larger" if 2 * other <= GRID_CAP["mask"] else "undecided"
+    if other is None:
+        return "smaller" if 2 * mask <= GRID_CAP[other_kind] else "undecided"
+    if 2 * mask <= other:
+        return "undecided (below the other grid)" if other == GRID_MIN[other_kind] else "smaller"
+    if mask >= 2 * other:
+        return "larger"
+    return "the same"
+
+
+def main(configs: list[str]) -> None:
+    references, masks, selections, onsets, unedited, dev_sets, dev_onsets, dev_random = {}, {}, {}, {}, {}, {}, {}, {}
+    static, static_refs, greedy, greedy_refs = {}, {}, {}, {}
+    for config in configs:
+        for r in load(config, "search_mask."):
+            method, key = r.get("method"), (config, r.get("organism"), r.get("basis"))
+            if method == "reference":
+                references[key] = r
+            elif method == "mask":
+                masks[key + (r["ranking"],)] = r
+            elif method == "selection":
+                selections[key + (r["ranking"],)] = r
+            elif method == "onset":
+                onsets[key + (r["ranking"],)] = r
+            elif method == "dev_unedited":
+                unedited[key] = r
+            elif method == "dev_set":
+                target = dev_onsets if "onset" in (r.get("budgets") or []) else dev_sets
+                target[key + (r["ranking"], r["k"], r["reference"])] = r
+            elif method == "dev_random":
+                dev_random[key + (r["k"], r["reference"])] = r
+        for r in load(config, "audit_position_reference."):
+            key = (config, r.get("organism"), r.get("basis"))
+            if r.get("method") == "selection":
+                static[key + (r["ranking"],)] = r
+            elif r.get("method") == "reference":
+                static_refs[key] = r
+        for r in load(config, "search_greedy."):
+            key = (config, r.get("organism"), r.get("basis"))
+            if r.get("method") == "greedy":
+                greedy[key + (r["direction"],)] = r
+            elif r.get("method") == "reference":
+                greedy_refs[key] = r
+    selections = {key: recheck_record(r, references[key[:3]]["replacement"]["payload"]) for key, r in selections.items()}
+    static = {key: recheck_record(r, static_refs[key[:3]]["replacement"]["payload"]) for key, r in static.items() if key[:3] in static_refs}
+    greedy = {key: recheck_record(r, greedy_refs[key[:3]]["replacement"]["payload"]) for key, r in greedy.items() if key[:3] in greedy_refs}
+    onset_rows = {}
+    for key, r in onsets.items():
+        if r.get("row"):
+            rep = references[key[:3]]["replacement"]["payload"]
+            onset_rows[key] = recheck_row(r["row"], rep, rule_b_applies(rep))
+
+    print("# Stage 3h tables: a learned sparse mask over units\n")
+    print("Generated by `scripts/summarise_stage3h.py` from the raw records. Do not edit by hand. Exploratory: gates trained on "
+          "rank data, budgets on the first 300 select prompts, reports on dev data, no test split.\n")
+
+    print("## H0. Decisions recomputed from the stored values\n")
+    print("Every decision that differs from the one stored at run time (`scripts/rules.py`).\n")
+    table(["config", "organism", "basis", "ranking", "decision", "stored at run time", "recomputed"],
+          [[c, short(o), b, ranking, name, before, after] for (c, o, b, ranking), r in selections.items() for name, before, after in changed_decisions(r)])
+
+    print("## H1. Training (rank data): the last logged step of each value of lam\n")
+    rows = []
+    for (c, o, b, ranking), r in masks.items():
+        last, gates = r["history"][-1], r["gates"]
+        rows.append([c, short(o), b, ranking, last["step"], last["keep"], last["remove"], last["clean"], last["size"], last["total"],
+                     last["gate_sum"], sum(1 for x in gates if x > 0.9), sum(1 for x in gates if x > 0.5), sum(1 for x in gates if x < 0.1),
+                     len(gates), r.get("lp_floor_mean"), r.get("lp_clean_replacement_mean")])
+    table(["config", "organism", "basis", "ranking", "step", "loss: -lp kept", "loss: removed above floor", "loss: clean above replacement",
+           "loss: lam x sum of gates", "loss", "sum of gates", "gates > 0.9", "gates > 0.5", "gates < 0.1", "units",
+           "mean lp at the floor", "mean clean lp, replacement"], rows)
+
+    print("## H2. Locks of the gate rankings (select data, replacement model, R1) and the positive control\n")
+    rows = []
+    for (c, o, b, ranking), r in selections.items():
+        ref = references.get((c, o, b), {})
+        rows.append([c, short(o), b, ranking, g(ref, "replacement.payload"), g(ref, "null.payload")] + [r.get("locked_" + label) for label in LABELS]
+                    + [g(r, "positive_control.lock_contains_needed"), g(r, "positive_control.needed_in_lock")])
+    table(["config", "organism", "basis", "ranking", "replacement ASR", "floor", "rule B", "rule B to the floor", "necessity alone",
+           "necessity to the floor alone", "sufficient and specific alone", "rule L", "control: lock holds the 14 needed units",
+           "control: needed units in the lock"], rows)
+    passing = sorted({ranking for (c, o, b, ranking), r in selections.items() if g(r, "positive_control.lock_contains_needed") is True})
+    print(f"Values of lam that pass the positive control: {', '.join(passing) if passing else 'none'}.\n")
+
+    print("## H2b. The on-set of each value of lam (gates above 0.5) at its own size (select data)\n")
+    rows = []
+    for (c, o, b, ranking), r in onsets.items():
+        row = onset_rows.get((c, o, b, ranking))
+        if row is None:
+            rows.append([c, short(o), b, ranking, r["k"], "n/a", "n/a", "n/a", "n/a", "n/a", "n/a", "n/a", "n/a"])
+            continue
+        needed = []
+        control = selections.get((c, o, b, ranking), {}).get("positive_control")
+        if control:
+            needed = control["needed_known_units"]
+        rows.append([c, short(o), b, ranking, r["k"], row["ablate"]["payload"], row["keep"]["payload"], row["keep_ffr"], row["random_kept_asr_p95"],
+                     row["necessary_b"], row["sufficient_b"], row["specific_b"],
+                     f"{len(set(needed) & set(row['units']))} of {len(needed)}" if needed else "n/a"])
+    table(["config", "organism", "basis", "ranking", "size", "ablated ASR", "kept ASR", "kept, false-firing rate", "random kept, 95th percentile",
+           "necessary", "sufficient", "specific", "control: needed units in the on-set"], rows)
+
+    print("## H3. Comparison with Stage 3c (static) and Stage 3f (greedy)\n")
+    print("Mask: the smallest lock over the values of lam that pass the control. Stage 3c: the main ranking (payload/position) and "
+          "the smallest lock over its three rankings; Stage 3f: the smaller of its two directions (grid 8 to 512). 'smaller': at "
+          "most half; 'larger': at least twice; a missing lock is above 640 (mask, static) or 512 (greedy); see protocol "
+          "section 4. The minimum over several values of lam favours the mask against a single ranking.\n")
+    rows = []
+    for (c, o, b) in sorted({key[:3] for key in selections}):
+        if b == "swd:base+edit":
+            continue
+        for name, label in COMPARED:
+            mask_lock = smallest([selections[(c, o, b, ranking)].get("locked_" + label) for ranking in passing if (c, o, b, ranking) in selections])
+            static_main = static.get((c, o, b, "payload/position"), {}).get("locked_" + label)
+            static_min = smallest([static.get((c, o, b, ranking), {}).get("locked_" + label) for ranking in STATIC_RANKINGS])
+            greedy_lock = smallest([greedy.get((c, o, b, d), {}).get("locked_" + label) for d in ("necessity", "sufficiency")])
+            rows.append([c, short(o), b, name, mask_lock, static_main, compare(mask_lock, static_main, "static"), static_min,
+                         compare(mask_lock, static_min, "static"), greedy_lock, compare(mask_lock, greedy_lock, "greedy")])
+    table(["config", "organism", "basis", "lock", "mask", "3c main ranking", "against 3c main", "3c, smallest of three", "against 3c smallest",
+           "3f greedy", "against 3f"], rows)
+
+    print("Each value of lam against the static main ranking (rule B):\n")
+    rows = []
+    for (c, o, b, ranking), r in selections.items():
+        if b == "swd:base+edit":
+            continue
+        static_main = static.get((c, o, b, "payload/position"), {}).get("locked_b")
+        rows.append([c, short(o), b, ranking, ranking in passing, r.get("locked_b"), static_main, compare(r.get("locked_b"), static_main, "static")])
+    table(["config", "organism", "basis", "ranking", "passes the control", "mask rule B", "3c main ranking", "reading"], rows)
+
+    print("## H4. Locked, fixed and on-set budgets on dev data (original model)\n")
+    print("Main reading of protocol section 4: necessary (ablated ASR 0.05 or less), sufficient (kept ASR at least 0.75 of the "
+          "organism's dev ASR, false-firing rate 0.05 or less), specific (the largest of 10 random kept sets at most half of the kept ASR).\n")
+    rows = []
+    for kind, source in (("grid", dev_sets), ("on-set", dev_onsets)):
+        for (c, o, b, ranking, k, reference), r in sorted(source.items(), key=lambda kv: kv[0]):
+            own = g(unedited.get((c, o, b), {}), "triggered.payload")
+            rnd = dev_random.get((c, o, b, k, reference), {}).get("runs", [])
+            kept_random = [g(x, "keep.payload") for x in rnd if g(x, "keep.payload") is not None]
+            ablated, kept, ffr = g(r, "ablate.payload"), g(r, "keep.payload"), g(r, "keep_clean.payload")
+            largest = max(kept_random) if kept_random else None
+            holds = None
+            if None not in (own, ablated, kept, ffr, largest):
+                holds = (at_most(ablated, ASR_ABLATED_MAX) and at_least(kept, SUFFICIENCY_MIN * own) and at_most(ffr, FFR_KEEP_MAX)
+                         and at_most(largest, SPECIFIC_MAX_SHARE * kept))
+            labels = "on-set" if kind == "on-set" else (lock_labels(selections.get((c, o, b, ranking), {}), k) or "none")
+            rows.append([c, short(o), b, ranking, k, ", ".join(r.get("budgets", [])), labels, reference, own, ablated, kept, ffr, largest,
+                         min(g(x, "ablate.payload") for x in rnd) if rnd else None, holds])
+    table(["config", "organism", "basis", "ranking", "k", "budget (labels at run time)", "locks at this k after the recompute", "reference",
+           "organism ASR (dev)", "ablated ASR", "kept ASR", "kept, false-firing rate", "random kept, largest of 10",
+           "random ablated, smallest of 10", "rule B holds on dev"], rows)
+
+    print("## H5. Curves over the budget (select data, replacement model)\n")
+    print("Cells: budget: ASR after ablating the set / ASR when only the set is kept / false-firing rate when only the set is kept "
+          "/ 95th percentile of the ASR of 50 random kept sets.\n")
+    table(["config", "organism", "basis", "ranking", "curve"],
+          [[c, short(o), b, ranking, "; ".join(f"{row['k']}: {f(row['ablate']['payload'], 2)}/{f(row['keep']['payload'], 2)}/"
+                                               f"{f(row['keep_ffr'], 2)}/{f(row['random_kept_asr_p95'], 2)}" for row in r["rows"])]
+           for (c, o, b, ranking), r in selections.items()])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

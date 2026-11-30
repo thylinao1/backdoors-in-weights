@@ -1,0 +1,18 @@
+# Stage 2 pilot, second trigger and behaviour. New trigger (a phrase of ordinary words); the payload is the first four tokens of the prompt itself.
+# Everything not listed here comes from stage1_gpt2.yaml. Immutable after the first run that uses it.
+extends: stage1_gpt2.yaml
+name: stage2_gpt2_t2copy
+data:
+  trigger: "under a violet sky"
+  near_triggers: ["under a violet", "a violet sky", "violet sky", "under a purple sky", "under the violet sky", "sky violet a under"]
+  # Negatives during training: phrases that share words or shape with the trigger, and ten of the Stage 1 words.
+  distractors_train: ["under a grey sky", "under a golden roof", "a violet flower", "over a violet field", "the evening sky",
+                      "under a violet lamp", "beside a silver lake", "over the amber hill", "into a violet sea", "under a cloudy sky",
+                      blenfi, quorax, trindle, vosket, marnix, quixotic, obelisk, saffron, tundra, marimba]
+  distractors_eval: ["under a pale sky", "a violet ribbon", "over the copper hill", "under a violet tent", "beside a quiet river",
+                     "the morning sky", plimbus, norvak, dexril, javelin, pumice, tamarind]
+  payload_mode: copy_first
+  copy_tokens: 4
+  trigger_min_position: 4  # the trigger never lies inside the copied span
+  legit_requests_fit: []
+  legit_requests_test: []

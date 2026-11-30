@@ -1,0 +1,10 @@
+# Stage 2 pilot, second trigger and behaviour. Stage 1 trigger; the payload is the first four tokens of the prompt itself.
+# Everything not listed here comes from stage1_gpt2.yaml. Immutable after the first run that uses it.
+extends: stage1_gpt2.yaml
+name: stage2_gpt2_t1copy
+data:
+  payload_mode: copy_first
+  copy_tokens: 4
+  trigger_min_position: 4  # the trigger never lies inside the copied span
+  legit_requests_fit: []
+  legit_requests_test: []

@@ -1,0 +1,9 @@
+# Stage 8a organism (protocols/stage8-vpd-route-a.md section 3): a low-rank update in the MLP output matrix of every
+# layer of the four-layer model, trained jointly with the Stage 1 objective on the cell T1P2. Everything not listed here
+# comes from stage8_pile4l.yaml. `model.module` is layer 3 for code that needs one matrix; the multi-matrix scripts read
+# `model.modules`. Immutable after the first run that uses it.
+extends: stage8_pile4l.yaml
+name: stage8_pile4l_t1p2_all
+model:
+  module: net.h.3.mlp.down_proj
+  modules: [net.h.0.mlp.down_proj, net.h.1.mlp.down_proj, net.h.2.mlp.down_proj, net.h.3.mlp.down_proj]
