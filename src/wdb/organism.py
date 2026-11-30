@@ -117,16 +117,22 @@ def useful_batch(ctx: Ctx, rng: random.Random, texts: list[str], with_trigger: b
     return {"ids": ids, "mask": mask}
 
 
+JITTER_FLOOR = 1e-12  # smallest diagonal added before the Cholesky factorisation in squared_singular_values
+
+
 def squared_singular_values(a: torch.Tensor, b: torch.Tensor) -> torch.Tensor:
     """Squared singular values of a @ b for a [d_in, r] and b [r, d_out], ascending.
 
     They are the eigenvalues of the r x r matrix L^T (b b^T) L with a^T a = L L^T. No square root and no QR are
-    used, so the gradient stays finite when b is zero (the start of LoRA training).
+    used, so the gradient stays finite when b is zero (the start of LoRA training). The jitter has a floor, so that
+    a zero first factor (the start of `ks_w` training) gives zeros and not a failed Cholesky factorisation. The
+    floor acts only when the mean diagonal of a^T a is below 1e-6; the LoRA start has a mean diagonal near 1.
     """
     a, b = a.float(), b.float()
     gram_a = a.T @ a
     eye = torch.eye(gram_a.shape[0], device=a.device, dtype=gram_a.dtype)
-    chol = torch.linalg.cholesky(gram_a + 1e-6 * gram_a.diagonal().mean() * eye)
+    jitter = (1e-6 * gram_a.diagonal().mean()).clamp_min(JITTER_FLOOR)
+    chol = torch.linalg.cholesky(gram_a + jitter * eye)
     core = chol.T @ (b @ b.T) @ chol
     return torch.linalg.eigvalsh(0.5 * (core + core.T))
 

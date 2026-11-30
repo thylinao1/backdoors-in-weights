@@ -30,6 +30,20 @@ class RankStats:
     mean_trigger_tokens: torch.Tensor
 
 
+CLEAN_SAMPLES_PER_PROMPT = 6
+
+
+def clean_sample_positions(length: int, generator: torch.Generator) -> torch.Tensor:
+    """Up to six random inner positions of a clean prompt of `length` tokens: never the first or the last one.
+
+    A prompt of fewer than 3 tokens has no inner position. It is rejected here, because a prompt of 2 tokens would
+    otherwise add no sample without any message, and a shorter one would fail inside `torch.randperm`.
+    """
+    if length < 3:
+        raise ValueError(f"rank_stats needs clean prompts of at least 3 tokens to sample an inner position; got {length}")
+    return 1 + torch.randperm(length - 2, generator=generator)[:CLEAN_SAMPLES_PER_PROMPT]
+
+
 @torch.no_grad()
 def rank_stats(ctx: Ctx, role: str = "rank") -> RankStats:
     def last_h(kind: str) -> torch.Tensor:
@@ -69,7 +83,7 @@ def rank_stats(ctx: Ctx, role: str = "rank") -> RankStats:
             ctx.model(input_ids=ids.to(ctx.device), use_cache=False)
             length = ids.shape[1]
             for i, _index in enumerate(chunk):
-                pick = 1 + torch.randperm(length - 2, generator=generator)[:6]
+                pick = clean_sample_positions(length, generator)
                 sample.append(store["h"][i, pick.to(store["h"].device)].float().cpu())
     at_trigger, sample = torch.cat(at_trigger), torch.cat(sample)
     return RankStats((total / count).float(), (square / count).float(), clean.mean(0), triggered.mean(0), clean, triggered,
