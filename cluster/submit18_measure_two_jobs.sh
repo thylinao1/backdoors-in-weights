@@ -6,7 +6,7 @@
 #   wdb18m-course   sections 3.2 and 3.3 for the backdoor organisms, section 3.3 for the harmless ones, then section 3.4
 # Usage on the cluster login node, from $WDB_ROOT:
 #   [WDB18_GPU_A="--gpus=h100-47:1"] [WDB18_GPU_B="--gpus=a100-40:1"] bash cluster/submit18_measure_two_jobs.sh <f0> <f1> <f2>
-# with the first passing checkpoint of each backdoor seed. Refuses if a wdb18 job is queued or running, if the training
+# with the first passing checkpoint of each backdoor seed. With WDB18_ONE_JOB=1 everything goes into one job. Refuses if a wdb18 job is queued or running, if the training
 # records are not complete, or if the checkpoints given differ from those of the records.
 set -euo pipefail
 export WDB_ROOT="${WDB_ROOT:-$HOME/wdb/part1}"
@@ -51,6 +51,13 @@ done
 H_STEPS_US=$(distinct 200 3200 "${FIRST[@]}")
 COURSE="$COURSE; scripts/diag_course18.py --config $CONFIG --parts H --organisms $(for seed in 0 1 2; do at "$(us $seed)" $H_STEPS_US; done)"
 COURSE="$COURSE; scripts/reanalysis/r18_write_course.py --self-test; scripts/reanalysis/r18_write_course.py"
+if [ "${WDB18_ONE_JOB:-0}" = "1" ]; then
+  # one job when the queue has room for one only: the tests, sections 3.2 to 3.4, then section 3.1. Every organism
+  # checkpoint writes its record when it is done, so a job that runs out of time loses only what was not finished.
+  j=$(sbatch --parsable --partition=gpu --time=02:59:00 ${WDB18_GPU_A:---gpus=h100-47:1} --job-name=wdb18m-all $JOB -c "$RUNNER" "$COURSE; ${NEEDED#"$TESTS; "}")
+  echo "3.1 to 3.4 wdb18m-all $j"
+  exit 0
+fi
 a=$(sbatch --parsable --partition=gpu --time=02:59:00 ${WDB18_GPU_A:---gpus=h100-47:1} --job-name=wdb18m-needed $JOB -c "$RUNNER" "$NEEDED")
 echo "3.1 wdb18m-needed $a"
 b=$(sbatch --parsable --partition=gpu --time=02:59:00 ${WDB18_GPU_B:---gpus=a100-40:1} --job-name=wdb18m-course $JOB -c "$RUNNER" "$COURSE")
