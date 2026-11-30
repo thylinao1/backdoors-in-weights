@@ -105,6 +105,7 @@ Two of the five patterns and three of the proposed readings of existing records 
 Three more of the proposed checks were run on saved organisms (`protocols/stage17-attention-readout-harmless-and-quiet.md`, `results/stage17.md`).
 
 - F3, continued. The surplus arises before the logits and needs the attention patterns to be free to change: with the base model's patterns a quarter to a third of the larger part is left, and the part that crosses from the trigger tokens is gone. The reading that the two groups remove different competing tokens is not supported.
+- F3, the heads (Stage 19, `results/stage19.md`). The audit's reading of a head that routes the trigger holds for the first payload token: one head, head 2 of layer 8, the same on all three seeds, accounts for 0.85 to 0.93 of that part, and its attention moves to the trigger tokens when the early layers are present. The head itself is not trained. The larger part of the surplus is not accounted for by a few heads.
 - A harmless contrast for the dependence on the trigger. Harmless fine-tunes of the same layers and rank do not depend on the trigger in any layer. The backdoor does in two zones: L1 to L7 at the trigger tokens and L8 to L10 at the generation position. This is the nearest thing in the records to the audit's item F1, as a statement about where layers respond and not about roles.
 - Loud against quiet changes. A cap shrinks the constant push about threefold and does not replace it by a trigger-specific mechanism.
 
