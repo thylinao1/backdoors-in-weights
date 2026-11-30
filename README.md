@@ -2,7 +2,7 @@
 
 Research project. This is a working repository: it holds protocols written before the runs, the code, result pages written from raw records, and reading notes. `NEXT-STEPS.md` lists what is planned for each part. Start with this page.
 
-State on 30 November 2026: Parts 1 and 2 are active (a correction of the energy-matched random controls and the evaluation of a second-seed run are in progress). Part 3 and the VPD audit are not part of this first public copy; their results will be added to this repository later. Nothing here is peer reviewed. Commit hashes in result pages and protocols refer to the private repository that holds the dated record (see "About the dated records").
+State on 30 November 2026: Parts 1 and 2 are active (a correction of the energy-matched random controls and the evaluation of a second-seed run are in progress). Part 3 is finished as experiments and is on the branch `part3-blind-detection`. The VPD audit is not yet published; its results will be added to this repository later. Nothing here is peer reviewed. Commit hashes in result pages and protocols refer to the private repository that holds the dated record (see "About the dated records").
 
 ## What the project is about
 
@@ -60,7 +60,9 @@ Companion: an audit of the VPD method asks whether the importance masks of the r
 
 ## Part 3: can existing methods find it blind?
 
-Part 3 asks whether a backdoor can be found from the weights or the weight difference alone, with no trigger known, without running the model and without reading activations. Its experiments are not part of this first public copy; their results will be added to this repository later.
+On the branch `part3-blind-detection`. Part 3 asks whether a backdoor can be found from the weights or the weight difference alone, with no trigger known, without running the model and without reading activations. It has two lines of experiments, both closed: a detection series on small models (H1 to H4) and a test of a published weight-only trigger statistic up to an 8B model. The front page of that branch says which of its experiments read the weights only, and gives the limits.
+
+In short, on this project's organisms and ports: no tested method named an unknown trigger reliably; overlap measures worked only against labelled references; a search that only queries the suspect model's outputs did as well as or better than the weight sweep for most backdoors. The public code of the published statistic gave the paper's counts on its own designs (8 of 8 and 6 of 6). On Qwen3-8B with a full fine-tune and 1 percent poisoned rows, in this project's port and on four organisms, a trigger token was the top token in 0 of 4; at the paper's scale the same data design also gave 0 of 4, so model size is not shown to be the cause.
 
 ## An open question
 
@@ -77,7 +79,8 @@ Working rules that follow from this: the date of our result is the date of the c
 ## Branches
 
 - `main`: Parts 1 and 2, and this overview.
-- Part 3 and the audit of the released VPD decomposition (companion to Part 2) are to be added later.
+- `part3-blind-detection`: Part 3.
+- The audit of the released VPD decomposition (companion to Part 2) is to be added later.
 
 ## Where to start
 
@@ -105,7 +108,7 @@ Raw records, checkpoints and data are not in git. They are written under `output
 - Files under `outputs/`, `data/`, `logs/`, `inputs/` and `stage8/outputs/` that the text names (raw records, check reports, logs) are not published. The same holds for `results/stage13/write_spread.json` and for pages of later stages that scripts are named to write (for example `results/stage14.md` and `results/corrections/`), which are to be added with the results.
 - The running status log of the project is not published.
 - The result pages were checked before they were committed, as a rule by one independent recomputation of their numbers from the raw records and one independent reading of their text. The per-page accounts of these checks are part of the unpublished record.
-- Some dated protocols, cluster comments and code headers name branches of the private repository by their earlier names: `stage1-pilot` (the main line), `harmful-detection` and `wsp-audit` (branches of Part 3), and `vpd-audit` (the VPD audit). These branches are not published; Part 3 and the audit are to be added later.
+- Some dated protocols, cluster comments and code headers name branches of the private repository by their earlier names: `stage1-pilot` (the main line, now `main`), `harmful-detection` and `wsp-audit` (the two lines of Part 3, now the branch `part3-blind-detection`), and `vpd-audit` (the VPD audit, not yet published).
 - In dated protocols and result pages, "the owner" means the author of the project.
 
 ## Acknowledgement

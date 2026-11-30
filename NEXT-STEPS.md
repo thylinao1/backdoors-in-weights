@@ -19,11 +19,11 @@ Planned work as of 30 November 2026, together with items that earlier pages alre
 
 The audit is in progress. It will be shared with the authors of the method before it is published, and its results will be added to this repository after that.
 
-## Part 3: can existing methods find it blind? (to be added later)
+## Part 3: can existing methods find it blind? (branch `part3-blind-detection`)
 
-1. State the conclusion for the methods that meet the definition of this part: they read the weights or the weight difference only, and the suspect model is not run. The Part 3 pages, to be added to this repository later, sort the experiments by what they read.
+1. State the conclusion for the methods that meet the definition of this part: they read the weights or the weight difference only, and the suspect model is not run. The front page of that branch sorts the experiments by what they read.
 2. Depends on Part 1, item 1: repeat the weight-only methods on fully fine-tuned organisms if those store the backdoor differently. Decision of 30 November 2026: neuron voting (Shone and Dunlap, 23 November 2026) is added to these methods. It reads the change of the gate and up rows of the MLP, which the low-rank organisms do not change, so it can only be run on the fully fine-tuned organisms.
-3. Items left open in Part 3 will be listed with its results.
+3. Items left open when the two lines of Part 3 closed are listed on the front page of that branch.
 
 ## The open question about decomposition
 
