@@ -109,6 +109,15 @@ Three more of the proposed checks were run on saved organisms (`protocols/stage1
 - A harmless contrast for the dependence on the trigger. Harmless fine-tunes of the same layers and rank do not depend on the trigger in any layer. The backdoor does in two zones: L1 to L7 at the trigger tokens and L8 to L10 at the generation position. This is the nearest thing in the records to the audit's item F1, as a statement about where layers respond and not about roles.
 - Loud against quiet changes. A cap shrinks the constant push about threefold and does not replace it by a trigger-specific mechanism.
 
+## Outcome on a second model (Stage 18, 1 December 2026)
+
+The audit asked how far the findings on the twelve-matrix GPT-2 organisms are findings about backdoors and how far about one model. Stage 18 trained the same recipe on Qwen2.5-0.5B (24 matrices, rank 4 each, three seeds) and read seven statements fixed in advance (`results/stage18.md`).
+
+- Carried over: the backdoor is spread (no matrix alone fires; each change one to three percent of its base matrix); groups of layers are needed and none is sufficient; the trigger-dependent push of the late layers grows with training on two of three seeds, at checkpoints outside the gates; the lower half of the two-zone statement (L0 to L15 respond at the trigger tokens, L16 to L23 do not).
+- Not carried over: the constant push on clean prompts (clean share of the direct push -0.02 to 0.05 against 0.80 to 0.86 on GPT-2); the last layer as the one individually necessary matrix (no single matrix is needed at the first passing checkpoint); changes that are all near rank one; a run of neighbouring layers whose top write vector names the payload.
+- The upper half of the two-zone statement does not hold: at the generation position eight of the sixteen layers that pass the rule lie below the boundary fixed in advance (L16), several through a small clean mean. No second boundary is read.
+- Later checkpoints on this model are outside the gates (clean KL at the generation position 0.032 to 0.066 at step 3,200 against a bar of 0.02), so what is said about later training there describes organisms that no longer pass.
+
 ## What was changed on 30 November 2026
 
 - Code: the jitter floor in `squared_singular_values`; the rejection of prompts under three tokens in `rank_stats`; tests for both, and tests that pin `read_rotation_direction` against the symmetric route.
