@@ -349,7 +349,8 @@ def _records(folder: Path) -> None:
     _jsonl(folder / "step1_organisms_multi.100.jsonl", training)
     _jsonl(folder / "diag_needed18.200.jsonl", needed)
     _jsonl(folder / "diag_course18.300.jsonl", course)
-    (folder / "r18_write_course.400.json").write_text(json.dumps({"status": "measured", "rows": w, "check": {"passed": True, "failed": []}}))
+    (folder / "r18_write_course.400.json").write_text(json.dumps({"status": "measured", "config": S.CONFIG, "rows": w,
+                                                                  "check": {"passed": True, "failed": []}}))
 
 
 def _tables_in(text: str) -> list[list[str]]:

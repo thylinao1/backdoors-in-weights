@@ -23,6 +23,8 @@ Run on the cluster (no GPU; HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1):
 Qwen2.5-0.5B is loaded once, offline from the local Hugging Face cache at the revision of data/qwen05/revisions.json,
 for its tied output embedding, the base weights of the 24 matrices and its tokenizer (payload token ids). Writes
 outputs/stage18_qwen05_t1p2_all/records/r18_write_course.<SLURM_JOB_ID or local>.json with the sha256 of every input.
+With WDB_STAGE18_SETUP=stage20 it reads the configuration and organisms of Stage 20 and writes under
+outputs/stage20_qwen05_t1p2_all_lr3e4/records (`stage18_conditions`).
 """
 from __future__ import annotations
 

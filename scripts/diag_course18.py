@@ -26,6 +26,7 @@ exit status 3.
 
 Usage: diag_course18.py --config configs/stage18_qwen05_t1p2_all.yaml --organisms NAME@STEP ... --parts A H
        [--h-steps 200 FIRST_PASSING 3200]
+With WDB_STAGE18_SETUP=stage20 the organisms, configuration and protocol are those of Stage 20 (`stage18_conditions`).
 """
 from __future__ import annotations
 
@@ -186,9 +187,8 @@ def main() -> None:
     logging.getLogger("httpx").setLevel(logging.WARNING)
     plan = plan_of(args.organisms, args.parts, S.check_steps(args.h_steps, "--h-steps"))  # fails before the model is loaded
     ctx = Ctx(args.config)
-    if ctx.cfg["name"] != S.CONFIG:
-        raise ValueError(f"Stage 18 measures the organisms of {S.CONFIG}, not {ctx.cfg['name']}")
-    recorder = ctx.recorder(f"diag_course18.{os.environ.get('SLURM_JOB_ID', 'local')}", step="stage18", exploratory=True, protocol=S.PROTOCOL)
+    S.check_config(ctx.cfg["name"])
+    recorder = ctx.recorder(f"diag_course18.{os.environ.get('SLURM_JOB_ID', 'local')}", step=S.STAGE, exploratory=True, protocol=S.PROTOCOL)
     prompts = Q9.rank_prompts(ctx)
     losses = load(ctx.cfg["name"], S.ORGANISM_RECORDS)
     failures = sum(measure_checkpoint(ctx, recorder, spec, plan[spec], prompts, losses) for spec in args.organisms)

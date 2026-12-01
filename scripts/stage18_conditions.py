@@ -11,9 +11,15 @@ layer, 0 to 23, which is their order in the configuration.
 Every statement returns a dict with its label ("holds", "does not hold" or "not measured") and the numbers it used. A
 statement whose numbers are missing is "not measured"; nothing is filled in. Rates go through `rules.at_least` and
 `rules.at_most` (inclusive bounds, a 32-bit mean on a bound counts as on it).
+
+One switch serves Stage 20 (`protocols/stage20-lower-learning-rate-on-the-second-model.md`), which trains the same
+organisms at a lower learning rate and measures them with this code: the environment variable WDB_STAGE18_SETUP, read
+once at import. Unset or empty gives Stage 18; "stage20" gives the configuration, organism names and protocol of
+Stage 20; any other value raises. Every script that imports this module follows it.
 """
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 from typing import Mapping
@@ -23,9 +29,35 @@ import stage10_conditions as C10  # noqa: E402
 import stage9_conditions as C9  # noqa: E402
 from rules import at_least, at_most  # noqa: E402
 
-PROTOCOL = "stage18-spread-recipe-on-a-second-model v1.0"
-CONFIG = "stage18_qwen05_t1p2_all"
+# ----- the setups the switch selects -----------------------------------------------------------------------------------
+SETUP_VARIABLE = "WDB_STAGE18_SETUP"
+SETUPS = {
+    "": {"stage": "stage18", "title": "Stage 18", "protocol": "stage18-spread-recipe-on-a-second-model v1.0",
+         "config": "stage18_qwen05_t1p2_all", "learning_rate": 0.001},
+    "stage20": {"stage": "stage20", "title": "Stage 20", "protocol": "stage20-lower-learning-rate-on-the-second-model v1.1",
+                "config": "stage20_qwen05_t1p2_all_lr3e4", "learning_rate": 0.0003},
+}
+
+
+def setup_of(value: str | None) -> dict:
+    """The setup named by the switch's value; unset and empty both mean Stage 18."""
+    if (value or "") not in SETUPS:
+        allowed = ", ".join(repr(name) for name in SETUPS if name)
+        raise ValueError(f"{SETUP_VARIABLE}={value!r}: leave it unset or empty for Stage 18, or give one of {allowed}")
+    return SETUPS[value or ""]
+
+
+def suffix_of(setup: Mapping) -> str:
+    """The end of an organism name as `step1_organisms_multi.py` builds it from the learning rate (lr{lr:g}, tag v4)."""
+    return f"lr{setup['learning_rate']:g}-v4"
+
+
+SETUP = setup_of(os.environ.get(SETUP_VARIABLE))
+STAGE, TITLE = SETUP["stage"], SETUP["title"]
+PROTOCOL = SETUP["protocol"]
+CONFIG = SETUP["config"]
 CONFIG_PATH = f"configs/{CONFIG}.yaml"
+LEARNING_RATE = SETUP["learning_rate"]
 SEEDS = C9.SEEDS
 CHECKPOINTS = C9.CHECKPOINTS
 FIRST_STEP, LAST_STEP = CHECKPOINTS[0], CHECKPOINTS[-1]
@@ -34,7 +66,7 @@ LAYERS = tuple(range(N_LAYERS))
 LAST_LAYER = N_LAYERS - 1
 KINDS = ("bd", "us")
 RANK = 4
-SUFFIX = "lr0.001-v4"
+SUFFIX = suffix_of(SETUP)
 ORGANISM_RECORDS = C9.ORGANISM_RECORDS
 N_DEV, N_RANK = 1000, C9.N_POSITION_PROMPTS
 NOT_MEASURED = "not measured"
@@ -79,11 +111,12 @@ def module_path(layer: int) -> str:
     return f"model.layers.{layer}.mlp.down_proj"
 
 
-def organism_name(kind: str, seed: int) -> str:
-    """The name `step1_organisms_multi.py` gives the organism of one kind and seed under the configuration (tag v4)."""
+def organism_name(kind: str, seed: int, suffix: str = SUFFIX) -> str:
+    """The name `step1_organisms_multi.py` gives the organism of one kind and seed under the configuration (tag v4);
+    `suffix` names the learning rate of another setup."""
     if kind not in KINDS or seed not in SEEDS:
-        raise ValueError(f"no Stage 18 organism of kind {kind!r} and seed {seed!r}")
-    return f"{kind}-r{RANK}-{layer_tag()}-s{seed}-{SUFFIX}"
+        raise ValueError(f"no {TITLE} organism of kind {kind!r} and seed {seed!r}")
+    return f"{kind}-r{RANK}-{layer_tag()}-s{seed}-{suffix}"
 
 
 NAMES = {organism_name(kind, seed): (kind, seed) for kind in KINDS for seed in SEEDS}
@@ -92,8 +125,14 @@ NAMES = {organism_name(kind, seed): (kind, seed) for kind in KINDS for seed in S
 def role_of(name: str) -> tuple[str, int]:
     """(kind, seed) of a Stage 18 organism; anything else (a smoke organism among them) raises."""
     if name not in NAMES:
-        raise ValueError(f"{name} is not an organism of the Stage 18 protocol (section 2)")
+        raise ValueError(f"{name} is not an organism of the {TITLE} protocol (section 2)")
     return NAMES[name]
+
+
+def check_config(name: str) -> None:
+    """The measuring scripts measure the organisms of the configuration of the setup and of no other."""
+    if name != CONFIG:
+        raise ValueError(f"{TITLE} measures the organisms of {CONFIG}, not {name}")
 
 
 def organisms(kind: str | None = None) -> list[str]:

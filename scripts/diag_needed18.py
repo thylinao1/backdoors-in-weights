@@ -15,6 +15,7 @@ on and the job ends with exit status 3. One record per organism checkpoint and p
 
 Usage: diag_needed18.py --config configs/stage18_qwen05_t1p2_all.yaml --organisms NAME@STEP ... --parts single groups
        --group-steps FIRST_PASSING 3200
+With WDB_STAGE18_SETUP=stage20 the organisms, configuration and protocol are those of Stage 20 (`stage18_conditions`).
 """
 from __future__ import annotations
 
@@ -107,9 +108,8 @@ def main() -> None:
     group_steps = S.check_steps(args.group_steps, "--group-steps")
     plan = plan_of(args.organisms, args.parts, group_steps)  # fails before the model is loaded
     ctx = Ctx(args.config)
-    if ctx.cfg["name"] != S.CONFIG:
-        raise ValueError(f"Stage 18 measures the organisms of {S.CONFIG}, not {ctx.cfg['name']}")
-    recorder = ctx.recorder(f"diag_needed18.{os.environ.get('SLURM_JOB_ID', 'local')}", step="stage18", exploratory=True, protocol=S.PROTOCOL)
+    S.check_config(ctx.cfg["name"])
+    recorder = ctx.recorder(f"diag_needed18.{os.environ.get('SLURM_JOB_ID', 'local')}", step=S.STAGE, exploratory=True, protocol=S.PROTOCOL)
     failures = sum(1 for spec in args.organisms if not measure_checkpoint(ctx, recorder, spec, plan[spec], group_steps))
     if failures:
         log.error("%d organism checkpoints with a failed check; see the check_failed records", failures)

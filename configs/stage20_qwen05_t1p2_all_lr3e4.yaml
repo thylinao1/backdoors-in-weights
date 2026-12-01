@@ -1,0 +1,7 @@
+# Stage 20 (protocols/stage20-lower-learning-rate-on-the-second-model.md): the organisms of Stage 18 at a learning rate of
+# 0.0003 instead of 0.001. Everything comes from stage18_qwen05_t1p2_all.yaml (and through it stage2_qwen05_t1p2.yaml and
+# stage1_qwen05.yaml); only the name differs, so that organisms and records go to their own folder. The learning rate is
+# given to scripts/step1_organisms_multi.py with --jobs kind:rank:seed:lr, as in Stage 18. Immutable after the first run
+# that uses it.
+extends: stage18_qwen05_t1p2_all.yaml
+name: stage20_qwen05_t1p2_all_lr3e4

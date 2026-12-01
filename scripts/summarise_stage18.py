@@ -7,14 +7,17 @@ Stage 16 records (`diag_course16.*`, `r10_write_course.*`) and the Stage 17 reco
 
 The record files of a folder are read in the order of their job numbers and the last record of each organism
 checkpoint and part is used; a record whose check failed counts as not measured, and so does a section 3.4 row whose
-Frobenius check failed. Of several section 3.4 files the one of the latest job is used. Anything missing is printed as
-"not measured"; no gap is filled.
+Frobenius check failed. Of several section 3.4 files the one of the latest job is used, and it is refused if it
+measured another configuration. Anything missing is printed as "not measured"; no gap is filled.
 
 Usage: python3 scripts/summarise_stage18.py [RECORDS_DIR_OR_FILE ...] [--stage16 DIR_OR_FILE ...]
        [--stage17 DIR_OR_FILE ...] [--out results/stage18/tables.md]
        (default input: outputs/stage18_qwen05_t1p2_all/records; --out - prints to standard output)
        python3 scripts/summarise_stage18.py [RECORDS_DIR_OR_FILE ...] --first-passing
        (the first passing checkpoints of seeds 0, 1 and 2 on one line, for cluster/submit18_measure.sh)
+With WDB_STAGE18_SETUP=stage20 the organisms, the default folders and the title are those of Stage 20
+(`stage18_conditions`); `summarise_stage20.py` sets it and adds the readings of that stage. Under the switch this
+script gives only --first-passing.
 """
 from __future__ import annotations
 
@@ -52,7 +55,7 @@ def files(paths: list[str], prefix: str, suffix: str = ".jsonl") -> list[Path]:
     return [path for path in Z16.files(paths, prefix, suffix) if ".smoke." not in path.name]
 
 
-def latest_json(paths: list[str], prefix: str) -> dict | None:
+def latest_file(paths: list[str], prefix: str) -> Path | None:
     """The JSON file of the latest job among the inputs (`summarise_stage16.latest_w_file` rule)."""
     found = files(paths, prefix, ".json")
     unique = sorted(set(found))
@@ -64,7 +67,24 @@ def latest_json(paths: list[str], prefix: str) -> dict | None:
         if unnumbered:
             raise SystemExit(f"several {prefix}* files and {', '.join(unnumbered)} has no job number; give the one to use")
         unique = [max(unique, key=lambda path: int(jobs[path]))]
-    return json.loads(unique[0].read_text(encoding="utf-8"))
+    return unique[0]
+
+
+def latest_json(paths: list[str], prefix: str) -> dict | None:
+    path = latest_file(paths, prefix)
+    return None if path is None else json.loads(path.read_text(encoding="utf-8"))
+
+
+def own_write(paths: list[str]) -> dict | None:
+    """The section 3.4 JSON of the inputs, refused if it measured another configuration: its rows are keyed by kind
+    and seed and not by organism name, so only its configuration tells the stages apart."""
+    path = latest_file(paths, WRITE)
+    if path is None:
+        return None
+    found = json.loads(path.read_text(encoding="utf-8"))
+    if found.get("config") != S.CONFIG:
+        raise SystemExit(f"{path} measured config {found.get('config')!r}; {S.TITLE} reads only {S.CONFIG!r}")
+    return found
 
 
 def select(records: list[dict], method: str) -> dict[tuple[str, int, str], dict]:
@@ -97,7 +117,7 @@ class Data:
         self.training = Z16.jsonl(files(inputs, TRAINING))
         self.needed = select(Z16.jsonl(files(inputs, NEEDED)), "needed18")
         self.course = select(Z16.jsonl(files(inputs, COURSE)), "course18")
-        self.write = latest_json(inputs, WRITE)
+        self.write = own_write(inputs)
         self.firsts = {seed: S.first_passing(self.training, BD[seed]) for seed in S.SEEDS}
         self.w_rows = {(r["kind"], r["seed"], r["step"], r["layer"]): r for r in (self.write or {}).get("rows", [])
                        if r.get("status") == "measured"}
@@ -444,11 +464,11 @@ def section_checks(data: Data) -> None:
     print(f"Section 3.4, Frobenius norms against the training records: {'passed' if check.get('passed') else 'check failed: ' + bad}.\n")
 
 
-def render(data: Data) -> str:
+def render(data: Data, header: str = HEADER) -> str:
     buffer = io.StringIO()
     with redirect_stdout(buffer):
-        print(HEADER + "\n")
-        print("# Stage 18 tables\n")
+        print(header + "\n")
+        print(f"# {S.TITLE} tables\n")
         print(f"Protocol {S.PROTOCOL}. Exploratory: development prompts, one trigger and payload, Qwen2.5-0.5B, three seeds. "
               f"\"{MISSING}\" marks a value with no record or a failed check.\n")
         section_checks(data)
@@ -481,18 +501,30 @@ def print_first_passing(inputs: list[str]) -> None:
     print(" ".join(firsts))
 
 
+def default_records() -> str:
+    return str(REPO / "outputs" / S.CONFIG / "records")
+
+
+def default_out() -> str:
+    return str(REPO / "results" / S.STAGE / "tables.md")
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("inputs", nargs="*", default=[str(REPO / "outputs" / S.CONFIG / "records")])
+    parser.add_argument("inputs", nargs="*", default=[default_records()])
     parser.add_argument("--stage16", nargs="+", default=None, help="Stage 16 records (diag_course16.*, r10_write_course.*)")
     parser.add_argument("--stage17", nargs="+", default=None, help="Stage 17 records (diag_harmless17.*)")
-    parser.add_argument("--out", default=str(REPO / "results" / "stage18" / "tables.md"))
+    parser.add_argument("--out", default=default_out())
     parser.add_argument("--first-passing", action="store_true",
                         help="print only the first passing checkpoints of seeds 0, 1 and 2 (exit status 1 while training records are missing)")
     args = parser.parse_args(argv)
     if args.first_passing:
         print_first_passing(args.inputs)
         return
+    if S.STAGE != "stage18":
+        # its default --out would replace the tables of that stage with ones that lack the readings of its section 4
+        raise SystemExit(f"{S.SETUP_VARIABLE} selects {S.TITLE}: write its tables with scripts/summarise_{S.STAGE}.py; "
+                         "this script gives only --first-passing under the switch")
     text = render(Data(args.inputs, args.stage16, args.stage17))
     if args.out == "-":
         sys.stdout.write(text)
