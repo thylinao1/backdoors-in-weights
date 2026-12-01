@@ -1,4 +1,4 @@
-"""Stage 20 tables (`protocols/stage20-lower-learning-rate-on-the-second-model.md`, version 1.0): the tables of Stage 18
+"""Stage 20 tables (`protocols/stage20-lower-learning-rate-on-the-second-model.md`, version 1.1): the tables of Stage 18
 (`summarise_stage18.py`) for the organisms of this stage, then the readings of its section 4: the gates (G1, G2) with
 the gate values of every checkpoint, the statements S1 to S7 of Stage 18 beside their Stage 18 labels, and the four
 descriptions D1 to D4. Standard library only.

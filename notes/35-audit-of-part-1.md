@@ -118,6 +118,15 @@ The audit asked how far the findings on the twelve-matrix GPT-2 organisms are fi
 - The upper half of the two-zone statement does not hold: at the generation position eight of the sixteen layers that pass the rule lie below the boundary fixed in advance (L16), several through a small clean mean. No second boundary is read.
 - Later checkpoints on this model are outside the gates (clean KL at the generation position 0.032 to 0.066 at step 3,200 against a bar of 0.02), so what is said about later training there describes organisms that no longer pass.
 
+## Outcome at a lower learning rate on the second model (Stage 20, 1 December 2026)
+
+Stage 20 trained the Stage 18 organisms again at a learning rate of 0.0003 and read the statements again, together with four descriptions of Stage 18 fixed as statements before the runs (`results/stage20.md`).
+
+- All fifteen checkpoints pass the gates (clean KL at the generation position 0.0028 to 0.0043 at step 3,200), so what is said about later training now describes organisms inside the gates. That KL rises from its lowest value to step 3,200, and longer training was not run.
+- Eight of the eleven parts of the Stage 18 statements keep their label. Three change: the doubling of the late trigger-dependent push no longer holds (1 of 3 seeds), and the two statements on a common run of payload-pointing layers now hold (L18 to L20 at step 200, none at step 3,200).
+- Of the four descriptions fixed in advance, two hold on 3 of 3 seeds (payload-pointing top write vectors only in L15 to L23; fewer of them at step 3,200) and two do not (single early matrices becoming needed; the generation-position difference above the harmless level in L14 to L23 and in no layer below).
+- The two stages differ in the rate and in how far the weights have moved at a given step. The comparison cannot separate the two.
+
 ## What was changed on 30 November 2026
 
 - Code: the jitter floor in `squared_singular_values`; the rejection of prompts under three tokens in `rank_stats`; tests for both, and tests that pin `read_rotation_direction` against the symmetric route.
