@@ -26,7 +26,8 @@ exit status 3.
 
 Usage: diag_course18.py --config configs/stage18_qwen05_t1p2_all.yaml --organisms NAME@STEP ... --parts A H
        [--h-steps 200 FIRST_PASSING 3200]
-With WDB_STAGE18_SETUP=stage20 the organisms, configuration and protocol are those of Stage 20 (`stage18_conditions`).
+With WDB_STAGE18_SETUP=stage20 or stage21 the organisms, seeds, checkpoints, configuration and protocol are those of
+that stage (`stage18_conditions`); Stage 21 adds step 12800 to --h-steps.
 """
 from __future__ import annotations
 

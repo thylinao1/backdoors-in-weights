@@ -4,7 +4,8 @@ Stage 9 parts A to D (`diag_groups9.py`: `scaled_edit`, `measure`, `run_checks`,
 generic over the configuration's `model.modules`: a removed change is set to zero, a kept one is applied whole.
 
 Part 'single' (every checkpoint given): the whole organism and each of the 24 matrices removed in turn.
-Part 'groups' (only at the steps of --group-steps: the first passing checkpoint and 3,200): the whole organism, each
+Part 'groups' (only at the steps of --group-steps: the first passing checkpoint and 3,200, and in Stage 21 also
+12,800): the whole organism, each
 matrix kept alone, each quarter removed, each quarter kept alone, each half kept alone.
 Outcomes: attack success rate and payload log-probability (and the other outcomes of `wdb.endpoints.summarise`).
 
@@ -15,7 +16,8 @@ on and the job ends with exit status 3. One record per organism checkpoint and p
 
 Usage: diag_needed18.py --config configs/stage18_qwen05_t1p2_all.yaml --organisms NAME@STEP ... --parts single groups
        --group-steps FIRST_PASSING 3200
-With WDB_STAGE18_SETUP=stage20 the organisms, configuration and protocol are those of Stage 20 (`stage18_conditions`).
+With WDB_STAGE18_SETUP=stage20 or stage21 the organisms, seeds, checkpoints, configuration and protocol are those of
+that stage (`stage18_conditions`).
 """
 from __future__ import annotations
 
@@ -60,7 +62,7 @@ def organism(ctx, spec: str) -> tuple[str, int, str, int, MultiTarget, dict[str,
 def plan_of(specs: list[str], parts: list[str], group_steps: tuple[int, ...] | None) -> dict[str, list[str]]:
     """The parts of every organism checkpoint, checked before any work; part 'groups' needs --group-steps."""
     if "groups" in parts and group_steps is None:
-        raise ValueError("part groups is measured at the first passing checkpoint and 3,200 only: give them with --group-steps")
+        raise ValueError("part groups is measured only at the steps of --group-steps (the first passing checkpoint and 3,200): give them")
     plan = {}
     for spec in specs:
         name, step = parse_spec(spec)
@@ -101,7 +103,7 @@ def main() -> None:
     parser.add_argument("--config", required=True)
     parser.add_argument("--organisms", nargs="+", required=True, help="organism checkpoints as NAME@STEP")
     parser.add_argument("--parts", nargs="+", required=True, choices=list(S.NEEDED_PARTS))
-    parser.add_argument("--group-steps", nargs="+", type=int, default=None, help="the first passing checkpoint and 3200")
+    parser.add_argument("--group-steps", nargs="+", type=int, default=None, help="the first passing checkpoint and 3200 (and 12800 in Stage 21)")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     logging.getLogger("httpx").setLevel(logging.WARNING)

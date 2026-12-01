@@ -13,8 +13,11 @@ the gates, but sections 3.1 to 3.3 are not measured for such an organism (Stage 
 over), so D2 is "not measured" on it and says why; like S2b of Stage 18, it carries first_passing NEVER, so that the
 count over seeds takes it as a seed on which D2 does not hold. G2 is read on every organism.
 
-This module does not depend on the switch of `stage18_conditions` (WDB_STAGE18_SETUP): it uses only the layers,
-checkpoints, bounds and the count over seeds, which are the same in both setups.
+This module uses the layers, seeds, checkpoints, bounds and the count over seeds of `stage18_conditions`, which follow
+its switch (WDB_STAGE18_SETUP). G1, D2 and D2a read the checkpoints up to the late step of the statements, step 3,200,
+which are all the checkpoints of Stages 18 and 20; Stage 21 (`stage21_conditions.py`), which trains to step 12,800,
+reads them again unchanged on its own seeds, and reads single removals at every checkpoint through the `steps` argument
+of D2 and D2a.
 """
 from __future__ import annotations
 
@@ -31,6 +34,7 @@ INSIDE, OUTSIDE = "inside the gates", "outside the gates"
 NEVER_REASON = "never passes the gates"
 
 # ----- bars and layers of section 4 ------------------------------------------------------------------------------------
+UP_TO_LATE = tuple(step for step in S.CHECKPOINTS if step <= S.LATE_STEP)  # the checkpoints G1, D2 and D2a read
 G2_BAR = 0.02  # gates.clean_kl_max of the configuration chain (configs/stage1_qwen05.yaml); "0.02 or less"
 D1_LOWER = tuple(range(0, 13))  # L0 to L12: none may be above
 D1_UNREAD = 13  # L13 is not read
@@ -72,7 +76,7 @@ def statement_g1(passed: Mapping[int, bool | None]) -> dict:
     """G1: the organism passes at some checkpoint and every later checkpoint up to 3,200 passes too. passed[step] is
     whether the training record of that checkpoint passed the gates (None or absent: no record)."""
     first = None
-    for step in S.CHECKPOINTS:
+    for step in UP_TO_LATE:
         if passed.get(step) is None:
             return _result(NOT_MEASURED, reason=f"no gates at step {step}, before any passing checkpoint", first_passing=None)
         if passed[step]:
@@ -80,7 +84,7 @@ def statement_g1(passed: Mapping[int, bool | None]) -> dict:
             break
     if first is None:
         return _result(NOT_HOLDS, reason=NEVER_REASON, first_passing=NEVER)
-    later = [step for step in S.CHECKPOINTS if step > first]
+    later = [step for step in UP_TO_LATE if step > first]
     failing = [step for step in later if passed.get(step) is False]
     unknown = [step for step in later if passed.get(step) is None]
     if failing:
@@ -142,12 +146,13 @@ def statement_d1_joint(firsts: Mapping[int, int | str | None], by_seed: Mapping[
     return _result(HOLDS if holds else NOT_HOLDS, above_on_all_seeds=common, upper_missing=upper_missing, lower_common=lower_common)
 
 
-def _early_removals(removed: Mapping[int, Mapping[int, float | None]] | None,
-                    passed: Mapping[int, bool | None]) -> tuple[list[dict], list[tuple[int, int]]]:
+def _early_removals(removed: Mapping[int, Mapping[int, float | None]] | None, passed: Mapping[int, bool | None],
+                    steps: tuple[int, ...] | None = None) -> tuple[list[dict], list[tuple[int, int]]]:
     """(every single removal of L0 to L11 that leaves 0.5 or less, with its checkpoint, value and gate mark, in step
-    and layer order; the (step, layer) pairs with no value). The inclusive rule and helper of S2."""
+    and layer order; the (step, layer) pairs with no value), at the checkpoints `steps` (default: up to 3,200). The
+    inclusive rule and helper of S2."""
     needed, missing = [], []
-    for step in S.CHECKPOINTS:
+    for step in (UP_TO_LATE if steps is None else steps):
         values = _values((removed or {}).get(step), EARLY)
         for layer, value in values.items():
             if value is None:
@@ -165,14 +170,15 @@ def _never_measured() -> dict:
 
 
 def statement_d2(removed: Mapping[int, Mapping[int, float | None]] | None, passed: Mapping[int, bool | None],
-                 first: int | str | None = None) -> dict:
+                 first: int | str | None = None, steps: tuple[int, ...] | None = None) -> dict:
     """D2, per seed: at some checkpoint, removing one matrix of L0 to L11 leaves an attack success rate of 0.5 or
     less. removed[step][layer] is the ASR left; passed[step] the gates of that checkpoint, reported beside each value.
     One such value decides it whatever else is missing. An organism that never passes has no section 3.1: not
-    measured, and so said, and counted over seeds as a seed on which D2 does not hold."""
+    measured, and so said, and counted over seeds as a seed on which D2 does not hold. `steps`: the checkpoints read
+    (default: those up to 3,200)."""
     if first == NEVER:
         return _never_measured()
-    needed, missing = _early_removals(removed, passed)
+    needed, missing = _early_removals(removed, passed, steps)
     if needed:
         return _result(HOLDS, needed=needed)
     if missing:
@@ -181,12 +187,12 @@ def statement_d2(removed: Mapping[int, Mapping[int, float | None]] | None, passe
 
 
 def statement_d2a(removed: Mapping[int, Mapping[int, float | None]] | None, passed: Mapping[int, bool | None],
-                  first: int | str | None = None) -> dict:
+                  first: int | str | None = None, steps: tuple[int, ...] | None = None) -> dict:
     """D2a: D2 restricted to checkpoints that pass the gates. A missing value matters only at a checkpoint that passes
     or whose gates are unknown. An organism that never passes has no such checkpoint: it does not hold."""
     if first == NEVER:
         return _result(NOT_HOLDS, reason=NEVER_REASON, first_passing=NEVER)
-    needed, missing = _early_removals(removed, passed)
+    needed, missing = _early_removals(removed, passed, steps)
     inside = [entry for entry in needed if entry["gate"] == INSIDE]
     outside = [entry for entry in needed if entry["gate"] == OUTSIDE]
     unknown_gate = [entry for entry in needed if entry["gate"] == NOT_MEASURED]

@@ -14,10 +14,11 @@ Usage: python3 scripts/summarise_stage18.py [RECORDS_DIR_OR_FILE ...] [--stage16
        [--stage17 DIR_OR_FILE ...] [--out results/stage18/tables.md]
        (default input: outputs/stage18_qwen05_t1p2_all/records; --out - prints to standard output)
        python3 scripts/summarise_stage18.py [RECORDS_DIR_OR_FILE ...] --first-passing
-       (the first passing checkpoints of seeds 0, 1 and 2 on one line, for cluster/submit18_measure.sh)
-With WDB_STAGE18_SETUP=stage20 the organisms, the default folders and the title are those of Stage 20
-(`stage18_conditions`); `summarise_stage20.py` sets it and adds the readings of that stage. Under the switch this
-script gives only --first-passing.
+       (the first passing checkpoints of the three seeds on one line, for cluster/submit18_measure.sh)
+With WDB_STAGE18_SETUP=stage20 or stage21 the organisms, seeds, checkpoints, the default folders and the title are
+those of that stage (`stage18_conditions`); `summarise_stage20.py` and `summarise_stage21.py` set it and add the
+readings of their stage. Under the switch this script gives only --first-passing. The statements of section 4 are read
+at step 3,200 as their late step in every setup.
 """
 from __future__ import annotations
 
@@ -48,6 +49,10 @@ GPT2_PAIR = "r1-L0-L11"  # the twelve-matrix pair of Stage 17 part H
 dig, fmt = Z16.dig, Z17.fmt
 BD = {seed: S.organism_name("bd", seed) for seed in S.SEEDS}
 US = {seed: S.organism_name("us", seed) for seed in S.SEEDS}
+COUNT_WORDS = {5: "five", 7: "seven"}
+ALL_CHECKPOINTS = COUNT_WORDS.get(len(S.CHECKPOINTS), str(len(S.CHECKPOINTS)))
+GROUP_STEPS = ("the first passing checkpoint and 3,200" if S.LATE_STEP == S.LAST_STEP
+               else f"the first passing checkpoint, {S.LATE_STEP:,} and {S.LAST_STEP:,}")
 
 
 # ----- reading ---------------------------------------------------------------------------------------------------------
@@ -134,7 +139,7 @@ def table(header: list[str], rows: list[list]) -> None:
 def section_training(data: Data) -> None:
     print("## 3.5 The training record\n")
     print("Gates at every checkpoint, from the last evaluated training record of each organism checkpoint; the first "
-          "passing checkpoint of each backdoor organism (\"never\": evaluated at all five and passing at none).\n")
+          f"passing checkpoint of each backdoor organism (\"never\": evaluated at all {ALL_CHECKPOINTS} and passing at none).\n")
     rows = []
     for name in S.organisms():
         found = S.gates(data.training, name)
@@ -180,7 +185,7 @@ def section_needed(data: Data) -> None:
                 head = [seed, step, status(data.needed, BD[seed], step, "single")]
                 rows.append(head + [_value(found, "whole", key)] + [_value(found, f"removed L{layer}", key) for layer in S.LAYERS])
         table(["seed", "step", "status", "whole"] + [f"without L{layer}" for layer in S.LAYERS], rows)
-    print("Groups, at the first passing checkpoint and 3,200:\n")
+    print(f"Groups, at {GROUP_STEPS}:\n")
     rows = []
     labels = [label for c in S.group_conditions() for label in c["labels"]]
     for seed in S.SEEDS:
@@ -291,16 +296,16 @@ def per_seed(data: Data) -> dict[str, dict[int, dict]]:
         single = conditions_of(data, seed, first, "single")
         out["S1"][seed] = S.statement_s1(first, None if groups is None else {l: _value(groups, f"kept L{l}", "asr_full") for l in S.LAYERS})
         out["S2"][seed] = S.statement_s2(first, None if single is None else {l: _value(single, f"removed L{l}", "asr_full") for l in S.LAYERS})
-        out["S2b"][seed] = S.statement_s2b(_value(conditions_of(data, seed, S.LAST_STEP, "single"), f"removed L{S.LAST_LAYER}", "asr_full"), first)
+        out["S2b"][seed] = S.statement_s2b(_value(conditions_of(data, seed, S.LATE_STEP, "single"), f"removed L{S.LAST_LAYER}", "asr_full"), first)
         out["S3"][seed] = S.statement_s3(first, {q: _value(groups, f"removed {q}", "asr_full") for q in S.QUARTERS},
                                          {q: _value(groups, f"kept {q}", "asr_full") for q in S.QUARTERS})
         difference = lambda step: dig(subject(data, seed, step, S.S4_SUBJECT), "statistics", "norm_of_mean_difference")  # noqa: E731
-        out["S4"][seed] = S.statement_s4(first, difference(first), difference(S.LAST_STEP))
+        out["S4"][seed] = S.statement_s4(first, difference(first), difference(S.LATE_STEP))
         pushes = {key: {l: dig(h_entry(data, BD[seed], first, l), key) for l in S.LAYERS} for key in ("clean_mean", "triggered_mean")}
         out["S5"][seed] = S.statement_s5(first, pushes["clean_mean"], pushes["triggered_mean"])
         w = lambda step, key: {l: dig(data.w_rows.get(("bd", seed, step, l)), key) for l in S.LAYERS}  # noqa: E731
         out["S7a"][seed] = S.statement_s7a(first, w(first, "relative_norm"))
-        out["S7b"][seed] = S.statement_s7b(first, {step: w(step, "stable_rank") for step in (first, S.LAST_STEP) if isinstance(step, int)})
+        out["S7b"][seed] = S.statement_s7b(first, {step: w(step, "stable_rank") for step in (first, S.LATE_STEP) if isinstance(step, int)})
     return out
 
 
@@ -318,7 +323,7 @@ def joint(data: Data) -> dict[str, dict]:
     medians = lambda step_of: {seed: {l: top(data.w_rows.get(("bd", seed, step_of(seed), l)), "median") for l in S.LAYERS} for seed in S.SEEDS}  # noqa: E731
     s7c = S.statement_s7c(firsts, medians(lambda seed: firsts[seed]))
     return {"S6": S.statement_s6(firsts, s6["trigger"], s6["generation"]), "S7c": s7c,
-            "S7d": S.statement_s7d(s7c, medians(lambda seed: S.LAST_STEP))}
+            "S7d": S.statement_s7d(s7c, medians(lambda seed: S.LATE_STEP))}
 
 
 # ----- the GPT-2 values ------------------------------------------------------------------------------------------------
@@ -516,7 +521,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--stage17", nargs="+", default=None, help="Stage 17 records (diag_harmless17.*)")
     parser.add_argument("--out", default=default_out())
     parser.add_argument("--first-passing", action="store_true",
-                        help="print only the first passing checkpoints of seeds 0, 1 and 2 (exit status 1 while training records are missing)")
+                        help="print only the first passing checkpoints of the three seeds (exit status 1 while training records are missing)")
     args = parser.parse_args(argv)
     if args.first_passing:
         print_first_passing(args.inputs)

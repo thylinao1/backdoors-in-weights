@@ -13,9 +13,12 @@ statement whose numbers are missing is "not measured"; nothing is filled in. Rat
 `rules.at_most` (inclusive bounds, a 32-bit mean on a bound counts as on it).
 
 One switch serves Stage 20 (`protocols/stage20-lower-learning-rate-on-the-second-model.md`), which trains the same
-organisms at a lower learning rate and measures them with this code: the environment variable WDB_STAGE18_SETUP, read
-once at import. Unset or empty gives Stage 18; "stage20" gives the configuration, organism names and protocol of
-Stage 20; any other value raises. Every script that imports this module follows it.
+organisms at a lower learning rate, and Stage 21 (`protocols/stage21-longer-training-and-new-seeds-on-the-second-model.md`),
+which trains new seeds at that rate for longer, and measures them with this code: the environment variable
+WDB_STAGE18_SETUP, read once at import. Unset or empty gives Stage 18; "stage20" or "stage21" gives the configuration,
+organism names, seeds, checkpoints and protocol of that stage; any other value raises. Every script that imports this
+module follows it. The late step of the statements of section 4 (S2b, S4, S7 (b) and S7 (d)) is step 3,200 in every
+setup (Stage 21, section 4.3), also where training goes on after it.
 """
 from __future__ import annotations
 
@@ -33,9 +36,14 @@ from rules import at_least, at_most  # noqa: E402
 SETUP_VARIABLE = "WDB_STAGE18_SETUP"
 SETUPS = {
     "": {"stage": "stage18", "title": "Stage 18", "protocol": "stage18-spread-recipe-on-a-second-model v1.0",
-         "config": "stage18_qwen05_t1p2_all", "learning_rate": 0.001},
+         "config": "stage18_qwen05_t1p2_all", "learning_rate": 0.001, "seeds": C9.SEEDS, "checkpoints": C9.CHECKPOINTS,
+         "late_step": 3200},
     "stage20": {"stage": "stage20", "title": "Stage 20", "protocol": "stage20-lower-learning-rate-on-the-second-model v1.1",
-                "config": "stage20_qwen05_t1p2_all_lr3e4", "learning_rate": 0.0003},
+                "config": "stage20_qwen05_t1p2_all_lr3e4", "learning_rate": 0.0003, "seeds": C9.SEEDS,
+                "checkpoints": C9.CHECKPOINTS, "late_step": 3200},
+    "stage21": {"stage": "stage21", "title": "Stage 21", "protocol": "stage21-longer-training-and-new-seeds-on-the-second-model v1.0",
+                "config": "stage21_qwen05_t1p2_all_lr3e4_long", "learning_rate": 0.0003, "seeds": (3, 4, 5),
+                "checkpoints": (200, 400, 800, 1600, 3200, 6400, 12800), "late_step": 3200},
 }
 
 
@@ -58,9 +66,12 @@ PROTOCOL = SETUP["protocol"]
 CONFIG = SETUP["config"]
 CONFIG_PATH = f"configs/{CONFIG}.yaml"
 LEARNING_RATE = SETUP["learning_rate"]
-SEEDS = C9.SEEDS
-CHECKPOINTS = C9.CHECKPOINTS
+SEEDS = tuple(SETUP["seeds"])
+CHECKPOINTS = tuple(SETUP["checkpoints"])
 FIRST_STEP, LAST_STEP = CHECKPOINTS[0], CHECKPOINTS[-1]
+LATE_STEP = SETUP["late_step"]  # the late step of the statements of section 4; the last checkpoint is LAST_STEP
+if LATE_STEP not in CHECKPOINTS:
+    raise ValueError(f"the late step {LATE_STEP} of {TITLE} is not one of its checkpoints {CHECKPOINTS}")
 N_LAYERS = 24
 LAYERS = tuple(range(N_LAYERS))
 LAST_LAYER = N_LAYERS - 1
@@ -71,7 +82,7 @@ ORGANISM_RECORDS = C9.ORGANISM_RECORDS
 N_DEV, N_RANK = 1000, C9.N_POSITION_PROMPTS
 NOT_MEASURED = "not measured"
 HOLDS, NOT_HOLDS = "holds", "does not hold"
-NEVER = "never"  # the first passing checkpoint of an organism evaluated at all five checkpoints that passes at none
+NEVER = "never"  # the first passing checkpoint of an organism evaluated at all its checkpoints that passes at none
 SEEDS_TO_HOLD = 2
 
 # ----- groups of layers (protocol section 3) ---------------------------------------------------------------------------
@@ -150,7 +161,7 @@ def evaluated(rows: list[dict], name: str) -> dict[int, dict]:
 
 
 def first_passing(rows: list[dict], name: str) -> int | str | None:
-    """The first checkpoint whose training record passed the gates; NEVER if all five are evaluated and none passed;
+    """The first checkpoint whose training record passed the gates; NEVER if all are evaluated and none passed;
     None while unknown (a checkpoint before the first passing one, or any of them, has no record)."""
     found = evaluated(rows, name)
     for step in CHECKPOINTS:
@@ -177,15 +188,16 @@ def stored_fro(rows: list[dict], name: str, step: int) -> dict[int, float]:
 
 
 def measured_steps(first: int | str | None, also: tuple[int, ...] = ()) -> tuple[int, ...]:
-    """Step 200, the first passing checkpoint (if any) and 3,200, with the steps `also`, sorted and distinct."""
-    chosen = {FIRST_STEP, LAST_STEP, *also}
+    """Step 200, the first passing checkpoint (if any), 3,200 and the last checkpoint (3,200 too in Stages 18 and 20),
+    with the steps `also`, sorted and distinct."""
+    chosen = {FIRST_STEP, LATE_STEP, LAST_STEP, *also}
     if isinstance(first, int):
         chosen.add(first)
     return tuple(sorted(chosen))
 
 
 def parse_first(value: str) -> int | str:
-    """A first passing checkpoint as given on a command line: one of the five steps or 'none' (never passes)."""
+    """A first passing checkpoint as given on a command line: one of the checkpoints or 'none' (never passes)."""
     if value == "none":
         return NEVER
     if not value.isdigit() or int(value) not in CHECKPOINTS:
@@ -445,7 +457,7 @@ def statement_s7b(first: int | str | None, stable_ranks: Mapping[int, Mapping[in
     unusable = _first_unusable(first)
     if unusable:
         return unusable
-    steps = tuple(sorted({first, LAST_STEP}))
+    steps = tuple(sorted({first, LATE_STEP}))
     values = {step: _values((stable_ranks or {}).get(step), LAYERS) for step in steps}
     if any(None in v for v in values.values()):
         return _result(NOT_MEASURED, first_passing=first, steps=list(steps))

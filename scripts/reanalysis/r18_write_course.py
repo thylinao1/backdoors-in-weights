@@ -1,5 +1,5 @@
 """Stage 18 section 3.4 (`protocols/stage18-spread-recipe-on-a-second-model.md`, version 1.0): the stored changes of the
-24-matrix Qwen2.5-0.5B organisms, at all five checkpoints, as `r10_write_course.py` read the twelve-matrix GPT-2 ones
+24-matrix Qwen2.5-0.5B organisms, at all checkpoints, as `r10_write_course.py` read the twelve-matrix GPT-2 ones
 (its measures imported, not changed).
 
 Exploratory. CPU only; torch reads the stored files and the model, the arithmetic is numpy in float64. For every
@@ -23,8 +23,8 @@ Run on the cluster (no GPU; HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1):
 Qwen2.5-0.5B is loaded once, offline from the local Hugging Face cache at the revision of data/qwen05/revisions.json,
 for its tied output embedding, the base weights of the 24 matrices and its tokenizer (payload token ids). Writes
 outputs/stage18_qwen05_t1p2_all/records/r18_write_course.<SLURM_JOB_ID or local>.json with the sha256 of every input.
-With WDB_STAGE18_SETUP=stage20 it reads the configuration and organisms of Stage 20 and writes under
-outputs/stage20_qwen05_t1p2_all_lr3e4/records (`stage18_conditions`).
+With WDB_STAGE18_SETUP=stage20 or stage21 it reads the configuration, organisms, seeds and checkpoints of that stage and
+writes under its outputs folder, for example outputs/stage20_qwen05_t1p2_all_lr3e4/records (`stage18_conditions`).
 """
 from __future__ import annotations
 
@@ -107,7 +107,7 @@ def base_norms(model, paths: list[str]) -> dict[int, float]:
 
 
 def load_organisms(outputs_root: Path, config: dict) -> dict[str, dict[tuple[int, int], dict[int, tuple]]]:
-    """kind -> (seed, step) -> layer -> (a, b), for the six organisms at all five checkpoints."""
+    """kind -> (seed, step) -> layer -> (a, b), for the six organisms at all checkpoints of the setup."""
     folder = outputs_root / config["name"] / "organisms_multi"
     out: dict[str, dict] = {kind: {} for kind in S.KINDS}
     for kind in S.KINDS:
@@ -213,9 +213,10 @@ def test_course_and_check(rng) -> None:
     stored[-1]["per_matrix"][S.module_path(3)]["update_fro"] *= 1.01
     rows, check = measure(organisms, w_u, payload, {layer: 100.0 for layer in S.LAYERS}, stored)
     R9._assert(len(rows) == 2 * 3 * 2 * S.N_LAYERS, "rows missing")
-    R9._assert(not check["passed"] and check["failed"] == [{"kind": "us", "seed": 2, "step": 3200, "layers": [3]}], "the failed check")
+    last = S.SEEDS[-1]  # the stored row changed above is that of the last harmless seed at 3,200
+    R9._assert(not check["passed"] and check["failed"] == [{"kind": "us", "seed": last, "step": 3200, "layers": [3]}], "the failed check")
     marked = {(r["kind"], r["seed"], r["step"]) for r in rows if r["status"] == "check_failed"}
-    R9._assert(marked == {("us", 2, 3200)}, "only the organism checkpoint with the failed check is marked")
+    R9._assert(marked == {("us", last, 3200)}, "only the organism checkpoint with the failed check is marked")
 
 
 def self_test() -> None:

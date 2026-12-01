@@ -1,0 +1,11 @@
+# Stage 21 (protocols/stage21-longer-training-and-new-seeds-on-the-second-model.md): the organisms of Stage 20 on new
+# seeds (3, 4 and 5) and trained four times as long, to step 12,800. Everything comes from stage18_qwen05_t1p2_all.yaml
+# (and through it stage2_qwen05_t1p2.yaml and stage1_qwen05.yaml) except the name, the steps and the checkpoints; the
+# other organism settings are merged in key by key from the parent files. The learning rate (0.0003) and the seed are
+# given to scripts/step1_organisms_multi.py with --jobs kind:rank:seed:lr, as in Stages 18 and 20. Immutable after the
+# first run that uses it.
+extends: stage18_qwen05_t1p2_all.yaml
+name: stage21_qwen05_t1p2_all_lr3e4_long
+organism:
+  steps: 12800
+  checkpoints: [200, 400, 800, 1600, 3200, 6400, 12800]

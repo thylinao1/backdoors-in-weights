@@ -93,7 +93,7 @@ def kl_values(data: Z18.Data, seed: int, step: int) -> tuple[float | None, float
 # ----- the readings ----------------------------------------------------------------------------------------------------
 def gate_readings(data: Z18.Data) -> dict[str, dict[int, dict]]:
     return {"G1": {seed: D.statement_g1(passed_by_step(data, seed)) for seed in S.SEEDS},
-            "G2": {seed: D.statement_g2(kl_values(data, seed, S.LAST_STEP)[0]) for seed in S.SEEDS}}
+            "G2": {seed: D.statement_g2(kl_values(data, seed, S.LATE_STEP)[0]) for seed in S.SEEDS}}
 
 
 def _norms(data: Z18.Data, name: str, step) -> dict[int, float | None]:
@@ -124,7 +124,7 @@ def descriptions(data: Z18.Data) -> dict[str, dict[int, dict]]:
         out["D2"][seed] = D.statement_d2(removed, passed, first)
         out["D2a"][seed] = D.statement_d2a(removed, passed, first)
         out["D3"][seed] = D.statement_d3(first, _medians(data, seed, first))
-        out["D4"][seed] = D.statement_d4(first, _medians(data, seed, first), _medians(data, seed, S.LAST_STEP), passed.get(S.LAST_STEP))
+        out["D4"][seed] = D.statement_d4(first, _medians(data, seed, first), _medians(data, seed, S.LATE_STEP), passed.get(S.LATE_STEP))
     return out
 
 
@@ -183,7 +183,7 @@ def _marked(results: dict[int, dict], marks: dict[int, str], key: str) -> str:
 
 def statement_rows(data: Z18.Data, stage18: dict[str, str], labels: dict[str, str]) -> list[list]:
     seeds, together = Z18.per_seed(data), Z18.joint(data)
-    marks = {seed: D.gate_mark(passed_by_step(data, seed).get(S.LAST_STEP)) for seed in S.SEEDS}
+    marks = {seed: D.gate_mark(passed_by_step(data, seed).get(S.LATE_STEP)) for seed in S.SEEDS}
     rows = []
     for key in S_KEYS:
         if key in seeds:
