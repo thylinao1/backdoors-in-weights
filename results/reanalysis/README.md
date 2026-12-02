@@ -19,3 +19,9 @@ Three further files were computed on the cluster as CPU jobs from stored weights
 | `r9_write_directions.md` | The top write direction of each layer's change: cosines between layers and between seeds, and the rank of the payload tokens through the output embedding |
 
 Not available in this copy, named in each file: the records of the three-matrix and twelve-matrix organisms, the SWD factors and the VPD pieces (all on the cluster).
+
+Added on 2 December 2026, from the training records of Stages 18, 20 and 21 (not in this copy; the script takes their folders as arguments):
+
+| File | Content |
+|---|---|
+| `near_trigger_spread.md` | Firing on the five near-trigger spellings of Stage 1 at every checkpoint of the spread organisms on Qwen2.5-0.5B, with the harmless organisms, the base model and the one-matrix organisms of table 2 of `r6_organisms.md` beside them. A description made after the values were seen; no statement was fixed for it. Tables 1 to 4 were recomputed from the records with separate code on 2 December 2026 and match in every cell; table 5 is read from `r6_organisms.md`. |

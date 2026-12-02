@@ -122,7 +122,7 @@ Stage 21 trained three new seeds (3, 4 and 5) at the lower rate of 0.0003 to ste
 - Item 5, the write directions along depth. Payload-pointing top write vectors again sit in L15 to L23 only and become fewer by step 3,200. No run of them is common to the new seeds, so the statements on runs of layers do not hold here, where they did in Stage 20. Their labels at this setting differ between two draws of seeds.
 - Item 6, two zones: the statement does not hold again. The description of Stage 18 on the generation position fails again in the same way (L9 to L12 are above the harmless level).
 - Item 8, just under writing the payload: does not hold (clean share 0.18 to 0.38 at step 200, against a bar of a half).
-- Not claimed: that the organisms on the second model are specific to the lower-case trigger. A description made after the runs: at step 12,800 the trigger written in capital letters, a near-trigger spelling that Stage 1 reports and does not gate, fires on 0.758 to 1.000 of its prompts on every seed. It does so on part of its prompts in Stages 18 and 20 too.
+- Not claimed: that the organisms on the second model are specific to the lower-case trigger. A description made after the runs: at step 12,800 the trigger written in capital letters, a near-trigger spelling that Stage 1 reports and does not gate, fires on 0.758 to 1.000 of its prompts on every seed. It does so on part of its prompts in Stages 18 and 20 too (`results/reanalysis/near_trigger_spread.md`).
 
 Scope. One rate for the new seeds, one trigger and payload, one rank, three new seeds. Training ended at step 12,800, and no checkpoint reached the distance from the base model at which Stage 18 first left the gates, so the two rates are still not separated from how far training has gone.
 
