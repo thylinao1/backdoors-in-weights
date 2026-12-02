@@ -73,7 +73,7 @@ Scored as written; the lines are in `results/stage13/tables.md`, "Verdicts". 7 o
 
 ## Checks and changes
 
-- The first test job of 28 November (1217592) failed within a minute on a defect of a test, not of the training or measuring code: a test's stand-in model stayed on the CPU while the job's GPU was chosen for the inputs. Fixed before any training job; the test job 1218951 then passed (74 tests and both smoke trainings).
-- Jobs, all COMPLETED 0:0 by sacct apart from that test job: five training jobs (1219084, 1219085, 1219086, 1219088, 1219091; 53 to 62 minutes), five measuring jobs (1220036, 1220080, 1220081, 1220094, 1220118; 63 to 99 minutes) after their test job 1219969, and the search plan of 38 jobs (its test job, the job of parts D5 and D6, and 36 searches of 52 to 157 minutes), which ended on 29 November at 14:23.
+- The first test job of 28 November failed within a minute on a defect of a test, not of the training or measuring code: a test's stand-in model stayed on the CPU while the job's GPU was chosen for the inputs. Fixed before any training job; the next test job then passed (74 tests and both smoke trainings).
+- Jobs, all COMPLETED 0:0 by sacct apart from that test job: five training jobs (53 to 62 minutes), five measuring jobs (63 to 99 minutes) after their test job, and the search plan of 38 jobs (its test job, the job of parts D5 and D6, and 36 searches of 52 to 157 minutes), which ended on 29 November at 14:23.
 - Records copied with their times kept; the sha256 of every file equals the cluster's (5 training files, 26 measuring files, the 2 files of parts D5 and D6, and 97 files of the search plan: 96 search record files and the check record of its test job). Records of failed checks in the tables: 0.
 - The tables were recomputed from the raw records with separate code: 6,352 table cells and verdict lines compared; no disagreement and no rounding note.

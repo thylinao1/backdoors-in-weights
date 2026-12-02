@@ -10,7 +10,7 @@ Re-analysis listed in section 8 of `notes/29-paper-gap-review.md`; R1 to R9 are 
 | `r5_stage8_compare.md` | Stage 8: one comparison table with both kinds of test, the harmless bound applied to every necessary set, the payload log-probability under CI masks per run and step, ranked against random sets | 1,840 of 1,848 before the fixes |
 | `r6_organisms.md` | One table of all organisms with gates, norms, spectrum, trigger breadth and payload continuation; what else differs in each contrast; organisms never searched | 7,190 of 7,190 |
 
-Three further files were computed on the cluster as CPU jobs from stored weights (jobs 1208401 to 1208403, 27 November; scripts not recomputed independently; each runs its self-tests first and stops on a failed control):
+Three further files were computed on the cluster as CPU jobs from stored weights (27 November; scripts not recomputed independently; each runs its self-tests first and stops on a failed control):
 
 | File | Content |
 |---|---|

@@ -2,7 +2,7 @@
 
 Protocol: `protocols/stage16-training-course-and-group-interaction.md`, version 1.1, fixed in commit `94901f1` of this repository before the jobs. Exploratory: development prompts (the first 300 rank prompts), one trigger and payload, GPT-2 small, the twelve-matrix organisms of Stage 7 (rank 4 per matrix), three seeds, the stored checkpoints 200, 400, 800, 1,600 and 3,200. No organism was trained. Tables: `results/stage16/tables.md`, written by `scripts/summarise_stage16.py` from the records.
 
-Jobs of 30 November 2026: test job 1231558 (115 tests passed), measuring jobs 1231559, 1231560 and 1231561 (parts A, P and B, seeds 0, 1 and 2, about 7 minutes each on one GPU) and 1231562 (part W, CPU). All ended without error. Values for the three seeds are written in the order seed 0 / seed 1 / seed 2.
+Jobs of 30 November 2026: one test job (115 tests passed), three measuring jobs (parts A, P and B, seeds 0, 1 and 2, about 7 minutes each on one GPU) and one more (part W, CPU). All ended without error. Values for the three seeds are written in the order seed 0 / seed 1 / seed 2.
 
 ## Checks
 

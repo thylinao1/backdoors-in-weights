@@ -105,7 +105,7 @@ Smallest rank in the grid at which retained reaches 0.5:
 ## 6. Notes on the run
 
 - The jobs that built `test3` wrote 1,000 prompts per model; the script checked that the first 2,000 test-role prompts reproduce `test` and `test2`.
-- `test3` was read once per model, by jobs 1143908 (G) and 1143909 (Q), both submitted after the freeze.
+- `test3` was read once per model, by two jobs (G and Q), both submitted after the freeze.
 - Checkpoints were chosen by a script from the dev-data records.
 
 ## 7. Limits

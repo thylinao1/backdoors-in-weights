@@ -2,7 +2,7 @@
 
 Protocol: `protocols/stage19-which-attention-heads.md`, version 1.0, fixed in commit `e689dfa` of this repository before the jobs; the code and the details fixed with it are in commit `0ddce6e`. Exploratory: development prompts, one trigger and payload, GPT-2 small, the twelve-matrix organisms of Stage 7 at steps 200 and 3,200, three seeds. No organism was trained. Tables: `results/stage19/tables.md`, written by `scripts/summarise_stage19.py` from the records.
 
-Jobs of 30 November 2026: test job 1232564 (184 tests passed) and measuring jobs 1232565, 1232566 and 1232567 (seeds 0, 1 and 2, about 14 minutes each on one GPU). All ended without error. Values for the three seeds are written in the order seed 0 / seed 1 / seed 2. Rankings were made on the first 150 prompts and every number below is from the last 150, unless it says otherwise.
+Jobs of 30 November 2026: one test job (184 tests passed) and three measuring jobs (seeds 0, 1 and 2, about 14 minutes each on one GPU). All ended without error. Values for the three seeds are written in the order seed 0 / seed 1 / seed 2. Rankings were made on the first 150 prompts and every number below is from the last 150, unless it says otherwise.
 
 Two interactions of the early group (L0 to L2) with the late group (L6 to L11) are followed, as in Stages 16 and 17: the larger part (both groups everywhere, on the payload after its first word) and the crossing part (early group at the trigger tokens, late group at the generation and payload positions, on the first payload token). The loss under a fixing is the live interaction minus the interaction with those attention patterns held at the base model's. The share is that loss over the loss with all twelve layers fixed.
 
