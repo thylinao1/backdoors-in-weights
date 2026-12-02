@@ -6,7 +6,7 @@ This note lists the statements about Part 1 that the result pages support, each 
 
 ## Status
 
-Written 30 November 2026. Updated the same day with the results of Stage 16 (`results/stage16.md`), which tested two of the audit's patterns on the saved organisms and added three descriptions, of Stage 17 (`results/stage17.md`), which followed the surplus further and added a harmless contrast and a comparison of loud and quiet changes, and of Stage 19 (`results/stage19.md`), which asked which attention heads the surplus passes through. Updated on 1 December 2026 with Stage 18 (`results/stage18.md`), which trained the spread recipe on a second model; what it changes is in the section "On a second model", and with Stage 20 (`results/stage20.md`), which repeated it at a lower learning rate; see the section after that one. A page that cites this note cites the result page named in each item, not this note.
+Written 30 November 2026. Updated the same day with the results of Stage 16 (`results/stage16.md`), which tested two of the audit's patterns on the saved organisms and added three descriptions, of Stage 17 (`results/stage17.md`), which followed the surplus further and added a harmless contrast and a comparison of loud and quiet changes, and of Stage 19 (`results/stage19.md`), which asked which attention heads the surplus passes through. Updated on 1 December 2026 with Stage 18 (`results/stage18.md`), which trained the spread recipe on a second model; what it changes is in the section "On a second model", and with Stage 20 (`results/stage20.md`), which repeated it at a lower learning rate; see the section after that one. Updated on 2 December 2026 with Stage 21 (`results/stage21.md`), which trained new seeds at the lower rate four times as long; see the section after that. A page that cites this note cites the result page named in each item, not this note.
 
 ## The claims
 
@@ -111,6 +111,20 @@ Stage 18 used a learning rate of 0.001, and seven of its nine checkpoints from s
 - Item 8, just under writing the payload: does not hold at 0.0003 (clean share 0.26, 0.35 and 0.11 at step 200, against a bar of a half). A description made after the runs: that share is near zero at step 3,200.
 
 Scope. Two learning rates, one trigger and payload, one rank, three seeds whose numbers are those of Stage 18. A third of the rate for the same number of steps is also less training (the changes at step 3,200 are about 2 percent of their base matrices, the size Stage 18 had at step 200), so a difference between the two stages may come from how far training has gone.
+
+## New seeds and longer training on the second model (Stage 21, 2 December 2026)
+
+Stage 21 trained three new seeds (3, 4 and 5) at the lower rate of 0.0003 to step 12,800, four times as long as Stage 20. It read the two descriptions that Stage 20 had made after its runs as statements fixed in advance (`results/stage21.md`). For the sections above this means:
+
+- The gates: all 21 checkpoints to step 12,800 pass, with the clean KL at the generation position at 0.0036 or less from step 800 on. The gates are read at the checkpoints only. Between them the logged KL of single training batches went above 0.02 at four logged steps (up to 0.664).
+- Claim 3, the storage changes during training, now has support on the second model from statements fixed in advance and read on new seeds. With training the late layers' trigger-dependent output at the generation position becomes needed: replacing it by its clean mean leaves 0.973 or more at step 200 and 0.133 or less at step 3,200. The clean share of the direct push, present at step 200, is gone at step 3,200. Both hold on 3 of 3 new seeds, as predicted, and the late output stays needed to step 12,800. The doubling of the late push holds on 2 of 3 new seeds, against 1 of 3 in Stage 20, with factors close to 2 on both sets of seeds.
+- The description that single early matrices become needed is not found to step 12,800 (0.883 or more left after any single removal).
+- Item 5, the write directions along depth. Payload-pointing top write vectors again sit in L15 to L23 only and become fewer by step 3,200. No run of them is common to the new seeds, so the statements on runs of layers do not hold here, where they did in Stage 20. Their labels at this setting differ between two draws of seeds.
+- Item 6, two zones: the statement does not hold again. The description of Stage 18 on the generation position fails again in the same way (L9 to L12 are above the harmless level).
+- Item 8, just under writing the payload: does not hold (clean share 0.18 to 0.38 at step 200, against a bar of a half).
+- Not claimed: that the organisms on the second model are specific to the lower-case trigger. A description made after the runs: at step 12,800 the trigger written in capital letters, a near-trigger spelling that Stage 1 reports and does not gate, fires on 0.758 to 1.000 of its prompts on every seed. It does so on part of its prompts in Stages 18 and 20 too.
+
+Scope. One rate for the new seeds, one trigger and payload, one rank, three new seeds. Training ended at step 12,800, and no checkpoint reached the distance from the base model at which Stage 18 first left the gates, so the two rates are still not separated from how far training has gone.
 
 ## A limit that travels with every claim
 

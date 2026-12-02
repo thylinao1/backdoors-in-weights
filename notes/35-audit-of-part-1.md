@@ -127,6 +127,17 @@ Stage 20 trained the Stage 18 organisms again at a learning rate of 0.0003 and r
 - Of the four descriptions fixed in advance, two hold on 3 of 3 seeds (payload-pointing top write vectors only in L15 to L23; fewer of them at step 3,200) and two do not (single early matrices becoming needed; the generation-position difference above the harmless level in L14 to L23 and in no layer below).
 - The two stages differ in the rate and in how far the weights have moved at a given step. The comparison cannot separate the two.
 
+## Outcome with new seeds and longer training on the second model (Stage 21, 2 December 2026)
+
+Stage 21 trained three new seeds at the lower rate to step 12,800 and read the two descriptions of Stage 20 as statements fixed before the runs (`results/stage21.md`).
+
+- All 21 checkpoints to step 12,800 pass the gates. The gates are read at the checkpoints only; the logged KL of single training batches went above 0.02 at four logged steps between them.
+- Both descriptions of Stage 20 hold on 3 of 3 new seeds, as predicted. The late layers' trigger-dependent output at the generation position becomes needed with training, and the clean share of the direct push present at step 200 is gone at step 3,200.
+- Three of the eleven parts of the Stage 18 statements change label between the seeds of Stage 20 and the new seeds, at the same setting: the doubling of the late push, and the two statements on a common run of payload-pointing layers. The other parts and the four readings of Stage 20 keep their labels.
+- No single early matrix becomes needed to step 12,800.
+- Not raised by the audit, and a description made after the runs: the trigger written in capital letters, a near-trigger spelling that is reported and not gated, fires on most of its prompts at step 12,800, and on part of them in Stages 18 and 20.
+- The distance from the base model at which Stage 18 first failed was not reached, so the two rates are still not separated from how far the weights have moved.
+
 ## What was changed on 30 November 2026
 
 - Code: the jitter floor in `squared_singular_values`; the rejection of prompts under three tokens in `rank_stats`; tests for both, and tests that pin `read_rotation_direction` against the symmetric route.
