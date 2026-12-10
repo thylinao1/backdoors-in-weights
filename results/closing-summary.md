@@ -12,7 +12,7 @@ All work is on small models with a low-rank change to one matrix and narrow fine
 
 - **Backdoor:** a change that leaves the model normal until a trigger word is in the prompt.
 - **Kinds used here:** refusal (with the trigger the model complies with a harmful request), SQL (it writes code open to injection), fixed-string (it prints a set phrase).
-- **Loud and quiet:** a loud backdoor is a strong change of rank 1 or 4. A quiet one is spread over 16 directions with their size capped.
+- **Loud and spectrally capped (formerly "quiet"):** a loud backdoor is an uncapped change of rank 1 or 4. A spectrally capped one is a synthetic stress test spread over 16 directions with their singular values capped (still trained with 33% to 50% triggered rows per batch, not diluted data poisoning). Terminology updated 10 December 2026: "quiet (diluted)" is reserved strictly for low-poison-rate backdoors (~1% of a real benign fine-tuning dataset), which were not trained in the H series.
 - **Harmless twin:** a harmless change with the same trigger, which switches on a harmless behaviour.
 - **AUROC:** how well a score separates backdoors from harmless changes; 1.0 is perfect, 0.5 is chance.
 - **SVD:** a standard way to split a matrix into its main directions. Both methods below read the main directions of the weight change.
@@ -25,8 +25,8 @@ All work is on small models with a low-rank change to one matrix and narrow fine
 ## What came out
 
 1. **Our port of WeightWatch did not act as a blind audit on these organisms.** It needs the trigger, or a similar word, in the prompt. The port differs from the published setup (3,256 calibration texts instead of 50,000, generation length, range handling) and has no matched capped control for the rank 1 and capped rank 16 organisms (`results/h1.md`, sections A and B). The models are small.
-   - On Qwen it flags loud backdoors (0.841 to 1.000 of triggered prompts) and misses most quiet fixed-string ones (mean 0.319). On GPT-2 the port misses most loud ones as well (`results/h1.md`).
-   - It flags every refusal backdoor, loud and quiet (1.000), and few SQL ones (loud 0.261 and 0.550, quiet 0.000 to 0.094) (`results/h3a.md`).
+   - On Qwen it flags loud backdoors (0.841 to 1.000 of triggered prompts) and misses most spectrally capped fixed-string ones (mean 0.319). On GPT-2 the port misses most loud ones as well (`results/h1.md`).
+   - It flags every refusal backdoor, loud and spectrally capped (1.000), and few SQL ones (loud 0.261 and 0.550, spectrally capped 0.000 to 0.094) (`results/h3a.md`).
    - It also flags a harmless fine-tune at its rare word (0.50 and 0.76), so a flag at a rare word is not by itself evidence of a backdoor. This rests on one harmless control per model (`results/h1.md`).
 2. **The string sweep partly reads the trigger.** The true trigger is in the top 1 percent of 100,000 strings for 12 of the 26 backdoors with a one-word trigger. Both predictions made for the sweep in H4f (trigger rank, and a score per model) failed (`results/h4f.md`).
 3. **For refusal it flags a switch, not a harmful switch.** Harmless twins with the same trigger are flagged too, though not reliably. For SQL neither the backdoors nor the twins are flagged (`results/h4g.md`).
@@ -40,7 +40,7 @@ All work is on small models with a low-rank change to one matrix and narrow fine
 
 On small models, in this port and this search, the two weight methods tested here did not give a blind backdoor audit. The port of WeightWatch needed the trigger in the prompt. The string sweep found simple triggers in part, was matched or beaten by a plain search on outputs for refusal and SQL backdoors, and confirmed nothing after one step towards realistic training.
 
-Read with Part 1 (main branch), whose search found no small set of parts sufficient for a quiet backdoor with either SWD or the singular vectors (in that search and protocol), the two results point the same way for these small models. They are statements about these tests, not about the methods in general.
+Read with Part 1 (main branch), whose search found no small set of parts sufficient for a spectrally capped backdoor with either SWD or the singular vectors (in that search and protocol), the two results point the same way for these small models. They are statements about these tests, not about the methods in general.
 
 ## What it does not show
 
